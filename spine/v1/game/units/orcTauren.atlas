@@ -1,0 +1,146 @@
+
+orcTauren.png
+size: 2048,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts02
+  rotate: false
+  xy: 1072, 88
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ExplosionParts04
+  rotate: false
+  xy: 1984, 158
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+oEshadow
+  rotate: false
+  xy: 212, 53
+  size: 129, 21
+  orig: 129, 21
+  offset: 0, 0
+  index: -1
+oTbody1
+  rotate: false
+  xy: 212, 76
+  size: 162, 162
+  orig: 162, 162
+  offset: 0, 0
+  index: -1
+oTfootBack1
+  rotate: true
+  xy: 376, 74
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+oTfootFront1
+  rotate: true
+  xy: 415, 74
+  size: 30, 37
+  orig: 30, 37
+  offset: 0, 0
+  index: -1
+oThandBack1n
+  rotate: true
+  xy: 1376, 52
+  size: 83, 89
+  orig: 83, 89
+  offset: 0, 0
+  index: -1
+oThandFront1n2
+  rotate: false
+  xy: 1892, 151
+  size: 90, 87
+  orig: 90, 87
+  offset: 0, 0
+  index: -1
+oThead1Rn
+  rotate: false
+  xy: 376, 106
+  size: 172, 132
+  orig: 172, 132
+  offset: 0, 0
+  index: -1
+oThead1Vn
+  rotate: false
+  xy: 550, 106
+  size: 172, 132
+  orig: 172, 132
+  offset: 0, 0
+  index: -1
+oThead1Yn
+  rotate: false
+  xy: 724, 106
+  size: 172, 132
+  orig: 172, 132
+  offset: 0, 0
+  index: -1
+oThead1n
+  rotate: false
+  xy: 898, 106
+  size: 172, 132
+  orig: 172, 132
+  offset: 0, 0
+  index: -1
+oTshoulder1
+  rotate: true
+  xy: 1784, 151
+  size: 87, 106
+  orig: 87, 106
+  offset: 0, 0
+  index: -1
+oTshoulderFront1Rn
+  rotate: false
+  xy: 1376, 137
+  size: 96, 101
+  orig: 96, 101
+  offset: 0, 0
+  index: -1
+oTshoulderFront1Vn
+  rotate: true
+  xy: 1578, 143
+  size: 95, 101
+  orig: 95, 101
+  offset: 0, 0
+  index: -1
+oTshoulderFront1Yn
+  rotate: true
+  xy: 1681, 143
+  size: 95, 101
+  orig: 95, 101
+  offset: 0, 0
+  index: -1
+oTshoulderFront1n
+  rotate: true
+  xy: 1474, 143
+  size: 95, 102
+  orig: 95, 102
+  offset: 0, 0
+  index: -1
+splashCenter
+  rotate: false
+  xy: 1224, 88
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+splashRadialwave1
+  rotate: false
+  xy: 2, 30
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+whiteShadow
+  rotate: false
+  xy: 2, 2
+  size: 166, 26
+  orig: 166, 26
+  offset: 0, 0
+  index: -1

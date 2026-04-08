@@ -1,0 +1,118 @@
+
+ubSkeletonTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubSkeletonTraining
+  rotate: false
+  xy: 2, 118
+  size: 143, 133
+  orig: 143, 133
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart01
+  rotate: true
+  xy: 158, 106
+  size: 10, 16
+  orig: 10, 16
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart02
+  rotate: false
+  xy: 582, 174
+  size: 13, 15
+  orig: 13, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart03
+  rotate: false
+  xy: 582, 191
+  size: 17, 15
+  orig: 17, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart04
+  rotate: false
+  xy: 582, 208
+  size: 21, 43
+  orig: 21, 43
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart05
+  rotate: true
+  xy: 623, 241
+  size: 10, 15
+  orig: 10, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart06
+  rotate: false
+  xy: 132, 81
+  size: 12, 11
+  orig: 12, 11
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart07
+  rotate: false
+  xy: 605, 221
+  size: 12, 15
+  orig: 12, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart08
+  rotate: false
+  xy: 605, 238
+  size: 16, 13
+  orig: 16, 13
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart09
+  rotate: false
+  xy: 132, 106
+  size: 24, 10
+  orig: 24, 10
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingHandPart10
+  rotate: false
+  xy: 132, 94
+  size: 19, 10
+  orig: 19, 10
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingLight01
+  rotate: false
+  xy: 153, 98
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingLight02
+  rotate: true
+  xy: 2, 2
+  size: 114, 128
+  orig: 114, 128
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingR
+  rotate: false
+  xy: 147, 118
+  size: 143, 133
+  orig: 143, 133
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingV
+  rotate: false
+  xy: 292, 118
+  size: 143, 133
+  orig: 143, 133
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTrainingY
+  rotate: false
+  xy: 437, 118
+  size: 143, 133
+  orig: 143, 133
+  offset: 0, 0
+  index: -1

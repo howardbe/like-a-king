@@ -1,0 +1,1133 @@
+
+King.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+KingAssets/Custom/0_SEPARATE/assBrown
+  rotate: true
+  xy: 536, 536
+  size: 69, 37
+  orig: 69, 37
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/assDark
+  rotate: false
+  xy: 683, 479
+  size: 69, 37
+  orig: 69, 37
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/assGrey
+  rotate: false
+  xy: 256, 661
+  size: 69, 38
+  orig: 69, 38
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/beltLeatherDark
+  rotate: true
+  xy: 122, 326
+  size: 153, 29
+  orig: 153, 29
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/beltUndead
+  rotate: true
+  xy: 121, 108
+  size: 153, 29
+  orig: 153, 29
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/bodyHuman
+  rotate: false
+  xy: 343, 786
+  size: 153, 109
+  orig: 153, 109
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/bodyOrc
+  rotate: false
+  xy: 498, 786
+  size: 153, 109
+  orig: 153, 109
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/bodyUndead
+  rotate: true
+  xy: 764, 747
+  size: 152, 109
+  orig: 152, 109
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftan
+  rotate: false
+  xy: 343, 676
+  size: 153, 108
+  orig: 153, 108
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanBottomRight
+  rotate: true
+  xy: 249, 328
+  size: 64, 76
+  orig: 64, 76
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanBottomRightBrown
+  rotate: false
+  xy: 327, 329
+  size: 64, 76
+  orig: 64, 76
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanBottomRightGreen
+  rotate: false
+  xy: 393, 323
+  size: 64, 76
+  orig: 64, 76
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanBrown
+  rotate: false
+  xy: 498, 675
+  size: 153, 109
+  orig: 153, 109
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanGreen
+  rotate: true
+  xy: 653, 742
+  size: 153, 109
+  orig: 153, 109
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanHand
+  rotate: false
+  xy: 800, 329
+  size: 47, 44
+  orig: 47, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanHandBrown
+  rotate: false
+  xy: 849, 329
+  size: 47, 44
+  orig: 47, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanHandGreen
+  rotate: true
+  xy: 915, 458
+  size: 47, 44
+  orig: 47, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanKneeLeftBrown
+  rotate: true
+  xy: 121, 15
+  size: 91, 67
+  orig: 91, 67
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanKneeLeftGreen
+  rotate: true
+  xy: 190, 15
+  size: 91, 67
+  orig: 91, 67
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanKneeRightBrown
+  rotate: false
+  xy: 122, 263
+  size: 81, 50
+  orig: 81, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanKneeRightGreen
+  rotate: false
+  xy: 205, 263
+  size: 81, 50
+  orig: 81, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanLapel
+  rotate: true
+  xy: 319, 497
+  size: 34, 94
+  orig: 34, 94
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanLapel2
+  rotate: true
+  xy: 683, 357
+  size: 32, 56
+  orig: 32, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanLapel2Brown
+  rotate: false
+  xy: 736, 586
+  size: 32, 57
+  orig: 32, 57
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanLapel2Green
+  rotate: true
+  xy: 683, 324
+  size: 31, 56
+  orig: 31, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanLapelBrown
+  rotate: false
+  xy: 393, 401
+  size: 34, 94
+  orig: 34, 94
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanLapelGreen
+  rotate: false
+  xy: 476, 27
+  size: 32, 81
+  orig: 32, 81
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanShoulder
+  rotate: false
+  xy: 962, 486
+  size: 57, 44
+  orig: 57, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanShoulderBrown
+  rotate: false
+  xy: 741, 387
+  size: 57, 44
+  orig: 57, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanShoulderGreen
+  rotate: false
+  xy: 741, 341
+  size: 57, 44
+  orig: 57, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanSleeveBrightFront
+  rotate: true
+  xy: 799, 280
+  size: 47, 49
+  orig: 47, 49
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanSleeveBrightSide
+  rotate: true
+  xy: 569, 612
+  size: 28, 53
+  orig: 28, 53
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanSleeveFront
+  rotate: false
+  xy: 575, 536
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanSleeveFrontDark
+  rotate: false
+  xy: 850, 279
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanSleeveSide
+  rotate: true
+  xy: 962, 532
+  size: 36, 60
+  orig: 36, 60
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/caftanSleeveSideDark
+  rotate: true
+  xy: 629, 339
+  size: 28, 52
+  orig: 28, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/collarHuman
+  rotate: true
+  xy: 128, 661
+  size: 197, 126
+  orig: 197, 126
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/collarOrc
+  rotate: false
+  xy: 302, 897
+  size: 197, 125
+  orig: 197, 125
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/collarUndead
+  rotate: false
+  xy: 501, 897
+  size: 197, 125
+  orig: 197, 125
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/eyeBgUndead
+  rotate: true
+  xy: 985, 319
+  size: 36, 37
+  orig: 36, 37
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/eyeUndead
+  rotate: false
+  xy: 961, 398
+  size: 43, 36
+  orig: 43, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/eyeWrinkleLeftUndead
+  rotate: false
+  xy: 259, 2
+  size: 46, 18
+  orig: 46, 18
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/eyeWrinkleRightUndead
+  rotate: false
+  xy: 605, 649
+  size: 46, 24
+  orig: 46, 24
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/eyelidUndead
+  rotate: true
+  xy: 1002, 810
+  size: 45, 20
+  orig: 45, 20
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/guitarBlack
+  rotate: false
+  xy: 2, 263
+  size: 118, 375
+  orig: 118, 375
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/guitarBlackGlow
+  rotate: false
+  xy: 2, 640
+  size: 124, 382
+  orig: 124, 382
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/hairsUndead01
+  rotate: false
+  xy: 128, 860
+  size: 172, 162
+  orig: 172, 162
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/hairsUndead02
+  rotate: true
+  xy: 70, 15
+  size: 97, 49
+  orig: 97, 49
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/hairsUndead03
+  rotate: true
+  xy: 70, 2
+  size: 11, 61
+  orig: 11, 61
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/hairsUndead04
+  rotate: true
+  xy: 612, 427
+  size: 39, 68
+  orig: 39, 68
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/hairsUndead05
+  rotate: true
+  xy: 133, 3
+  size: 10, 91
+  orig: 10, 91
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/hairsUndead06
+  rotate: false
+  xy: 995, 916
+  size: 10, 106
+  orig: 10, 106
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman1
+  rotate: false
+  xy: 262, 486
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman10
+  rotate: false
+  xy: 562, 167
+  size: 64, 71
+  orig: 64, 71
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman11
+  rotate: true
+  xy: 153, 315
+  size: 53, 93
+  orig: 53, 93
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman12
+  rotate: false
+  xy: 322, 407
+  size: 69, 88
+  orig: 69, 88
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman13
+  rotate: true
+  xy: 906, 614
+  size: 33, 95
+  orig: 33, 95
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman15
+  rotate: true
+  xy: 367, 25
+  size: 83, 47
+  orig: 83, 47
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman16
+  rotate: false
+  xy: 207, 175
+  size: 53, 86
+  orig: 53, 86
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman2
+  rotate: false
+  xy: 898, 369
+  size: 49, 49
+  orig: 49, 49
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman3
+  rotate: true
+  xy: 480, 110
+  size: 55, 52
+  orig: 55, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman4
+  rotate: false
+  xy: 402, 110
+  size: 76, 55
+  orig: 76, 55
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman5
+  rotate: false
+  xy: 152, 108
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman6
+  rotate: true
+  xy: 372, 177
+  size: 84, 52
+  orig: 84, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman7
+  rotate: true
+  xy: 842, 504
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman8
+  rotate: false
+  xy: 288, 263
+  size: 56, 63
+  orig: 56, 63
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handHuman9
+  rotate: false
+  xy: 426, 167
+  size: 66, 69
+  orig: 66, 69
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc1
+  rotate: true
+  xy: 534, 110
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc10
+  rotate: true
+  xy: 625, 520
+  size: 64, 71
+  orig: 64, 71
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc11
+  rotate: false
+  xy: 152, 168
+  size: 53, 93
+  orig: 53, 93
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc12
+  rotate: true
+  xy: 446, 536
+  size: 69, 88
+  orig: 69, 88
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc13
+  rotate: true
+  xy: 472, 607
+  size: 33, 95
+  orig: 33, 95
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc15
+  rotate: true
+  xy: 510, 25
+  size: 83, 47
+  orig: 83, 47
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc16
+  rotate: false
+  xy: 262, 175
+  size: 53, 86
+  orig: 53, 86
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc2
+  rotate: false
+  xy: 607, 240
+  size: 49, 50
+  orig: 49, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc3
+  rotate: true
+  xy: 629, 369
+  size: 56, 52
+  orig: 56, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc4
+  rotate: true
+  xy: 550, 240
+  size: 76, 55
+  orig: 76, 55
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc5
+  rotate: false
+  xy: 346, 263
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc6
+  rotate: true
+  xy: 259, 22
+  size: 84, 52
+  orig: 84, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc7
+  rotate: false
+  xy: 612, 468
+  size: 69, 50
+  orig: 69, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc8
+  rotate: false
+  xy: 344, 110
+  size: 56, 63
+  orig: 56, 63
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handOrc9
+  rotate: false
+  xy: 494, 167
+  size: 66, 69
+  orig: 66, 69
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead1
+  rotate: true
+  xy: 592, 110
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead10
+  rotate: true
+  xy: 769, 515
+  size: 64, 71
+  orig: 64, 71
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead11
+  rotate: false
+  xy: 500, 406
+  size: 53, 93
+  orig: 53, 93
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead12
+  rotate: false
+  xy: 429, 411
+  size: 69, 88
+  orig: 69, 88
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead13
+  rotate: true
+  xy: 446, 501
+  size: 33, 95
+  orig: 33, 95
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead15
+  rotate: true
+  xy: 559, 25
+  size: 83, 47
+  orig: 83, 47
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead16
+  rotate: false
+  xy: 317, 175
+  size: 53, 86
+  orig: 53, 86
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead2
+  rotate: true
+  xy: 961, 436
+  size: 48, 50
+  orig: 48, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead3
+  rotate: false
+  xy: 683, 391
+  size: 56, 52
+  orig: 56, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead4
+  rotate: true
+  xy: 555, 423
+  size: 76, 55
+  orig: 76, 55
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead5
+  rotate: true
+  xy: 416, 30
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead6
+  rotate: true
+  xy: 313, 24
+  size: 84, 52
+  orig: 84, 52
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead7
+  rotate: true
+  xy: 249, 394
+  size: 90, 71
+  orig: 90, 71
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead8
+  rotate: false
+  xy: 845, 575
+  size: 56, 63
+  orig: 56, 63
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/handUndead9
+  rotate: true
+  xy: 698, 518
+  size: 66, 69
+  orig: 66, 69
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/headOrcRed
+  rotate: true
+  xy: 2, 114
+  size: 147, 117
+  orig: 147, 117
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/headUndead
+  rotate: false
+  xy: 875, 777
+  size: 125, 126
+  orig: 125, 126
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/legLeftOrc
+  rotate: true
+  xy: 661, 586
+  size: 57, 73
+  orig: 57, 73
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/legLeftUndead
+  rotate: true
+  xy: 770, 581
+  size: 57, 73
+  orig: 57, 73
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/legRightOrc
+  rotate: true
+  xy: 268, 110
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/legRightUndead
+  rotate: false
+  xy: 426, 238
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/legShieldUndead
+  rotate: false
+  xy: 899, 286
+  size: 41, 43
+  orig: 41, 43
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman3
+  rotate: true
+  xy: 2, 2
+  size: 110, 66
+  orig: 110, 66
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman4
+  rotate: false
+  xy: 875, 747
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman5
+  rotate: false
+  xy: 653, 645
+  size: 115, 95
+  orig: 115, 95
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman6
+  rotate: true
+  xy: 232, 108
+  size: 65, 34
+  orig: 65, 34
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman7
+  rotate: true
+  xy: 438, 579
+  size: 53, 6
+  orig: 53, 6
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman7Tongue
+  rotate: false
+  xy: 977, 570
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthHuman8
+  rotate: false
+  xy: 741, 292
+  size: 56, 47
+  orig: 56, 47
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc3
+  rotate: false
+  xy: 319, 579
+  size: 117, 53
+  orig: 117, 53
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc4
+  rotate: true
+  xy: 416, 2
+  size: 26, 37
+  orig: 26, 37
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc5
+  rotate: true
+  xy: 147, 544
+  size: 115, 94
+  orig: 115, 94
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc6
+  rotate: true
+  xy: 1003, 743
+  size: 65, 19
+  orig: 65, 19
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc7
+  rotate: true
+  xy: 1003, 688
+  size: 53, 6
+  orig: 53, 6
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc7Tongue
+  rotate: false
+  xy: 816, 433
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthOrc8
+  rotate: true
+  xy: 800, 375
+  size: 56, 47
+  orig: 56, 47
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead1
+  rotate: true
+  xy: 628, 182
+  size: 56, 31
+  orig: 56, 31
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead3
+  rotate: false
+  xy: 543, 501
+  size: 66, 33
+  orig: 66, 33
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead4
+  rotate: true
+  xy: 564, 318
+  size: 27, 26
+  orig: 27, 26
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead5
+  rotate: true
+  xy: 153, 370
+  size: 115, 94
+  orig: 115, 94
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead6
+  rotate: false
+  xy: 754, 477
+  size: 65, 36
+  orig: 65, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead7
+  rotate: true
+  xy: 1007, 945
+  size: 53, 6
+  orig: 53, 6
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead7Tongue
+  rotate: true
+  xy: 607, 292
+  size: 45, 42
+  orig: 45, 42
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/mouthUndead8
+  rotate: true
+  xy: 849, 375
+  size: 56, 47
+  orig: 56, 47
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/necklaceBone
+  rotate: true
+  xy: 243, 544
+  size: 115, 74
+  orig: 115, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/necklaceGold
+  rotate: false
+  xy: 319, 533
+  size: 125, 44
+  orig: 125, 44
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/necklaceUndead
+  rotate: false
+  xy: 903, 571
+  size: 72, 41
+  orig: 72, 41
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/noseOrcRed
+  rotate: true
+  xy: 1006, 412
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/noseUndead
+  rotate: true
+  xy: 1006, 389
+  size: 21, 16
+  orig: 21, 16
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/0_SEPARATE/skull
+  rotate: true
+  xy: 700, 901
+  size: 121, 144
+  orig: 121, 144
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FL
+  rotate: false
+  xy: 491, 238
+  size: 57, 74
+  orig: 57, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FLbg
+  rotate: false
+  xy: 894, 507
+  size: 66, 62
+  orig: 66, 62
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FR
+  rotate: false
+  xy: 564, 347
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FRbg
+  rotate: false
+  xy: 752, 433
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03KL
+  rotate: true
+  xy: 494, 318
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03KR
+  rotate: true
+  xy: 608, 27
+  size: 81, 51
+  orig: 81, 51
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/common/brow
+  rotate: true
+  xy: 863, 450
+  size: 52, 50
+  orig: 52, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/common/crownShadow
+  rotate: true
+  xy: 459, 314
+  size: 95, 33
+  orig: 95, 33
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/hats/hat02
+  rotate: true
+  xy: 906, 649
+  size: 126, 95
+  orig: 126, 95
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/HumanEyelid
+  rotate: false
+  xy: 367, 2
+  size: 43, 21
+  orig: 43, 21
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanEye
+  rotate: false
+  xy: 915, 420
+  size: 44, 36
+  orig: 44, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanEyeBall
+  rotate: false
+  xy: 426, 314
+  size: 9, 7
+  orig: 9, 7
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanEyeBg
+  rotate: false
+  xy: 942, 280
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHairs/humanHairs01
+  rotate: true
+  xy: 949, 357
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHairs/humanHairs01B2
+  rotate: true
+  xy: 256, 701
+  size: 157, 85
+  orig: 157, 85
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHairs/humanHairs01M
+  rotate: false
+  xy: 327, 634
+  size: 143, 40
+  orig: 143, 40
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHead2
+  rotate: false
+  xy: 770, 640
+  size: 134, 105
+  orig: 134, 105
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanMouth2
+  rotate: false
+  xy: 605, 642
+  size: 29, 5
+  orig: 29, 5
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanNose2
+  rotate: false
+  xy: 302, 875
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcEye
+  rotate: false
+  xy: 898, 331
+  size: 44, 36
+  orig: 44, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcEyelid
+  rotate: false
+  xy: 313, 2
+  size: 43, 20
+  orig: 43, 20
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcHairs/orcHairs012
+  rotate: true
+  xy: 944, 318
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcHairs/orcHairs01B2
+  rotate: false
+  xy: 147, 487
+  size: 113, 55
+  orig: 113, 55
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcHead2
+  rotate: false
+  xy: 846, 905
+  size: 147, 117
+  orig: 147, 117
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcMouth2
+  rotate: false
+  xy: 472, 642
+  size: 131, 31
+  orig: 131, 31
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcNose2
+  rotate: true
+  xy: 1007, 1000
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/scars/scar01
+  rotate: true
+  xy: 683, 445
+  size: 32, 67
+  orig: 32, 67
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/scars/scar02
+  rotate: false
+  xy: 1002, 857
+  size: 20, 57
+  orig: 20, 57
+  offset: 0, 0
+  index: -1
+KingAssets/kvShadow1
+  rotate: true
+  xy: 122, 481
+  size: 157, 23
+  orig: 157, 23
+  offset: 0, 0
+  index: -1

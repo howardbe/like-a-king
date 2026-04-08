@@ -1,0 +1,363 @@
+
+hoverUndeads.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0_Z_01
+  rotate: false
+  xy: 511, 799
+  size: 84, 99
+  orig: 84, 99
+  offset: 0, 0
+  index: -1
+0_Z_02
+  rotate: false
+  xy: 430, 676
+  size: 76, 88
+  orig: 76, 88
+  offset: 0, 0
+  index: -1
+0_Z_03
+  rotate: true
+  xy: 171, 441
+  size: 12, 54
+  orig: 12, 54
+  offset: 0, 0
+  index: -1
+ExplosionParts01
+  rotate: false
+  xy: 308, 382
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ExplosionParts02
+  rotate: false
+  xy: 2, 133
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ExplosionParts03
+  rotate: false
+  xy: 2, 813
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+ExplosionParts04
+  rotate: true
+  xy: 511, 758
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+ExplosionParts07
+  rotate: true
+  xy: 597, 857
+  size: 50, 48
+  orig: 50, 48
+  offset: 0, 0
+  index: -1
+ExplosionParts08
+  rotate: false
+  xy: 430, 617
+  size: 60, 57
+  orig: 60, 57
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 2, 611
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ExplosionParts11
+  rotate: true
+  xy: 308, 484
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+ExplosionParts12
+  rotate: true
+  xy: 967, 915
+  size: 106, 40
+  orig: 106, 40
+  offset: 0, 0
+  index: -1
+MBE/MBE_beam
+  rotate: true
+  xy: 460, 900
+  size: 7, 134
+  orig: 7, 134
+  offset: 0, 0
+  index: -1
+MBE/MBE_column
+  rotate: true
+  xy: 212, 893
+  size: 128, 246
+  orig: 128, 246
+  offset: 0, 0
+  index: -1
+MBE/MBE_dot
+  rotate: true
+  xy: 367, 597
+  size: 15, 24
+  orig: 15, 24
+  offset: 0, 0
+  index: -1
+MBE/MBE_groundRune
+  rotate: false
+  xy: 2, 41
+  size: 151, 90
+  orig: 151, 90
+  offset: 0, 0
+  index: -1
+MBE/MBE_radialLift
+  rotate: true
+  xy: 353, 730
+  size: 136, 66
+  orig: 136, 66
+  offset: 0, 0
+  index: -1
+MBE/MBE_radialWave
+  rotate: false
+  xy: 460, 909
+  size: 186, 112
+  orig: 186, 112
+  offset: 0, 0
+  index: -1
+MBE/MBE_rune
+  rotate: false
+  xy: 345, 614
+  size: 83, 114
+  orig: 83, 114
+  offset: 0, 0
+  index: -1
+Undeads/BPUbody
+  rotate: false
+  xy: 596, 723
+  size: 40, 41
+  orig: 40, 41
+  offset: 0, 0
+  index: -1
+Undeads/BPUhandBack
+  rotate: false
+  xy: 597, 799
+  size: 36, 56
+  orig: 36, 56
+  offset: 0, 0
+  index: -1
+Undeads/BPUhandFront
+  rotate: false
+  xy: 560, 697
+  size: 34, 59
+  orig: 34, 59
+  offset: 0, 0
+  index: -1
+Undeads/BPUhead
+  rotate: false
+  xy: 508, 695
+  size: 50, 61
+  orig: 50, 61
+  offset: 0, 0
+  index: -1
+Undeads/BPUmagic
+  rotate: false
+  xy: 537, 670
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+Undeads/BPUmagic2
+  rotate: false
+  xy: 176, 397
+  size: 43, 42
+  orig: 43, 42
+  offset: 0, 0
+  index: -1
+Undeads/BPUmagicCircle
+  rotate: false
+  xy: 2, 441
+  size: 167, 168
+  orig: 167, 168
+  offset: 0, 0
+  index: -1
+Undeads/BPUpants
+  rotate: false
+  xy: 593, 766
+  size: 48, 31
+  orig: 48, 31
+  offset: 0, 0
+  index: -1
+Undeads/BPUsash
+  rotate: true
+  xy: 440, 868
+  size: 23, 27
+  orig: 23, 27
+  offset: 0, 0
+  index: -1
+Undeads/BPUsashR
+  rotate: true
+  xy: 123, 17
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+Undeads/BPUsashV
+  rotate: true
+  xy: 508, 670
+  size: 23, 27
+  orig: 23, 27
+  offset: 0, 0
+  index: -1
+Undeads/BPUsashY
+  rotate: true
+  xy: 562, 673
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+Undeads/BPUscarfPart1
+  rotate: false
+  xy: 154, 344
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1
+Undeads/BPUscarfPart2
+  rotate: true
+  xy: 171, 599
+  size: 10, 24
+  orig: 10, 24
+  offset: 0, 0
+  index: -1
+Undeads/BPUscarfPart3
+  rotate: false
+  xy: 967, 885
+  size: 42, 28
+  orig: 42, 28
+  offset: 0, 0
+  index: -1
+Undeads/BPUscarfPart4
+  rotate: false
+  xy: 345, 596
+  size: 20, 16
+  orig: 20, 16
+  offset: 0, 0
+  index: -1
+Undeads/BPUscarfPart5
+  rotate: true
+  xy: 227, 443
+  size: 10, 18
+  orig: 10, 18
+  offset: 0, 0
+  index: -1
+Undeads/BPUscarfPart6
+  rotate: false
+  xy: 469, 872
+  size: 34, 26
+  orig: 34, 26
+  offset: 0, 0
+  index: -1
+Undeads/BPUshadow
+  rotate: true
+  xy: 154, 367
+  size: 72, 20
+  orig: 72, 20
+  offset: 0, 0
+  index: -1
+Undeads/BPUshoulderBack
+  rotate: true
+  xy: 2, 2
+  size: 18, 37
+  orig: 18, 37
+  offset: 0, 0
+  index: -1
+Undeads/BPUshoulderFront
+  rotate: true
+  xy: 176, 366
+  size: 29, 48
+  orig: 29, 48
+  offset: 0, 0
+  index: -1
+crownBlue
+  rotate: true
+  xy: 826, 886
+  size: 135, 139
+  orig: 135, 139
+  offset: 0, 0
+  index: -1
+crownRed
+  rotate: true
+  xy: 212, 732
+  size: 134, 139
+  orig: 134, 139
+  offset: 0, 0
+  index: -1
+crownSpark
+  rotate: true
+  xy: 596, 697
+  size: 24, 43
+  orig: 24, 43
+  offset: 0, 0
+  index: -1
+crownViolet
+  rotate: true
+  xy: 204, 596
+  size: 134, 139
+  orig: 134, 139
+  offset: 0, 0
+  index: -1
+crownYellow
+  rotate: false
+  xy: 171, 455
+  size: 135, 139
+  orig: 135, 139
+  offset: 0, 0
+  index: -1
+effectSmoke
+  rotate: true
+  xy: 421, 766
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+effectSmoke2
+  rotate: true
+  xy: 421, 766
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+flagStartFlag
+  rotate: true
+  xy: 648, 912
+  size: 109, 176
+  orig: 109, 176
+  offset: 0, 0
+  index: -1
+flagStartStick
+  rotate: true
+  xy: 212, 868
+  size: 23, 226
+  orig: 23, 226
+  offset: 0, 0
+  index: -1
+flagStartStick2
+  rotate: false
+  xy: 2, 22
+  size: 119, 17
+  orig: 119, 17
+  offset: 0, 0
+  index: -1
+flagSurrenderFlag
+  rotate: false
+  xy: 2, 285
+  size: 150, 154
+  orig: 150, 154
+  offset: 0, 0
+  index: -1

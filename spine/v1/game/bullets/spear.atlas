@@ -1,0 +1,69 @@
+
+spear.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitRound
+  rotate: false
+  xy: 346, 30
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitWave
+  rotate: false
+  xy: 276, 10
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Hit
+  rotate: false
+  xy: 184, 2
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+projectilesAssets/oWspear1
+  rotate: true
+  xy: 2, 79
+  size: 29, 180
+  orig: 29, 180
+  offset: 0, 0
+  index: -1
+projectilesAssets/oWspear1Cut
+  rotate: true
+  xy: 366, 94
+  size: 14, 107
+  orig: 14, 107
+  offset: 0, 0
+  index: -1
+projectilesAssets/oWspear1R
+  rotate: true
+  xy: 2, 49
+  size: 28, 180
+  orig: 28, 180
+  offset: 0, 0
+  index: -1
+projectilesAssets/oWspear1RCut
+  rotate: true
+  xy: 2, 4
+  size: 13, 107
+  orig: 13, 107
+  offset: 0, 0
+  index: -1
+projectilesAssets/oWspear1V
+  rotate: true
+  xy: 2, 19
+  size: 28, 180
+  orig: 28, 180
+  offset: 0, 0
+  index: -1
+projectilesAssets/oWspear1Y
+  rotate: true
+  xy: 184, 80
+  size: 28, 180
+  orig: 28, 180
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+obWarlordTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obWarlordTraining
+  rotate: false
+  xy: 2, 87
+  size: 137, 142
+  orig: 137, 142
+  offset: 0, 0
+  index: -1
+obWarlordTrainingLight1
+  rotate: false
+  xy: 2, 2
+  size: 124, 83
+  orig: 124, 83
+  offset: 0, 0
+  index: -1
+obWarlordTrainingLight2
+  rotate: false
+  xy: 558, 140
+  size: 78, 89
+  orig: 78, 89
+  offset: 0, 0
+  index: -1
+obWarlordTrainingR
+  rotate: false
+  xy: 141, 87
+  size: 137, 142
+  orig: 137, 142
+  offset: 0, 0
+  index: -1
+obWarlordTrainingV
+  rotate: false
+  xy: 419, 87
+  size: 137, 142
+  orig: 137, 142
+  offset: 0, 0
+  index: -1
+obWarlordTrainingY
+  rotate: false
+  xy: 280, 87
+  size: 137, 142
+  orig: 137, 142
+  offset: 0, 0
+  index: -1

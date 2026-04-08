@@ -1,0 +1,48 @@
+
+glave.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitCircle
+  rotate: false
+  xy: 94, 10
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Hit
+  rotate: false
+  xy: 2, 2
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+projectilesAssets/oVGlave1
+  rotate: false
+  xy: 165, 14
+  size: 66, 64
+  orig: 66, 64
+  offset: 0, 0
+  index: -1
+projectilesAssets/oVGlave1R
+  rotate: false
+  xy: 165, 14
+  size: 66, 64
+  orig: 66, 64
+  offset: 0, 0
+  index: -1
+projectilesAssets/oVGlave1V
+  rotate: false
+  xy: 165, 14
+  size: 66, 64
+  orig: 66, 64
+  offset: 0, 0
+  index: -1
+projectilesAssets/oVGlave1Y
+  rotate: false
+  xy: 165, 14
+  size: 66, 64
+  orig: 66, 64
+  offset: 0, 0
+  index: -1

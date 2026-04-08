@@ -1,0 +1,48 @@
+
+hbWorkshop.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbWorkshop
+  rotate: true
+  xy: 2, 2
+  size: 122, 136
+  orig: 122, 136
+  offset: 0, 0
+  index: -1
+hbWorkshopLight1
+  rotate: false
+  xy: 554, 27
+  size: 33, 45
+  orig: 33, 45
+  offset: 0, 0
+  index: -1
+hbWorkshopLight2
+  rotate: false
+  xy: 554, 74
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+hbWorkshopR
+  rotate: true
+  xy: 140, 2
+  size: 122, 136
+  orig: 122, 136
+  offset: 0, 0
+  index: -1
+hbWorkshopV
+  rotate: true
+  xy: 278, 2
+  size: 122, 136
+  orig: 122, 136
+  offset: 0, 0
+  index: -1
+hbWorkshopY
+  rotate: true
+  xy: 416, 2
+  size: 122, 136
+  orig: 122, 136
+  offset: 0, 0
+  index: -1

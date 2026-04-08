@@ -1,0 +1,97 @@
+
+hbDummyTower.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbDummyTowerBody1
+  rotate: false
+  xy: 77, 101
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+hbDummyTowerBody1R
+  rotate: false
+  xy: 152, 175
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+hbDummyTowerBody1V
+  rotate: false
+  xy: 77, 29
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+hbDummyTowerBody1Y
+  rotate: true
+  xy: 150, 100
+  size: 71, 70
+  orig: 71, 70
+  offset: 0, 0
+  index: -1
+hbDummyTowerDress1
+  rotate: true
+  xy: 225, 213
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+hbDummyTowerFoot1
+  rotate: true
+  xy: 2, 2
+  size: 21, 39
+  orig: 21, 39
+  offset: 0, 0
+  index: -1
+hbDummyTowerHandLeft1
+  rotate: true
+  xy: 150, 40
+  size: 15, 37
+  orig: 15, 37
+  offset: 0, 0
+  index: -1
+hbDummyTowerHandRight1
+  rotate: false
+  xy: 225, 178
+  size: 18, 33
+  orig: 18, 33
+  offset: 0, 0
+  index: -1
+hbDummyTowerHead1
+  rotate: false
+  xy: 2, 173
+  size: 73, 72
+  orig: 73, 72
+  offset: 0, 0
+  index: -1
+hbDummyTowerHead1R
+  rotate: false
+  xy: 2, 99
+  size: 73, 72
+  orig: 73, 72
+  offset: 0, 0
+  index: -1
+hbDummyTowerHead1V
+  rotate: false
+  xy: 77, 173
+  size: 73, 72
+  orig: 73, 72
+  offset: 0, 0
+  index: -1
+hbDummyTowerHead1Y
+  rotate: false
+  xy: 2, 25
+  size: 73, 72
+  orig: 73, 72
+  offset: 0, 0
+  index: -1
+hbDummyTowerShadow
+  rotate: false
+  xy: 150, 57
+  size: 60, 41
+  orig: 60, 41
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+obGruntTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obGruntTraining
+  rotate: false
+  xy: 2, 55
+  size: 132, 162
+  orig: 132, 162
+  offset: 0, 0
+  index: -1
+obGruntTrainingLight1
+  rotate: false
+  xy: 58, 13
+  size: 41, 40
+  orig: 41, 40
+  offset: 0, 0
+  index: -1
+obGruntTrainingLight2
+  rotate: false
+  xy: 538, 172
+  size: 59, 45
+  orig: 59, 45
+  offset: 0, 0
+  index: -1
+obGruntTrainingLight3
+  rotate: false
+  xy: 2, 2
+  size: 54, 51
+  orig: 54, 51
+  offset: 0, 0
+  index: -1
+obGruntTrainingR
+  rotate: false
+  xy: 136, 55
+  size: 132, 162
+  orig: 132, 162
+  offset: 0, 0
+  index: -1
+obGruntTrainingV
+  rotate: false
+  xy: 270, 55
+  size: 132, 162
+  orig: 132, 162
+  offset: 0, 0
+  index: -1
+obGruntTrainingY
+  rotate: false
+  xy: 404, 55
+  size: 132, 162
+  orig: 132, 162
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+obHunterTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obHunterTraining
+  rotate: false
+  xy: 2, 103
+  size: 142, 144
+  orig: 142, 144
+  offset: 0, 0
+  index: -1
+obHunterTrainingLight01
+  rotate: false
+  xy: 2, 49
+  size: 61, 52
+  orig: 61, 52
+  offset: 0, 0
+  index: -1
+obHunterTrainingLight02
+  rotate: false
+  xy: 2, 2
+  size: 54, 45
+  orig: 54, 45
+  offset: 0, 0
+  index: -1
+obHunterTrainingLight03
+  rotate: false
+  xy: 578, 199
+  size: 53, 48
+  orig: 53, 48
+  offset: 0, 0
+  index: -1
+obHunterTrainingR
+  rotate: false
+  xy: 146, 103
+  size: 142, 144
+  orig: 142, 144
+  offset: 0, 0
+  index: -1
+obHunterTrainingV
+  rotate: false
+  xy: 290, 103
+  size: 142, 144
+  orig: 142, 144
+  offset: 0, 0
+  index: -1
+obHunterTrainingY
+  rotate: false
+  xy: 434, 103
+  size: 142, 144
+  orig: 142, 144
+  offset: 0, 0
+  index: -1

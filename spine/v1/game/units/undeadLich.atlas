@@ -1,0 +1,349 @@
+
+undeadLich.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UnitsAssets/undeads/Lich/darkSmoke
+  rotate: false
+  xy: 134, 26
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLbody
+  rotate: true
+  xy: 908, 74
+  size: 52, 49
+  orig: 52, 49
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLbook
+  rotate: true
+  xy: 694, 59
+  size: 67, 54
+  orig: 67, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLbookR
+  rotate: false
+  xy: 698, 3
+  size: 67, 54
+  orig: 67, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLbookV
+  rotate: true
+  xy: 750, 59
+  size: 67, 54
+  orig: 67, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLbookY
+  rotate: false
+  xy: 767, 3
+  size: 67, 54
+  orig: 67, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLcross
+  rotate: true
+  xy: 2, 10
+  size: 116, 130
+  orig: 116, 130
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLdress
+  rotate: true
+  xy: 806, 70
+  size: 56, 49
+  orig: 56, 49
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLdressR
+  rotate: true
+  xy: 836, 12
+  size: 56, 49
+  orig: 56, 49
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLdressV
+  rotate: true
+  xy: 887, 12
+  size: 56, 48
+  orig: 56, 48
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLdressY
+  rotate: true
+  xy: 857, 70
+  size: 56, 49
+  orig: 56, 49
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflame1
+  rotate: true
+  xy: 309, 3
+  size: 41, 29
+  orig: 41, 29
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflame2
+  rotate: false
+  xy: 434, 11
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflame3
+  rotate: false
+  xy: 984, 60
+  size: 23, 17
+  orig: 23, 17
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflame4
+  rotate: false
+  xy: 201, 5
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflame5
+  rotate: false
+  xy: 236, 28
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameR1
+  rotate: true
+  xy: 340, 3
+  size: 41, 29
+  orig: 41, 29
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameR2
+  rotate: false
+  xy: 468, 11
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameR3
+  rotate: false
+  xy: 959, 57
+  size: 23, 17
+  orig: 23, 17
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameR4
+  rotate: false
+  xy: 229, 5
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameR5
+  rotate: false
+  xy: 248, 28
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameV1
+  rotate: true
+  xy: 402, 4
+  size: 40, 30
+  orig: 40, 30
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameV2
+  rotate: false
+  xy: 534, 13
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameV3
+  rotate: true
+  xy: 257, 3
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameV4
+  rotate: false
+  xy: 172, 5
+  size: 27, 19
+  orig: 27, 19
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameV5
+  rotate: false
+  xy: 256, 37
+  size: 10, 7
+  orig: 10, 7
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameY1
+  rotate: true
+  xy: 371, 3
+  size: 41, 29
+  orig: 41, 29
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameY2
+  rotate: false
+  xy: 568, 13
+  size: 32, 33
+  orig: 32, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameY3
+  rotate: false
+  xy: 959, 76
+  size: 23, 18
+  orig: 23, 18
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameY4
+  rotate: false
+  xy: 994, 79
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLflameY5
+  rotate: false
+  xy: 2, 2
+  size: 10, 6
+  orig: 10, 6
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhandBook
+  rotate: false
+  xy: 994, 100
+  size: 28, 26
+  orig: 28, 26
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhandFront
+  rotate: false
+  xy: 502, 2
+  size: 30, 44
+  orig: 30, 44
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhandFrontFlamed
+  rotate: false
+  xy: 602, 13
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhandFrontFlamedR
+  rotate: false
+  xy: 634, 13
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhandFrontFlamedV
+  rotate: false
+  xy: 666, 13
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhandFrontFlamedY
+  rotate: true
+  xy: 959, 96
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLhead
+  rotate: false
+  xy: 380, 46
+  size: 59, 80
+  orig: 59, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLheadR
+  rotate: false
+  xy: 256, 46
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLheadV
+  rotate: false
+  xy: 441, 46
+  size: 59, 80
+  orig: 59, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLheadY
+  rotate: false
+  xy: 318, 46
+  size: 60, 80
+  orig: 60, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLjaw
+  rotate: true
+  xy: 1009, 58
+  size: 19, 12
+  orig: 19, 12
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLshadow
+  rotate: true
+  xy: 236, 37
+  size: 89, 18
+  orig: 89, 18
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLshoulderBack
+  rotate: false
+  xy: 277, 3
+  size: 30, 41
+  orig: 30, 41
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/uLshoulderFront
+  rotate: false
+  xy: 134, 4
+  size: 36, 20
+  orig: 36, 20
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/ulProjectile
+  rotate: true
+  xy: 502, 48
+  size: 78, 46
+  orig: 78, 46
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/ulProjectileR
+  rotate: true
+  xy: 550, 48
+  size: 78, 46
+  orig: 78, 46
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/ulProjectileV
+  rotate: true
+  xy: 598, 48
+  size: 78, 46
+  orig: 78, 46
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Lich/ulProjectileY
+  rotate: true
+  xy: 646, 48
+  size: 78, 46
+  orig: 78, 46
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+{"frames": {
+
+"background_humanMenuBorders.png":
+{
+	"frame": {"x":3,"y":3,"w":286,"h":1080},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":286,"h":1080},
+	"sourceSize": {"w":286,"h":1080}
+},
+"ratePopup_backAsset3.png":
+{
+	"frame": {"x":295,"y":3,"w":435,"h":825},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":435,"h":825},
+	"sourceSize": {"w":435,"h":825}
+},
+"shopMenu_itemBackPinyata10.png":
+{
+	"frame": {"x":736,"y":3,"w":386,"h":584},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":79,"w":386,"h":584},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_itemBackResourcesPack.png":
+{
+	"frame": {"x":1128,"y":3,"w":386,"h":663},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":386,"h":663},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_purchaseBonusItem.png":
+{
+	"frame": {"x":1520,"y":3,"w":386,"h":663},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":386,"h":663},
+	"sourceSize": {"w":386,"h":663}
+}},
+"animations": {
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "main-5-v1.png",
+	"format": "RGBA8888",
+	"size": {"w":1909,"h":1086},
+	"scale": "1",
+	"related_multi_packs": [ "main-1-v1.json", "main-2-v1.json", "main-3-v1.json", "main-4-v1.json", "main-6-v1.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:0ddd05a60bd7e97d786fa2e61d780f6f:8640c72ec03c2534ea44140b09a674ed:a0437c4ac7eb8e369edb8b5099b241fc$"
+}
+}

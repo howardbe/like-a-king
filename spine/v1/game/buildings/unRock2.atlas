@@ -1,0 +1,34 @@
+
+unRock2.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rock02UndeadsBlue
+  rotate: false
+  xy: 2, 2
+  size: 111, 145
+  orig: 111, 145
+  offset: 0, 0
+  index: -1
+rock02UndeadsRed
+  rotate: false
+  xy: 115, 2
+  size: 110, 145
+  orig: 110, 145
+  offset: 0, 0
+  index: -1
+rock02UndeadsViolet
+  rotate: false
+  xy: 227, 2
+  size: 110, 145
+  orig: 110, 145
+  offset: 0, 0
+  index: -1
+rock02UndeadsYellow
+  rotate: false
+  xy: 339, 2
+  size: 110, 145
+  orig: 110, 145
+  offset: 0, 0
+  index: -1

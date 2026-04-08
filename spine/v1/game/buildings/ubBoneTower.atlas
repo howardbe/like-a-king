@@ -1,0 +1,139 @@
+
+ubBoneTower.png
+size: 1024,128
+format: RGBA8888
+filter: MipMap,MipMap
+repeat: none
+Undeads/BPUmagic
+  rotate: false
+  xy: 746, 110
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTower
+  rotate: false
+  xy: 2, 24
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooBody
+  rotate: false
+  xy: 667, 87
+  size: 32, 39
+  orig: 32, 39
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooCrystal
+  rotate: false
+  xy: 2, 2
+  size: 15, 20
+  orig: 15, 20
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooHairs
+  rotate: false
+  xy: 617, 78
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooHandBack
+  rotate: false
+  xy: 523, 32
+  size: 13, 13
+  orig: 13, 13
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooHandFront
+  rotate: false
+  xy: 701, 88
+  size: 18, 14
+  orig: 18, 14
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooHead
+  rotate: false
+  xy: 567, 73
+  size: 48, 53
+  orig: 48, 53
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooMagicTail
+  rotate: false
+  xy: 523, 64
+  size: 42, 62
+  orig: 42, 62
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooPalmBack
+  rotate: false
+  xy: 36, 7
+  size: 15, 15
+  orig: 15, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooPalmFront
+  rotate: false
+  xy: 523, 47
+  size: 18, 15
+  orig: 18, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooShadow
+  rotate: false
+  xy: 701, 104
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooShoulderBack
+  rotate: false
+  xy: 418, 24
+  size: 13, 6
+  orig: 13, 6
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerBooShoulderFront
+  rotate: false
+  xy: 567, 64
+  size: 13, 7
+  orig: 13, 7
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerGlow
+  rotate: true
+  xy: 418, 32
+  size: 94, 103
+  orig: 94, 103
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerLight02
+  rotate: true
+  xy: 19, 2
+  size: 20, 15
+  orig: 20, 15
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerR
+  rotate: false
+  xy: 106, 24
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerV
+  rotate: false
+  xy: 210, 24
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+Undeads/ubBoneTowerY
+  rotate: false
+  xy: 314, 24
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1

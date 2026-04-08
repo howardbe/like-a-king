@@ -1,0 +1,209 @@
+
+goblin.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+goblinAssets/goblinBag
+  rotate: false
+  xy: 2, 4
+  size: 262, 250
+  orig: 262, 250
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinBagEnd
+  rotate: true
+  xy: 419, 133
+  size: 121, 153
+  orig: 121, 153
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinBlink
+  rotate: false
+  xy: 841, 121
+  size: 35, 60
+  orig: 35, 60
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinBody
+  rotate: false
+  xy: 574, 133
+  size: 143, 121
+  orig: 143, 121
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinBrowLeft
+  rotate: true
+  xy: 982, 210
+  size: 44, 40
+  orig: 44, 40
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinBrowRight
+  rotate: false
+  xy: 769, 81
+  size: 73, 38
+  orig: 73, 38
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEarBack
+  rotate: true
+  xy: 481, 66
+  size: 44, 123
+  orig: 44, 123
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEarFront
+  rotate: true
+  xy: 719, 121
+  size: 60, 120
+  orig: 60, 120
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEarFrontRing
+  rotate: false
+  xy: 685, 2
+  size: 24, 54
+  orig: 24, 54
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEyeDotLeft
+  rotate: true
+  xy: 711, 2
+  size: 8, 10
+  orig: 8, 10
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEyeDotRight
+  rotate: true
+  xy: 462, 15
+  size: 12, 17
+  orig: 12, 17
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEyeballLeft
+  rotate: false
+  xy: 844, 80
+  size: 41, 39
+  orig: 41, 39
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEyeballRight
+  rotate: true
+  xy: 711, 12
+  size: 61, 56
+  orig: 61, 56
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEyelidRightBottom
+  rotate: false
+  xy: 926, 125
+  size: 63, 28
+  orig: 63, 28
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinEyelidRightTop
+  rotate: false
+  xy: 926, 155
+  size: 63, 29
+  orig: 63, 29
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinFootBack
+  rotate: false
+  xy: 878, 134
+  size: 46, 50
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinFootFront
+  rotate: false
+  xy: 769, 27
+  size: 52, 52
+  orig: 52, 52
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinFurBack
+  rotate: false
+  xy: 481, 2
+  size: 56, 62
+  orig: 56, 62
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinFurFront
+  rotate: false
+  xy: 385, 29
+  size: 94, 81
+  orig: 94, 81
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinHairs
+  rotate: false
+  xy: 266, 14
+  size: 117, 99
+  orig: 117, 99
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinHandBack
+  rotate: true
+  xy: 864, 186
+  size: 68, 116
+  orig: 68, 116
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinHandFront
+  rotate: true
+  xy: 614, 58
+  size: 73, 77
+  orig: 73, 77
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinHeadBase
+  rotate: false
+  xy: 266, 115
+  size: 151, 139
+  orig: 151, 139
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinMouth
+  rotate: false
+  xy: 385, 2
+  size: 75, 25
+  orig: 75, 25
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinNose
+  rotate: false
+  xy: 693, 75
+  size: 74, 44
+  orig: 74, 44
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinShadow
+  rotate: false
+  xy: 419, 112
+  size: 193, 19
+  orig: 193, 19
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinShoulderBack
+  rotate: false
+  xy: 539, 3
+  size: 70, 61
+  orig: 70, 61
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinShoulderFront
+  rotate: false
+  xy: 611, 3
+  size: 72, 53
+  orig: 72, 53
+  offset: 0, 0
+  index: -1
+goblinAssets/goblinSmile
+  rotate: false
+  xy: 719, 183
+  size: 143, 71
+  orig: 143, 71
+  offset: 0, 0
+  index: -1

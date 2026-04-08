@@ -1,0 +1,181 @@
+
+undeadArcher.png
+size: 512,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+undeads/Skeleton/uSKarrow
+  rotate: true
+  xy: 2, 44
+  size: 18, 82
+  orig: 18, 82
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKarrowR
+  rotate: true
+  xy: 2, 25
+  size: 17, 82
+  orig: 17, 82
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKarrowV
+  rotate: true
+  xy: 2, 6
+  size: 17, 82
+  orig: 17, 82
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKarrowY
+  rotate: true
+  xy: 86, 45
+  size: 17, 82
+  orig: 17, 82
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKbody
+  rotate: true
+  xy: 86, 2
+  size: 41, 30
+  orig: 41, 30
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKbow
+  rotate: true
+  xy: 170, 33
+  size: 29, 70
+  orig: 29, 70
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKfoot
+  rotate: true
+  xy: 502, 44
+  size: 18, 8
+  orig: 18, 8
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKhandBack
+  rotate: true
+  xy: 369, 2
+  size: 30, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKhandFront
+  rotate: false
+  xy: 409, 2
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKhead
+  rotate: false
+  xy: 314, 17
+  size: 53, 45
+  orig: 53, 45
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKjaw
+  rotate: false
+  xy: 369, 34
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKleg
+  rotate: false
+  xy: 242, 2
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKmouth
+  rotate: true
+  xy: 409, 35
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKpelvis
+  rotate: true
+  xy: 474, 2
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKpelvisR
+  rotate: false
+  xy: 242, 23
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKpelvisV
+  rotate: true
+  xy: 454, 2
+  size: 31, 18
+  orig: 31, 18
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKpelvisY
+  rotate: true
+  xy: 434, 2
+  size: 31, 18
+  orig: 31, 18
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKquiver
+  rotate: true
+  xy: 118, 17
+  size: 26, 43
+  orig: 26, 43
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshadow
+  rotate: false
+  xy: 242, 43
+  size: 70, 19
+  orig: 70, 19
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshoulder
+  rotate: true
+  xy: 442, 35
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshoulderBack
+  rotate: false
+  xy: 193, 11
+  size: 25, 20
+  orig: 25, 20
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshoulderFront
+  rotate: true
+  xy: 220, 7
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshoulderR
+  rotate: true
+  xy: 472, 35
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshoulderV
+  rotate: false
+  xy: 163, 3
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+undeads/Skeleton/uSKshoulderY
+  rotate: false
+  xy: 276, 14
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1

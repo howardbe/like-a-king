@@ -1,0 +1,44 @@
+{"frames": {
+
+"postLoaderFront.png":
+{
+	"frame": {"x":173,"y":10,"w":78,"h":75},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":78,"h":75},
+	"sourceSize": {"w":85,"h":75}
+},
+"preloaderButton.png":
+{
+	"frame": {"x":369,"y":10,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"preloaderProgressBack.png":
+{
+	"frame": {"x":10,"y":10,"w":143,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":143,"h":96},
+	"sourceSize": {"w":143,"h":96}
+},
+"preloaderProgressFront.png":
+{
+	"frame": {"x":271,"y":10,"w":78,"h":75},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":78,"h":75},
+	"sourceSize": {"w":85,"h":75}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "loader-v1.png",
+	"format": "RGBA8888",
+	"size": {"w":439,"h":116},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:249d1847fd34a93180ae02a4c9aafbb4:4538d7cc636bdd1ca3d5ac8a29aa5554:ade732d1f60de3812f32505945cea46d$"
+}
+}

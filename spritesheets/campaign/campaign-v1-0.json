@@ -1,0 +1,176 @@
+{"frames": {
+
+"campaign_char_asya.png":
+{
+	"frame": {"x":1288,"y":1069,"w":575,"h":972},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":575,"h":972},
+	"sourceSize": {"w":575,"h":972}
+},
+"campaign_char_cranch.png":
+{
+	"frame": {"x":3,"y":224,"w":946,"h":981},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":946,"h":981},
+	"sourceSize": {"w":946,"h":981}
+},
+"campaign_char_ula.png":
+{
+	"frame": {"x":1090,"y":536,"w":527,"h":825},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":527,"h":825},
+	"sourceSize": {"w":527,"h":825}
+},
+"campaign_char_ula_kult.png":
+{
+	"frame": {"x":1101,"y":3,"w":527,"h":857},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":527,"h":857},
+	"sourceSize": {"w":527,"h":857}
+},
+"campaignMenu_bubble.png":
+{
+	"frame": {"x":990,"y":736,"w":92,"h":92},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":92,"h":92},
+	"sourceSize": {"w":92,"h":92}
+},
+"campaignMenu_closeBack.png":
+{
+	"frame": {"x":1869,"y":1069,"w":154,"h":120},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":154,"h":120},
+	"sourceSize": {"w":154,"h":120}
+},
+"campaignMenu_minimalBubblePic.png":
+{
+	"frame": {"x":1964,"y":3,"w":80,"h":20},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":80,"h":20},
+	"sourceSize": {"w":80,"h":20}
+},
+"campaignMenu_modeBtn_campaignUncheck.png":
+{
+	"frame": {"x":990,"y":834,"w":71,"h":250},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":69,"y":0,"w":71,"h":250},
+	"sourceSize": {"w":140,"h":250}
+},
+"campaignMenu_modeBtn_campaignСheck.png":
+{
+	"frame": {"x":990,"y":224,"w":94,"h":250},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":46,"y":0,"w":94,"h":250},
+	"sourceSize": {"w":140,"h":250}
+},
+"campaignMenu_modeBtn_questsUncheck.png":
+{
+	"frame": {"x":990,"y":1090,"w":71,"h":250},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":69,"y":0,"w":71,"h":250},
+	"sourceSize": {"w":140,"h":250}
+},
+"campaignMenu_modeBtn_questsСheck.png":
+{
+	"frame": {"x":990,"y":480,"w":94,"h":250},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":46,"y":0,"w":94,"h":250},
+	"sourceSize": {"w":140,"h":250}
+},
+"campaignMenu_paneBack.png":
+{
+	"frame": {"x":3,"y":3,"w":215,"h":1092},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":215,"h":1092},
+	"sourceSize": {"w":215,"h":1100}
+},
+"campaignMenu_paneCell_current.png":
+{
+	"frame": {"x":3,"y":1176,"w":853,"h":296},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":4,"w":853,"h":296},
+	"sourceSize": {"w":860,"h":305}
+},
+"campaignMenu_paneCell_done.png":
+{
+	"frame": {"x":521,"y":1176,"w":853,"h":159},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":853,"h":159},
+	"sourceSize": {"w":860,"h":160}
+},
+"campaignMenu_paneCell_next.png":
+{
+	"frame": {"x":305,"y":1176,"w":853,"h":210},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":0,"w":853,"h":210},
+	"sourceSize": {"w":860,"h":210}
+},
+"campaignMenu_paneCell_quest1.png":
+{
+	"frame": {"x":686,"y":1176,"w":852,"h":295},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":852,"h":295},
+	"sourceSize": {"w":860,"h":305}
+},
+"campaignMenu_paneCell_quest2.png":
+{
+	"frame": {"x":987,"y":1176,"w":852,"h":295},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":852,"h":295},
+	"sourceSize": {"w":860,"h":305}
+},
+"campaignMenu_progressFront.png":
+{
+	"frame": {"x":1964,"y":89,"w":20,"h":32},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":20,"h":32},
+	"sourceSize": {"w":20,"h":32}
+},
+"campaignMenu_pveIcon.png":
+{
+	"frame": {"x":1246,"y":1069,"w":70,"h":34},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":8,"w":70,"h":34},
+	"sourceSize": {"w":70,"h":50}
+},
+"campaignMenu_pvpIcon.png":
+{
+	"frame": {"x":1921,"y":536,"w":70,"h":33},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":9,"w":70,"h":33},
+	"sourceSize": {"w":70,"h":50}
+}},
+"animations": {
+	"campaignMenu_paneCell_quest": ["campaignMenu_paneCell_quest1.png","campaignMenu_paneCell_quest2.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "campaign-v1-0.png",
+	"format": "RGBA8888",
+	"size": {"w":1992,"h":2044},
+	"scale": "1",
+	"related_multi_packs": [ "campaign-v1-1.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:03ed938f22b535f443359a81fec800e3:e5a298afcd43bb7c709bf022e9c744c8:775b3a5aebd959d58e8bc02d9cba06bb$"
+}
+}

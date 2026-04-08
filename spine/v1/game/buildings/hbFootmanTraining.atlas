@@ -1,0 +1,48 @@
+
+hbFootmanTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbFootmanTraining
+  rotate: false
+  xy: 2, 49
+  size: 135, 194
+  orig: 135, 194
+  offset: 0, 0
+  index: -1
+hbFootmanTrainingLight1
+  rotate: false
+  xy: 2, 2
+  size: 63, 45
+  orig: 63, 45
+  offset: 0, 0
+  index: -1
+hbFootmanTrainingLight2
+  rotate: false
+  xy: 550, 207
+  size: 32, 36
+  orig: 32, 36
+  offset: 0, 0
+  index: -1
+hbFootmanTrainingR
+  rotate: false
+  xy: 139, 49
+  size: 135, 194
+  orig: 135, 194
+  offset: 0, 0
+  index: -1
+hbFootmanTrainingV
+  rotate: false
+  xy: 276, 49
+  size: 135, 194
+  orig: 135, 194
+  offset: 0, 0
+  index: -1
+hbFootmanTrainingY
+  rotate: false
+  xy: 413, 49
+  size: 135, 194
+  orig: 135, 194
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,21 @@
+{"frames": {
+
+"campaign_char_undead.png":
+{
+	"frame": {"x":3,"y":3,"w":731,"h":971},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":731,"h":971},
+	"sourceSize": {"w":731,"h":971}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "campaign-v1-1.png",
+	"format": "RGBA8888",
+	"size": {"w":737,"h":977},
+	"scale": "1",
+	"related_multi_packs": [ "campaign-v1-0.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:03ed938f22b535f443359a81fec800e3:e5a298afcd43bb7c709bf022e9c744c8:775b3a5aebd959d58e8bc02d9cba06bb$"
+}
+}

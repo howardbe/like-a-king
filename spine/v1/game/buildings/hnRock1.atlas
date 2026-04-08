@@ -1,0 +1,34 @@
+
+hnRock1.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rock01HumansBlue
+  rotate: false
+  xy: 2, 120
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1
+rock01HumansRed
+  rotate: true
+  xy: 2, 2
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1
+rock01HumansViolet
+  rotate: false
+  xy: 135, 2
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1
+rock01HumansYellow
+  rotate: true
+  xy: 120, 135
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1

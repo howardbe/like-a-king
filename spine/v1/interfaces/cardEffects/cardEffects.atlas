@@ -1,0 +1,160 @@
+
+cardEffects.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+CEassets/0_SpecialEffect_angelWave1
+  rotate: false
+  xy: 524, 191
+  size: 261, 261
+  orig: 261, 261
+  offset: 0, 0
+  index: -1
+CEassets/CEcardInnerGlow
+  rotate: false
+  xy: 308, 154
+  size: 214, 282
+  orig: 214, 282
+  offset: 0, 0
+  index: -1
+CEassets/CEcardOuterGlow
+  rotate: true
+  xy: 504, 454
+  size: 275, 343
+  orig: 275, 343
+  offset: 0, 0
+  index: -1
+CEassets/CEdonutGlow
+  rotate: false
+  xy: 2, 438
+  size: 500, 489
+  orig: 500, 489
+  offset: 0, 0
+  index: -1
+CEassets/CEdotEpic
+  rotate: false
+  xy: 1213, 793
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+CEassets/CEdotLegendary
+  rotate: false
+  xy: 476, 129
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+CEassets/CEdotMythic
+  rotate: false
+  xy: 700, 166
+  size: 23, 23
+  orig: 23, 23
+  offset: 0, 0
+  index: -1
+CEassets/CElineEpic
+  rotate: true
+  xy: 524, 166
+  size: 23, 174
+  orig: 23, 174
+  offset: 0, 0
+  index: -1
+CEassets/CElineLegendary
+  rotate: false
+  xy: 787, 278
+  size: 23, 174
+  orig: 23, 174
+  offset: 0, 0
+  index: -1
+CEassets/CElineMythic
+  rotate: true
+  xy: 2, 2
+  size: 23, 174
+  orig: 23, 174
+  offset: 0, 0
+  index: -1
+CEassets/CEwaveInner
+  rotate: false
+  xy: 504, 731
+  size: 707, 85
+  orig: 707, 85
+  offset: 0, 0
+  index: -1
+CEassets/CEwaveOuter
+  rotate: false
+  xy: 504, 818
+  size: 743, 109
+  orig: 743, 109
+  offset: 0, 0
+  index: -1
+CEassets/MythicLine2
+  rotate: false
+  xy: 308, 112
+  size: 166, 40
+  orig: 166, 40
+  offset: 0, 0
+  index: -1
+CEassets/cardForm
+  rotate: true
+  xy: 849, 469
+  size: 260, 343
+  orig: 260, 343
+  offset: 0, 0
+  index: -1
+CEassets/cardFormGlow
+  rotate: false
+  xy: 2, 49
+  size: 304, 387
+  orig: 304, 387
+  offset: 0, 0
+  index: -1
+CEassets/cardRoughFrame
+  rotate: true
+  xy: 1249, 717
+  size: 210, 278
+  orig: 210, 278
+  offset: 0, 0
+  index: -1
+CEassets/cardUpgradeArrow
+  rotate: true
+  xy: 1529, 739
+  size: 188, 217
+  orig: 188, 217
+  offset: 0, 0
+  index: -1
+CEassets/cardUpgradeTail
+  rotate: true
+  xy: 2, 27
+  size: 20, 196
+  orig: 20, 196
+  offset: 0, 0
+  index: -1
+CEassets/cellForm
+  rotate: false
+  xy: 1748, 732
+  size: 195, 195
+  orig: 195, 195
+  offset: 0, 0
+  index: -1
+CEassets/circle100x100
+  rotate: false
+  xy: 1945, 827
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CEassets/selectArrow
+  rotate: false
+  xy: 1945, 760
+  size: 96, 65
+  orig: 96, 65
+  offset: 0, 0
+  index: -1
+CEassets/wisp_mustaches
+  rotate: false
+  xy: 308, 81
+  size: 131, 29
+  orig: 131, 29
+  offset: 0, 0
+  index: -1

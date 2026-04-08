@@ -1,0 +1,55 @@
+
+dynamite.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts01
+  rotate: false
+  xy: 204, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ExplosionParts02
+  rotate: false
+  xy: 204, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ExplosionParts04
+  rotate: true
+  xy: 2, 13
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 2, 54
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+dynamite
+  rotate: false
+  xy: 356, 210
+  size: 21, 44
+  orig: 21, 44
+  offset: 0, 0
+  index: -1
+dynamiteSpark
+  rotate: false
+  xy: 84, 22
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+effectSmoke
+  rotate: true
+  xy: 306, 2
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+hbKnightTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbKnightTraining
+  rotate: false
+  xy: 2, 99
+  size: 152, 145
+  orig: 152, 145
+  offset: 0, 0
+  index: -1
+hbKnightTrainingLight1
+  rotate: false
+  xy: 2, 25
+  size: 57, 72
+  orig: 57, 72
+  offset: 0, 0
+  index: -1
+hbKnightTrainingLight2
+  rotate: false
+  xy: 2, 2
+  size: 40, 21
+  orig: 40, 21
+  offset: 0, 0
+  index: -1
+hbKnightTrainingLight3
+  rotate: false
+  xy: 618, 216
+  size: 40, 28
+  orig: 40, 28
+  offset: 0, 0
+  index: -1
+hbKnightTrainingR
+  rotate: false
+  xy: 156, 99
+  size: 152, 145
+  orig: 152, 145
+  offset: 0, 0
+  index: -1
+hbKnightTrainingV
+  rotate: false
+  xy: 310, 99
+  size: 152, 145
+  orig: 152, 145
+  offset: 0, 0
+  index: -1
+hbKnightTrainingY
+  rotate: false
+  xy: 464, 99
+  size: 152, 145
+  orig: 152, 145
+  offset: 0, 0
+  index: -1

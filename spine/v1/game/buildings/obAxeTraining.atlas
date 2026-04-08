@@ -1,0 +1,48 @@
+
+obAxeTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obAxeTraining
+  rotate: false
+  xy: 2, 77
+  size: 139, 153
+  orig: 139, 153
+  offset: 0, 0
+  index: -1
+obAxeTrainingLight1
+  rotate: false
+  xy: 2, 2
+  size: 89, 73
+  orig: 89, 73
+  offset: 0, 0
+  index: -1
+obAxeTrainingLight2
+  rotate: false
+  xy: 566, 194
+  size: 38, 36
+  orig: 38, 36
+  offset: 0, 0
+  index: -1
+obAxeTrainingR
+  rotate: false
+  xy: 143, 77
+  size: 139, 153
+  orig: 139, 153
+  offset: 0, 0
+  index: -1
+obAxeTrainingV
+  rotate: false
+  xy: 425, 77
+  size: 139, 153
+  orig: 139, 153
+  offset: 0, 0
+  index: -1
+obAxeTrainingY
+  rotate: false
+  xy: 284, 77
+  size: 139, 153
+  orig: 139, 153
+  offset: 0, 0
+  index: -1

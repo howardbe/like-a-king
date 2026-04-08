@@ -1,0 +1,13 @@
+
+nTreeGrass2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TreeGrass02
+  rotate: false
+  xy: 2, 2
+  size: 129, 148
+  orig: 129, 148
+  offset: 0, 0
+  index: -1

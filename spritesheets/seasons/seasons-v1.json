@@ -1,0 +1,168 @@
+{"frames": {
+
+"season2_pic.jpg":
+{
+	"frame": {"x":1,"y":533,"w":550,"h":450},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":550,"h":450},
+	"sourceSize": {"w":550,"h":450}
+},
+"seasonMenu_cellAsset_1.png":
+{
+	"frame": {"x":703,"y":281,"w":350,"h":646},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":350,"h":646},
+	"sourceSize": {"w":350,"h":646}
+},
+"seasonMenu_cellAsset_2.png":
+{
+	"frame": {"x":553,"y":633,"w":350,"h":646},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":350,"h":646},
+	"sourceSize": {"w":350,"h":646}
+},
+"seasonMenu_cellAsset_close.png":
+{
+	"frame": {"x":1779,"y":281,"w":64,"h":86},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":64,"h":86},
+	"sourceSize": {"w":64,"h":86}
+},
+"seasonMenu_cellAsset_done.png":
+{
+	"frame": {"x":553,"y":533,"w":108,"h":96},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":108,"h":96},
+	"sourceSize": {"w":108,"h":96}
+},
+"seasonMenu_cellBankBack.png":
+{
+	"frame": {"x":1,"y":1,"w":700,"h":530},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":700,"h":530},
+	"sourceSize": {"w":700,"h":530}
+},
+"seasonMenu_cellReadyToOpenBack.png":
+{
+	"frame": {"x":1651,"y":883,"w":186,"h":102},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":186,"h":102},
+	"sourceSize": {"w":186,"h":102}
+},
+"seasonMenu_freeLineBack.png":
+{
+	"frame": {"x":1683,"y":281,"w":299,"h":94},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":299,"h":94},
+	"sourceSize": {"w":300,"h":94}
+},
+"seasonMenu_lineFront.png":
+{
+	"frame": {"x":1313,"y":633,"w":10,"h":62},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":10,"h":62},
+	"sourceSize": {"w":10,"h":66}
+},
+"seasonMenu_pass1Active.png":
+{
+	"frame": {"x":1313,"y":781,"w":170,"h":204},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":170,"h":204},
+	"sourceSize": {"w":170,"h":204}
+},
+"seasonMenu_pass1Btn.png":
+{
+	"frame": {"x":1351,"y":281,"w":498,"h":195},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":2,"w":498,"h":195},
+	"sourceSize": {"w":500,"h":220}
+},
+"seasonMenu_passLineBack.png":
+{
+	"frame": {"x":1683,"y":582,"w":299,"h":94},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":299,"h":94},
+	"sourceSize": {"w":300,"h":94}
+},
+"seasonMenu_skipBack.png":
+{
+	"frame": {"x":1201,"y":633,"w":300,"h":110},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":300,"h":110},
+	"sourceSize": {"w":300,"h":110}
+},
+"seasonsMenu_backgroundAsset_1.png":
+{
+	"frame": {"x":703,"y":1,"w":138,"h":1080},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":138,"h":1080},
+	"sourceSize": {"w":138,"h":1080}
+},
+"seasonsMenu_backgroundAsset_2.png":
+{
+	"frame": {"x":703,"y":141,"w":138,"h":1080},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":138,"h":1080},
+	"sourceSize": {"w":138,"h":1080}
+},
+"seasonsMenu_backgroundAsset_3.png":
+{
+	"frame": {"x":1519,"y":847,"w":120,"h":130},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":120,"h":130},
+	"sourceSize": {"w":120,"h":130}
+},
+"seasonsMenu_backgroundAsset_4.png":
+{
+	"frame": {"x":1620,"y":281,"w":61,"h":564},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":9,"y":0,"w":61,"h":564},
+	"sourceSize": {"w":74,"h":564}
+},
+"seasonsMenu_backgroundAsset_5.png":
+{
+	"frame": {"x":1548,"y":281,"w":70,"h":516},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":70,"h":516},
+	"sourceSize": {"w":74,"h":516}
+},
+"seasonsMenu_progressAsset_1.png":
+{
+	"frame": {"x":1201,"y":935,"w":14,"h":10},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":14,"h":10},
+	"sourceSize": {"w":14,"h":10}
+}},
+"animations": {
+	"seasonMenu_cellAsset": ["seasonMenu_cellAsset_1.png","seasonMenu_cellAsset_2.png"],
+	"seasonsMenu_backgroundAsset": ["seasonsMenu_backgroundAsset_1.png","seasonsMenu_backgroundAsset_2.png","seasonsMenu_backgroundAsset_3.png","seasonsMenu_backgroundAsset_4.png","seasonsMenu_backgroundAsset_5.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "seasons-v1.png",
+	"format": "RGBA8888",
+	"size": {"w":1844,"h":986},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:cc1a6546a42f9ec1b3112f209e68dc19:ff3aa3da765904d91059aa5c10570fa0:b991edcc4b2525cac217777a3e387130$"
+}
+}

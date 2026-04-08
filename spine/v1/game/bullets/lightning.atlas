@@ -1,0 +1,48 @@
+
+lightning.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/ExplosionParts01
+  rotate: false
+  xy: 2, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+projectilesAssets/ExplosionParts03
+  rotate: false
+  xy: 318, 11
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+projectilesAssets/ExplosionParts09
+  rotate: false
+  xy: 528, 19
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+projectilesAssets/lightningEffect01
+  rotate: false
+  xy: 730, 52
+  size: 197, 167
+  orig: 197, 167
+  offset: 0, 0
+  index: -1
+projectilesAssets/lightningEffect02
+  rotate: true
+  xy: 2, 104
+  size: 115, 314
+  orig: 115, 314
+  offset: 0, 0
+  index: -1
+projectilesAssets/lightningEffect03
+  rotate: false
+  xy: 929, 147
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1

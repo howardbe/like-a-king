@@ -1,0 +1,41 @@
+
+obTrap.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obRevengeB
+  rotate: false
+  xy: 2, 56
+  size: 137, 159
+  orig: 137, 159
+  offset: 0, 0
+  index: -1
+obRevengeLights
+  rotate: false
+  xy: 2, 2
+  size: 122, 52
+  orig: 122, 52
+  offset: 0, 0
+  index: -1
+obRevengeR
+  rotate: false
+  xy: 141, 56
+  size: 137, 159
+  orig: 137, 159
+  offset: 0, 0
+  index: -1
+obRevengeV
+  rotate: false
+  xy: 280, 56
+  size: 137, 159
+  orig: 137, 159
+  offset: 0, 0
+  index: -1
+obRevengeY
+  rotate: false
+  xy: 419, 56
+  size: 137, 159
+  orig: 137, 159
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,76 @@
+
+starGet.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SPINE/starAssets/RadialWave
+  rotate: false
+  xy: 682, 179
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/dot
+  rotate: false
+  xy: 2, 2
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/glow
+  rotate: false
+  xy: 2, 131
+  size: 348, 369
+  orig: 348, 369
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/star
+  rotate: false
+  xy: 352, 138
+  size: 164, 163
+  orig: 164, 163
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/starBall
+  rotate: false
+  xy: 550, 309
+  size: 181, 191
+  orig: 181, 191
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/starBeam
+  rotate: false
+  xy: 2, 30
+  size: 297, 99
+  orig: 297, 99
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/starBlik
+  rotate: true
+  xy: 899, 348
+  size: 152, 101
+  orig: 152, 101
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/starGlow
+  rotate: false
+  xy: 352, 303
+  size: 196, 197
+  orig: 196, 197
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/starStroke
+  rotate: true
+  xy: 518, 138
+  size: 163, 162
+  orig: 163, 162
+  offset: 0, 0
+  index: -1
+SPINE/starAssets/starWhite
+  rotate: false
+  xy: 733, 338
+  size: 164, 162
+  orig: 164, 162
+  offset: 0, 0
+  index: -1

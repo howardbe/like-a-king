@@ -1,0 +1,202 @@
+
+orcGrunt.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+oGaxe1
+  rotate: true
+  xy: 2, 31
+  size: 95, 159
+  orig: 95, 159
+  offset: 0, 0
+  index: -1
+oGbody1
+  rotate: false
+  xy: 163, 52
+  size: 83, 74
+  orig: 83, 74
+  offset: 0, 0
+  index: -1
+oGbody1R
+  rotate: false
+  xy: 248, 52
+  size: 82, 74
+  orig: 82, 74
+  offset: 0, 0
+  index: -1
+oGbody1V
+  rotate: false
+  xy: 332, 52
+  size: 82, 74
+  orig: 82, 74
+  offset: 0, 0
+  index: -1
+oGbody1Y
+  rotate: false
+  xy: 416, 53
+  size: 83, 73
+  orig: 83, 73
+  offset: 0, 0
+  index: -1
+oGfootBack1
+  rotate: false
+  xy: 382, 21
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+oGfootBack1R
+  rotate: false
+  xy: 706, 33
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+oGfootBack1V
+  rotate: false
+  xy: 731, 33
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+oGfootBack1Y
+  rotate: false
+  xy: 756, 33
+  size: 23, 29
+  orig: 23, 29
+  offset: 0, 0
+  index: -1
+oGfootFront1
+  rotate: true
+  xy: 123, 3
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+oGfootFront1R
+  rotate: false
+  xy: 354, 18
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+oGfootFront1V
+  rotate: false
+  xy: 678, 30
+  size: 26, 32
+  orig: 26, 32
+  offset: 0, 0
+  index: -1
+oGfootFront1Y
+  rotate: true
+  xy: 89, 2
+  size: 27, 32
+  orig: 27, 32
+  offset: 0, 0
+  index: -1
+oGhandBack1
+  rotate: false
+  xy: 257, 11
+  size: 49, 39
+  orig: 49, 39
+  offset: 0, 0
+  index: -1
+oGhandFront1
+  rotate: true
+  xy: 201, 11
+  size: 39, 54
+  orig: 39, 54
+  offset: 0, 0
+  index: -1
+oGhead1
+  rotate: true
+  xy: 501, 64
+  size: 62, 81
+  orig: 62, 81
+  offset: 0, 0
+  index: -1
+oGhead1R
+  rotate: true
+  xy: 584, 64
+  size: 62, 81
+  orig: 62, 81
+  offset: 0, 0
+  index: -1
+oGhead1V
+  rotate: true
+  xy: 750, 64
+  size: 62, 80
+  orig: 62, 80
+  offset: 0, 0
+  index: -1
+oGhead1Y
+  rotate: true
+  xy: 667, 64
+  size: 62, 81
+  orig: 62, 81
+  offset: 0, 0
+  index: -1
+oGmouth1
+  rotate: false
+  xy: 832, 73
+  size: 64, 53
+  orig: 64, 53
+  offset: 0, 0
+  index: -1
+oGroar1
+  rotate: false
+  xy: 898, 76
+  size: 63, 50
+  orig: 63, 50
+  offset: 0, 0
+  index: -1
+oGshadow
+  rotate: false
+  xy: 2, 9
+  size: 85, 20
+  orig: 85, 20
+  offset: 0, 0
+  index: -1
+oGshoulder1
+  rotate: true
+  xy: 963, 74
+  size: 52, 57
+  orig: 52, 57
+  offset: 0, 0
+  index: -1
+oGshoulder1R
+  rotate: true
+  xy: 501, 9
+  size: 53, 57
+  orig: 53, 57
+  offset: 0, 0
+  index: -1
+oGshoulder1V
+  rotate: true
+  xy: 560, 10
+  size: 52, 57
+  orig: 52, 57
+  offset: 0, 0
+  index: -1
+oGshoulder1Y
+  rotate: true
+  xy: 619, 10
+  size: 52, 57
+  orig: 52, 57
+  offset: 0, 0
+  index: -1
+oGshoulderBack1
+  rotate: false
+  xy: 163, 2
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+oGshoulderFront1
+  rotate: false
+  xy: 308, 12
+  size: 44, 38
+  orig: 44, 38
+  offset: 0, 0
+  index: -1

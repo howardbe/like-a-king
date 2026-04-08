@@ -1,0 +1,454 @@
+
+emojiUndead.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+emojiAssets/common/crown1
+  rotate: false
+  xy: 859, 132
+  size: 75, 57
+  orig: 75, 57
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/angerEar
+  rotate: true
+  xy: 733, 148
+  size: 18, 31
+  orig: 18, 31
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/angerEarRed
+  rotate: false
+  xy: 644, 121
+  size: 19, 31
+  orig: 19, 31
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerBrowLeft
+  rotate: false
+  xy: 608, 125
+  size: 34, 27
+  orig: 34, 27
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerBrowRight
+  rotate: false
+  xy: 272, 135
+  size: 54, 47
+  orig: 54, 47
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerEyeLeft
+  rotate: false
+  xy: 635, 283
+  size: 29, 26
+  orig: 29, 26
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerEyeRight
+  rotate: false
+  xy: 284, 2
+  size: 43, 31
+  orig: 43, 31
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerFlame1
+  rotate: false
+  xy: 2, 306
+  size: 180, 204
+  orig: 180, 204
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerFlame2
+  rotate: false
+  xy: 333, 335
+  size: 165, 175
+  orig: 165, 175
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerFlame3
+  rotate: false
+  xy: 401, 134
+  size: 50, 27
+  orig: 50, 27
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerFlame4
+  rotate: true
+  xy: 666, 294
+  size: 15, 11
+  orig: 15, 11
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerFlame5
+  rotate: false
+  xy: 575, 118
+  size: 31, 34
+  orig: 31, 34
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerForelock
+  rotate: false
+  xy: 982, 199
+  size: 40, 79
+  orig: 40, 79
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerHairs1
+  rotate: true
+  xy: 2, 2
+  size: 116, 78
+  orig: 116, 78
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerHairs2
+  rotate: true
+  xy: 860, 217
+  size: 28, 111
+  orig: 28, 111
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerHairs3
+  rotate: true
+  xy: 860, 191
+  size: 24, 98
+  orig: 24, 98
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerHairsBack1
+  rotate: true
+  xy: 875, 280
+  size: 66, 145
+  orig: 66, 145
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerHead
+  rotate: true
+  xy: 581, 154
+  size: 121, 84
+  orig: 121, 84
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerHeadRed
+  rotate: false
+  xy: 458, 190
+  size: 121, 85
+  orig: 121, 85
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerJaw
+  rotate: true
+  xy: 238, 184
+  size: 128, 92
+  orig: 128, 92
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerMouthOpen
+  rotate: true
+  xy: 794, 196
+  size: 92, 64
+  orig: 92, 64
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerSaliva1
+  rotate: false
+  xy: 973, 205
+  size: 7, 40
+  orig: 7, 40
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerSaliva2
+  rotate: true
+  xy: 184, 308
+  size: 4, 49
+  orig: 4, 49
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerSaliva3
+  rotate: false
+  xy: 82, 4
+  size: 52, 15
+  orig: 52, 15
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerSaliva4
+  rotate: true
+  xy: 566, 161
+  size: 27, 13
+  orig: 27, 13
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/anger/undeadAngerTeethTop
+  rotate: false
+  xy: 173, 122
+  size: 97, 42
+  orig: 97, 42
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryForelock
+  rotate: false
+  xy: 667, 159
+  size: 64, 129
+  orig: 64, 129
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryHairs1
+  rotate: true
+  xy: 500, 311
+  size: 65, 177
+  orig: 65, 177
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryHairsBack1
+  rotate: true
+  xy: 679, 290
+  size: 74, 194
+  orig: 74, 194
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryHairsBack2
+  rotate: true
+  xy: 488, 277
+  size: 32, 145
+  orig: 32, 145
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryHead
+  rotate: false
+  xy: 2, 120
+  size: 169, 184
+  orig: 169, 184
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryMouth
+  rotate: true
+  xy: 546, 114
+  size: 38, 27
+  orig: 38, 27
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryTearLine
+  rotate: false
+  xy: 1012, 419
+  size: 6, 91
+  orig: 6, 91
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/cry/undeadCryTeardrop
+  rotate: true
+  xy: 458, 277
+  size: 7, 17
+  orig: 7, 17
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtBrowLeft
+  rotate: false
+  xy: 837, 366
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtBrowRight
+  rotate: true
+  xy: 504, 116
+  size: 36, 40
+  orig: 36, 40
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtCheek
+  rotate: true
+  xy: 328, 139
+  size: 22, 71
+  orig: 22, 71
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEar
+  rotate: true
+  xy: 766, 148
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEyeLeft
+  rotate: true
+  xy: 136, 2
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEyeRight
+  rotate: false
+  xy: 274, 35
+  size: 31, 21
+  orig: 31, 21
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEyeflameLeft
+  rotate: false
+  xy: 936, 129
+  size: 33, 60
+  orig: 33, 60
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEyeflameLeftPart1
+  rotate: true
+  xy: 860, 280
+  size: 8, 10
+  orig: 8, 10
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEyeflameRight
+  rotate: true
+  xy: 794, 135
+  size: 59, 63
+  orig: 59, 63
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtEyeflameRightPart1
+  rotate: true
+  xy: 861, 390
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtForelock
+  rotate: true
+  xy: 173, 166
+  size: 138, 63
+  orig: 138, 63
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtHairs1
+  rotate: true
+  xy: 209, 35
+  size: 85, 63
+  orig: 85, 63
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtHairs2
+  rotate: true
+  xy: 333, 286
+  size: 47, 153
+  orig: 47, 153
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtHairsBack
+  rotate: false
+  xy: 500, 378
+  size: 184, 132
+  orig: 184, 132
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtHairsBack2
+  rotate: true
+  xy: 860, 247
+  size: 31, 120
+  orig: 31, 120
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtHeadTop
+  rotate: false
+  xy: 209, 2
+  size: 73, 31
+  orig: 73, 31
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtMouth
+  rotate: false
+  xy: 686, 366
+  size: 149, 144
+  orig: 149, 144
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtNose
+  rotate: false
+  xy: 307, 43
+  size: 15, 13
+  orig: 15, 13
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/laught/undeadLaughtTongue
+  rotate: false
+  xy: 274, 58
+  size: 50, 75
+  orig: 50, 75
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectBrow
+  rotate: true
+  xy: 453, 125
+  size: 27, 49
+  orig: 27, 49
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectFlame2
+  rotate: true
+  xy: 238, 172
+  size: 10, 27
+  orig: 10, 27
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectFlame3
+  rotate: true
+  xy: 861, 377
+  size: 11, 12
+  orig: 11, 12
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectForelock
+  rotate: false
+  xy: 733, 168
+  size: 59, 120
+  orig: 59, 120
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHairs
+  rotate: true
+  xy: 332, 163
+  size: 22, 127
+  orig: 22, 127
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHairsBack1
+  rotate: true
+  xy: 875, 348
+  size: 53, 147
+  orig: 53, 147
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHairsBack2
+  rotate: true
+  xy: 461, 154
+  size: 34, 103
+  orig: 34, 103
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHand
+  rotate: true
+  xy: 82, 21
+  size: 97, 125
+  orig: 97, 125
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHandFlame
+  rotate: true
+  xy: 837, 403
+  size: 107, 173
+  orig: 107, 173
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHandGreen
+  rotate: true
+  xy: 332, 187
+  size: 97, 124
+  orig: 97, 124
+  offset: 0, 0
+  index: -1
+emojiAssets/undead/respect/undeadRespectHead
+  rotate: false
+  xy: 184, 314
+  size: 147, 196
+  orig: 147, 196
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,272 @@
+
+hbTowerMage.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hMbeard1
+  rotate: false
+  xy: 691, 196
+  size: 56, 56
+  orig: 56, 56
+  offset: 0, 0
+  index: -1
+hMbody1
+  rotate: false
+  xy: 336, 53
+  size: 57, 42
+  orig: 57, 42
+  offset: 0, 0
+  index: -1
+hMbody1R
+  rotate: false
+  xy: 691, 151
+  size: 56, 43
+  orig: 56, 43
+  offset: 0, 0
+  index: -1
+hMbody1V
+  rotate: false
+  xy: 395, 53
+  size: 56, 42
+  orig: 56, 42
+  offset: 0, 0
+  index: -1
+hMbody1Y
+  rotate: false
+  xy: 749, 210
+  size: 57, 42
+  orig: 57, 42
+  offset: 0, 0
+  index: -1
+hMhandBack1
+  rotate: false
+  xy: 453, 75
+  size: 28, 20
+  orig: 28, 20
+  offset: 0, 0
+  index: -1
+hMhandBack1R
+  rotate: true
+  xy: 664, 114
+  size: 29, 19
+  orig: 29, 19
+  offset: 0, 0
+  index: -1
+hMhandBack1V
+  rotate: false
+  xy: 453, 54
+  size: 28, 19
+  orig: 28, 19
+  offset: 0, 0
+  index: -1
+hMhandBack1Y
+  rotate: false
+  xy: 502, 99
+  size: 28, 20
+  orig: 28, 20
+  offset: 0, 0
+  index: -1
+hMhandFront1
+  rotate: false
+  xy: 483, 72
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+hMhandFront1R
+  rotate: true
+  xy: 532, 97
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+hMhandFront1V
+  rotate: true
+  xy: 558, 97
+  size: 22, 24
+  orig: 22, 24
+  offset: 0, 0
+  index: -1
+hMhandFront1Y
+  rotate: true
+  xy: 507, 75
+  size: 22, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+hMhead1
+  rotate: false
+  xy: 597, 145
+  size: 92, 107
+  orig: 92, 107
+  offset: 0, 0
+  index: -1
+hMhead1R
+  rotate: true
+  xy: 2, 2
+  size: 93, 108
+  orig: 93, 108
+  offset: 0, 0
+  index: -1
+hMhead1V
+  rotate: true
+  xy: 112, 3
+  size: 92, 108
+  orig: 92, 108
+  offset: 0, 0
+  index: -1
+hMhead1Y
+  rotate: false
+  xy: 502, 144
+  size: 93, 108
+  orig: 93, 108
+  offset: 0, 0
+  index: -1
+hMkilt1
+  rotate: false
+  xy: 943, 222
+  size: 65, 30
+  orig: 65, 30
+  offset: 0, 0
+  index: -1
+hMkilt1R
+  rotate: false
+  xy: 876, 221
+  size: 65, 31
+  orig: 65, 31
+  offset: 0, 0
+  index: -1
+hMkilt1V
+  rotate: false
+  xy: 597, 113
+  size: 65, 30
+  orig: 65, 30
+  offset: 0, 0
+  index: -1
+hMkilt1Y
+  rotate: false
+  xy: 808, 221
+  size: 66, 31
+  orig: 66, 31
+  offset: 0, 0
+  index: -1
+hMshadow
+  rotate: false
+  xy: 502, 121
+  size: 93, 21
+  orig: 93, 21
+  offset: 0, 0
+  index: -1
+hMshoulderBack1
+  rotate: false
+  xy: 532, 78
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+hMshoulderBack1R
+  rotate: false
+  xy: 549, 78
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+hMshoulderBack1V
+  rotate: false
+  xy: 566, 78
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+hMshoulderBack1Y
+  rotate: true
+  xy: 483, 55
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+hMshoulderFront1
+  rotate: false
+  xy: 749, 150
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+hMshoulderFront1R
+  rotate: false
+  xy: 768, 150
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+hMshoulderFront1V
+  rotate: false
+  xy: 808, 205
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+hMshoulderFront1Y
+  rotate: false
+  xy: 827, 205
+  size: 17, 14
+  orig: 17, 14
+  offset: 0, 0
+  index: -1
+hMstaff1
+  rotate: true
+  xy: 222, 50
+  size: 45, 112
+  orig: 45, 112
+  offset: 0, 0
+  index: -1
+hMstaffE1
+  rotate: false
+  xy: 284, 13
+  size: 39, 35
+  orig: 39, 35
+  offset: 0, 0
+  index: -1
+hMstaffF1
+  rotate: true
+  xy: 222, 8
+  size: 40, 60
+  orig: 40, 60
+  offset: 0, 0
+  index: -1
+hMstaffW1
+  rotate: false
+  xy: 749, 166
+  size: 46, 42
+  orig: 46, 42
+  offset: 0, 0
+  index: -1
+hbTowerMage
+  rotate: false
+  xy: 2, 97
+  size: 123, 155
+  orig: 123, 155
+  offset: 0, 0
+  index: -1
+hbTowerMageR
+  rotate: false
+  xy: 127, 97
+  size: 123, 155
+  orig: 123, 155
+  offset: 0, 0
+  index: -1
+hbTowerMageV
+  rotate: false
+  xy: 252, 97
+  size: 123, 155
+  orig: 123, 155
+  offset: 0, 0
+  index: -1
+hbTowerMageY
+  rotate: false
+  xy: 377, 97
+  size: 123, 155
+  orig: 123, 155
+  offset: 0, 0
+  index: -1

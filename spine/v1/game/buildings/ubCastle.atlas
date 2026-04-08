@@ -1,0 +1,48 @@
+
+ubCastle.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubCastle
+  rotate: false
+  xy: 2, 294
+  size: 135, 144
+  orig: 135, 144
+  offset: 0, 0
+  index: -1
+Undeads/ubCastleLight01
+  rotate: false
+  xy: 139, 209
+  size: 121, 83
+  orig: 121, 83
+  offset: 0, 0
+  index: -1
+Undeads/ubCastleLight02
+  rotate: false
+  xy: 276, 359
+  size: 90, 79
+  orig: 90, 79
+  offset: 0, 0
+  index: -1
+Undeads/ubCastleR
+  rotate: false
+  xy: 2, 148
+  size: 135, 144
+  orig: 135, 144
+  offset: 0, 0
+  index: -1
+Undeads/ubCastleV
+  rotate: false
+  xy: 139, 294
+  size: 135, 144
+  orig: 135, 144
+  offset: 0, 0
+  index: -1
+Undeads/ubCastleY
+  rotate: false
+  xy: 2, 2
+  size: 135, 144
+  orig: 135, 144
+  offset: 0, 0
+  index: -1

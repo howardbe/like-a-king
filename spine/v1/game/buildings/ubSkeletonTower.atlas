@@ -1,0 +1,209 @@
+
+ubSkeletonTower.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/uSKarrow
+  rotate: true
+  xy: 2, 8
+  size: 18, 82
+  orig: 18, 82
+  offset: 0, 0
+  index: -1
+Undeads/uSKarrowR
+  rotate: false
+  xy: 498, 44
+  size: 17, 82
+  orig: 17, 82
+  offset: 0, 0
+  index: -1
+Undeads/uSKarrowV
+  rotate: true
+  xy: 86, 9
+  size: 17, 82
+  orig: 17, 82
+  offset: 0, 0
+  index: -1
+Undeads/uSKarrowY
+  rotate: true
+  xy: 170, 9
+  size: 17, 82
+  orig: 17, 82
+  offset: 0, 0
+  index: -1
+Undeads/uSKbody
+  rotate: false
+  xy: 548, 49
+  size: 41, 30
+  orig: 41, 30
+  offset: 0, 0
+  index: -1
+Undeads/uSKbow
+  rotate: false
+  xy: 517, 56
+  size: 29, 70
+  orig: 29, 70
+  offset: 0, 0
+  index: -1
+Undeads/uSKfoot
+  rotate: false
+  xy: 376, 2
+  size: 18, 8
+  orig: 18, 8
+  offset: 0, 0
+  index: -1
+Undeads/uSKhandBack
+  rotate: false
+  xy: 868, 103
+  size: 30, 23
+  orig: 30, 23
+  offset: 0, 0
+  index: -1
+Undeads/uSKhandFront
+  rotate: true
+  xy: 276, 3
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+Undeads/uSKhead
+  rotate: false
+  xy: 548, 81
+  size: 53, 45
+  orig: 53, 45
+  offset: 0, 0
+  index: -1
+Undeads/uSKjaw
+  rotate: false
+  xy: 675, 98
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+Undeads/uSKleg
+  rotate: true
+  xy: 376, 12
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+Undeads/uSKmouth
+  rotate: true
+  xy: 715, 99
+  size: 27, 31
+  orig: 27, 31
+  offset: 0, 0
+  index: -1
+Undeads/uSKpelvis
+  rotate: false
+  xy: 933, 109
+  size: 31, 17
+  orig: 31, 17
+  offset: 0, 0
+  index: -1
+Undeads/uSKpelvisR
+  rotate: false
+  xy: 309, 8
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+Undeads/uSKpelvisV
+  rotate: false
+  xy: 900, 108
+  size: 31, 18
+  orig: 31, 18
+  offset: 0, 0
+  index: -1
+Undeads/uSKpelvisY
+  rotate: false
+  xy: 343, 8
+  size: 31, 18
+  orig: 31, 18
+  offset: 0, 0
+  index: -1
+Undeads/uSKquiver
+  rotate: true
+  xy: 603, 79
+  size: 26, 43
+  orig: 26, 43
+  offset: 0, 0
+  index: -1
+Undeads/uSKshadow
+  rotate: false
+  xy: 603, 107
+  size: 70, 19
+  orig: 70, 19
+  offset: 0, 0
+  index: -1
+Undeads/uSKshoulder
+  rotate: true
+  xy: 748, 99
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+Undeads/uSKshoulderBack
+  rotate: false
+  xy: 648, 85
+  size: 25, 20
+  orig: 25, 20
+  offset: 0, 0
+  index: -1
+Undeads/uSKshoulderFront
+  rotate: true
+  xy: 254, 2
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+Undeads/uSKshoulderR
+  rotate: true
+  xy: 778, 99
+  size: 27, 28
+  orig: 27, 28
+  offset: 0, 0
+  index: -1
+Undeads/uSKshoulderV
+  rotate: false
+  xy: 808, 98
+  size: 28, 28
+  orig: 28, 28
+  offset: 0, 0
+  index: -1
+Undeads/uSKshoulderY
+  rotate: false
+  xy: 838, 99
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTower
+  rotate: false
+  xy: 2, 28
+  size: 122, 98
+  orig: 122, 98
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTowerR
+  rotate: false
+  xy: 126, 28
+  size: 122, 98
+  orig: 122, 98
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTowerV
+  rotate: false
+  xy: 250, 28
+  size: 122, 98
+  orig: 122, 98
+  offset: 0, 0
+  index: -1
+Undeads/ubSkeletonTowerY
+  rotate: false
+  xy: 374, 28
+  size: 122, 98
+  orig: 122, 98
+  offset: 0, 0
+  index: -1

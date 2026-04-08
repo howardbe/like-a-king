@@ -1,0 +1,160 @@
+
+ChestOnePiece.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ChestOnePiece01
+  rotate: false
+  xy: 304, 250
+  size: 200, 212
+  orig: 200, 212
+  offset: 0, 0
+  index: -1
+ChestOnePiece02
+  rotate: true
+  xy: 376, 464
+  size: 234, 236
+  orig: 234, 236
+  offset: 0, 0
+  index: -1
+ChestOnePiece03
+  rotate: true
+  xy: 1783, 777
+  size: 223, 262
+  orig: 223, 262
+  offset: 0, 0
+  index: -1
+ChestOnePiece04
+  rotate: false
+  xy: 678, 743
+  size: 295, 257
+  orig: 295, 257
+  offset: 0, 0
+  index: -1
+ChestOnePiece05
+  rotate: false
+  xy: 2, 619
+  size: 372, 381
+  orig: 372, 381
+  offset: 0, 0
+  index: -1
+ChestOnePiece08
+  rotate: false
+  xy: 1507, 779
+  size: 274, 221
+  orig: 274, 221
+  offset: 0, 0
+  index: -1
+ChestShadow
+  rotate: false
+  xy: 678, 708
+  size: 266, 33
+  orig: 266, 33
+  offset: 0, 0
+  index: -1
+GlowCircle
+  rotate: false
+  xy: 2, 304
+  size: 300, 313
+  orig: 300, 313
+  offset: 0, 0
+  index: -1
+GlowLine
+  rotate: true
+  xy: 1507, 748
+  size: 29, 234
+  orig: 29, 234
+  offset: 0, 0
+  index: -1
+blink
+  rotate: false
+  xy: 304, 520
+  size: 60, 97
+  orig: 60, 97
+  offset: 0, 0
+  index: -1
+chestExplosionParts_01
+  rotate: false
+  xy: 1249, 744
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+chestExplosionParts_02
+  rotate: false
+  xy: 376, 700
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+chestExplosionParts_03
+  rotate: false
+  xy: 2, 2
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+chestExplosionParts_04
+  rotate: false
+  xy: 506, 261
+  size: 100, 201
+  orig: 100, 201
+  offset: 0, 0
+  index: -1
+chestExplosionParts_06
+  rotate: false
+  xy: 975, 728
+  size: 272, 272
+  orig: 272, 272
+  offset: 0, 0
+  index: -1
+coin02
+  rotate: false
+  xy: 614, 505
+  size: 186, 193
+  orig: 186, 193
+  offset: 0, 0
+  index: -1
+confetti_01
+  rotate: false
+  xy: 802, 601
+  size: 119, 105
+  orig: 119, 105
+  offset: 0, 0
+  index: -1
+confetti_02
+  rotate: false
+  xy: 735, 415
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+confetti_03
+  rotate: false
+  xy: 608, 317
+  size: 98, 100
+  orig: 98, 100
+  offset: 0, 0
+  index: -1
+confetti_04
+  rotate: true
+  xy: 614, 419
+  size: 84, 119
+  orig: 84, 119
+  offset: 0, 0
+  index: -1
+confetti_05
+  rotate: true
+  xy: 802, 510
+  size: 89, 116
+  orig: 89, 116
+  offset: 0, 0
+  index: -1
+gem02
+  rotate: false
+  xy: 304, 54
+  size: 187, 194
+  orig: 187, 194
+  offset: 0, 0
+  index: -1

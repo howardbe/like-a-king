@@ -1,0 +1,258 @@
+
+humanBomber.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts02
+  rotate: false
+  xy: 562, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ExplosionParts04
+  rotate: false
+  xy: 978, 174
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+ExplosionParts11
+  rotate: false
+  xy: 866, 148
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+effectSmoke
+  rotate: true
+  xy: 562, 2
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+hBbarrel1
+  rotate: true
+  xy: 758, 29
+  size: 73, 104
+  orig: 73, 104
+  offset: 0, 0
+  index: -1
+hBbarrel1R
+  rotate: true
+  xy: 866, 73
+  size: 73, 104
+  orig: 73, 104
+  offset: 0, 0
+  index: -1
+hBbarrel1V
+  rotate: true
+  xy: 212, 6
+  size: 73, 104
+  orig: 73, 104
+  offset: 0, 0
+  index: -1
+hBbarrel1Y
+  rotate: true
+  xy: 652, 28
+  size: 74, 104
+  orig: 74, 104
+  offset: 0, 0
+  index: -1
+hBbody1
+  rotate: false
+  xy: 442, 36
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+hBbody1R
+  rotate: false
+  xy: 496, 36
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+hBbody1V
+  rotate: false
+  xy: 864, 28
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+hBbody1Y
+  rotate: false
+  xy: 387, 36
+  size: 53, 43
+  orig: 53, 43
+  offset: 0, 0
+  index: -1
+hBdot1
+  rotate: false
+  xy: 939, 35
+  size: 11, 11
+  orig: 11, 11
+  offset: 0, 0
+  index: -1
+hBdynamite1
+  rotate: true
+  xy: 978, 151
+  size: 21, 44
+  orig: 21, 44
+  offset: 0, 0
+  index: -1
+hBfootBack1
+  rotate: false
+  xy: 740, 9
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hBfootBack1R
+  rotate: false
+  xy: 953, 54
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+hBfootBack1V
+  rotate: false
+  xy: 515, 17
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hBfootBack1Y
+  rotate: false
+  xy: 74, 27
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hBfootFront1
+  rotate: false
+  xy: 34, 25
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hBfootFront1R
+  rotate: false
+  xy: 495, 16
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+hBfootFront1V
+  rotate: false
+  xy: 54, 26
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+hBfootFront1Y
+  rotate: true
+  xy: 918, 28
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hBhandBack1
+  rotate: false
+  xy: 918, 48
+  size: 33, 23
+  orig: 33, 23
+  offset: 0, 0
+  index: -1
+hBhandFront1
+  rotate: false
+  xy: 466, 5
+  size: 27, 29
+  orig: 27, 29
+  offset: 0, 0
+  index: -1
+hBhead
+  rotate: false
+  xy: 318, 14
+  size: 67, 65
+  orig: 67, 65
+  offset: 0, 0
+  index: -1
+hBshadow1
+  rotate: false
+  xy: 652, 10
+  size: 86, 16
+  orig: 86, 16
+  offset: 0, 0
+  index: -1
+hBshoulderBack1
+  rotate: false
+  xy: 791, 2
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+hBshoulderFront1
+  rotate: true
+  xy: 387, 2
+  size: 32, 25
+  orig: 32, 25
+  offset: 0, 0
+  index: -1
+hBshoulderFront1R
+  rotate: true
+  xy: 414, 2
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+hBshoulderFront1V
+  rotate: true
+  xy: 440, 2
+  size: 32, 24
+  orig: 32, 24
+  offset: 0, 0
+  index: -1
+hBshoulderFront1Y
+  rotate: false
+  xy: 758, 2
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+hBspark1
+  rotate: false
+  xy: 2, 14
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+splashCenter
+  rotate: false
+  xy: 714, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+splashContour
+  rotate: false
+  xy: 212, 81
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+splashRadial
+  rotate: false
+  xy: 387, 81
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+splashRadialwave1
+  rotate: false
+  xy: 2, 46
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1

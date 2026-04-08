@@ -1,0 +1,62 @@
+
+ubZombieTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubZombieTraining
+  rotate: false
+  xy: 2, 81
+  size: 137, 127
+  orig: 137, 127
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingLight01
+  rotate: false
+  xy: 2, 2
+  size: 64, 77
+  orig: 64, 77
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingLight02
+  rotate: false
+  xy: 558, 117
+  size: 49, 51
+  orig: 49, 51
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingLight03
+  rotate: false
+  xy: 558, 170
+  size: 88, 38
+  orig: 88, 38
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingLight04
+  rotate: false
+  xy: 68, 47
+  size: 79, 32
+  orig: 79, 32
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingR
+  rotate: false
+  xy: 141, 81
+  size: 137, 127
+  orig: 137, 127
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingV
+  rotate: false
+  xy: 280, 81
+  size: 137, 127
+  orig: 137, 127
+  offset: 0, 0
+  index: -1
+Undeads/ubZombieTrainingY
+  rotate: false
+  xy: 419, 81
+  size: 137, 127
+  orig: 137, 127
+  offset: 0, 0
+  index: -1

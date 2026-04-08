@@ -1,0 +1,34 @@
+
+hnRock3.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rock03HumansBlue
+  rotate: false
+  xy: 2, 120
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1
+rock03HumansRed
+  rotate: true
+  xy: 2, 2
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1
+rock03HumansViolet
+  rotate: true
+  xy: 120, 135
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1
+rock03HumansYellow
+  rotate: false
+  xy: 135, 2
+  size: 116, 131
+  orig: 116, 131
+  offset: 0, 0
+  index: -1

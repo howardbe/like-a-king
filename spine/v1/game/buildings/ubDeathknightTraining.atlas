@@ -1,0 +1,41 @@
+
+ubDeathknightTraining.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubDeathKnightTraining
+  rotate: false
+  xy: 2, 288
+  size: 140, 141
+  orig: 140, 141
+  offset: 0, 0
+  index: -1
+Undeads/ubDeathKnightTrainingLight1
+  rotate: false
+  xy: 144, 174
+  size: 102, 112
+  orig: 102, 112
+  offset: 0, 0
+  index: -1
+Undeads/ubDeathKnightTrainingR
+  rotate: false
+  xy: 2, 145
+  size: 140, 141
+  orig: 140, 141
+  offset: 0, 0
+  index: -1
+Undeads/ubDeathKnightTrainingV
+  rotate: false
+  xy: 2, 2
+  size: 140, 141
+  orig: 140, 141
+  offset: 0, 0
+  index: -1
+Undeads/ubDeathKnightTrainingY
+  rotate: false
+  xy: 144, 288
+  size: 140, 141
+  orig: 140, 141
+  offset: 0, 0
+  index: -1

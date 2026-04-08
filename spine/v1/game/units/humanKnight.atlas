@@ -1,0 +1,293 @@
+
+humanKnight.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hKbeard1
+  rotate: true
+  xy: 87, 16
+  size: 67, 52
+  orig: 67, 52
+  offset: 0, 0
+  index: -1
+hKbody1
+  rotate: false
+  xy: 697, 79
+  size: 59, 47
+  orig: 59, 47
+  offset: 0, 0
+  index: -1
+hKeyes1
+  rotate: false
+  xy: 31, 7
+  size: 17, 7
+  orig: 17, 7
+  offset: 0, 0
+  index: -1
+hKeyesRoar1
+  rotate: false
+  xy: 193, 2
+  size: 41, 16
+  orig: 41, 16
+  offset: 0, 0
+  index: -1
+hKfootBack1
+  rotate: true
+  xy: 243, 104
+  size: 22, 19
+  orig: 22, 19
+  offset: 0, 0
+  index: -1
+hKfootFront1
+  rotate: false
+  xy: 600, 42
+  size: 33, 28
+  orig: 33, 28
+  offset: 0, 0
+  index: -1
+hKhandBack1
+  rotate: false
+  xy: 348, 21
+  size: 41, 36
+  orig: 41, 36
+  offset: 0, 0
+  index: -1
+hKhandFront1
+  rotate: false
+  xy: 473, 27
+  size: 37, 30
+  orig: 37, 30
+  offset: 0, 0
+  index: -1
+hKhelm1
+  rotate: false
+  xy: 348, 59
+  size: 52, 67
+  orig: 52, 67
+  offset: 0, 0
+  index: -1
+hKhelm1R
+  rotate: false
+  xy: 456, 59
+  size: 51, 67
+  orig: 51, 67
+  offset: 0, 0
+  index: -1
+hKhelm1V
+  rotate: false
+  xy: 402, 59
+  size: 52, 67
+  orig: 52, 67
+  offset: 0, 0
+  index: -1
+hKhelm1Y
+  rotate: false
+  xy: 509, 59
+  size: 51, 67
+  orig: 51, 67
+  offset: 0, 0
+  index: -1
+hKhorseBody1
+  rotate: false
+  xy: 562, 72
+  size: 64, 54
+  orig: 64, 54
+  offset: 0, 0
+  index: -1
+hKhorseEarBack1
+  rotate: false
+  xy: 546, 34
+  size: 13, 23
+  orig: 13, 23
+  offset: 0, 0
+  index: -1
+hKhorseEarFront1
+  rotate: true
+  xy: 2, 2
+  size: 12, 27
+  orig: 12, 27
+  offset: 0, 0
+  index: -1
+hKhorseHair
+  rotate: true
+  xy: 329, 9
+  size: 33, 15
+  orig: 33, 15
+  offset: 0, 0
+  index: -1
+hKhorseHandBack1
+  rotate: true
+  xy: 236, 2
+  size: 16, 24
+  orig: 16, 24
+  offset: 0, 0
+  index: -1
+hKhorseHandFront1
+  rotate: false
+  xy: 432, 2
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+hKhorseHead1
+  rotate: false
+  xy: 628, 79
+  size: 67, 47
+  orig: 67, 47
+  offset: 0, 0
+  index: -1
+hKhorseHoofBack1
+  rotate: true
+  xy: 452, 10
+  size: 16, 19
+  orig: 16, 19
+  offset: 0, 0
+  index: -1
+hKhorseHoofFront1
+  rotate: false
+  xy: 691, 51
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+hKhorseLegAssTopBack1
+  rotate: true
+  xy: 279, 8
+  size: 34, 48
+  orig: 34, 48
+  offset: 0, 0
+  index: -1
+hKhorseLegAssTopFront1
+  rotate: true
+  xy: 758, 87
+  size: 39, 54
+  orig: 39, 54
+  offset: 0, 0
+  index: -1
+hKhorseShoulderBack1
+  rotate: true
+  xy: 562, 48
+  size: 22, 36
+  orig: 22, 36
+  offset: 0, 0
+  index: -1
+hKhorseShoulderFront1
+  rotate: false
+  xy: 666, 46
+  size: 23, 31
+  orig: 23, 31
+  offset: 0, 0
+  index: -1
+hKmouth1
+  rotate: false
+  xy: 719, 61
+  size: 19, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+hKmustaches1
+  rotate: false
+  xy: 141, 2
+  size: 50, 16
+  orig: 50, 16
+  offset: 0, 0
+  index: -1
+hKroar1
+  rotate: false
+  xy: 432, 28
+  size: 39, 29
+  orig: 39, 29
+  offset: 0, 0
+  index: -1
+hKsaddle1
+  rotate: false
+  xy: 867, 84
+  size: 50, 42
+  orig: 50, 42
+  offset: 0, 0
+  index: -1
+hKsaddle1R
+  rotate: false
+  xy: 814, 84
+  size: 51, 42
+  orig: 51, 42
+  offset: 0, 0
+  index: -1
+hKsaddle1V
+  rotate: false
+  xy: 919, 84
+  size: 50, 42
+  orig: 50, 42
+  offset: 0, 0
+  index: -1
+hKsaddle1Y
+  rotate: false
+  xy: 971, 83
+  size: 50, 43
+  orig: 50, 43
+  offset: 0, 0
+  index: -1
+hKshadow
+  rotate: false
+  xy: 135, 104
+  size: 106, 22
+  orig: 106, 22
+  offset: 0, 0
+  index: -1
+hKshield1
+  rotate: true
+  xy: 2, 16
+  size: 67, 83
+  orig: 67, 83
+  offset: 0, 0
+  index: -1
+hKshield1R
+  rotate: false
+  xy: 141, 20
+  size: 67, 82
+  orig: 67, 82
+  offset: 0, 0
+  index: -1
+hKshield1V
+  rotate: false
+  xy: 210, 20
+  size: 67, 82
+  orig: 67, 82
+  offset: 0, 0
+  index: -1
+hKshield1Y
+  rotate: false
+  xy: 279, 44
+  size: 67, 82
+  orig: 67, 82
+  offset: 0, 0
+  index: -1
+hKshoulderBack1
+  rotate: true
+  xy: 512, 26
+  size: 31, 32
+  orig: 31, 32
+  offset: 0, 0
+  index: -1
+hKshoulderFront1
+  rotate: false
+  xy: 635, 46
+  size: 29, 31
+  orig: 29, 31
+  offset: 0, 0
+  index: -1
+hKsword1
+  rotate: true
+  xy: 2, 85
+  size: 41, 131
+  orig: 41, 131
+  offset: 0, 0
+  index: -1
+hKtail1
+  rotate: true
+  xy: 391, 19
+  size: 38, 39
+  orig: 38, 39
+  offset: 0, 0
+  index: -1

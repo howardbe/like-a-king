@@ -1,0 +1,468 @@
+
+undeadDeathknight.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UnitsAssets/undeads/DeathKnight/uDKblade
+  rotate: false
+  xy: 2, 895
+  size: 85, 126
+  orig: 85, 126
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbladeR
+  rotate: false
+  xy: 2, 767
+  size: 85, 126
+  orig: 85, 126
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbladeV
+  rotate: false
+  xy: 89, 895
+  size: 85, 126
+  orig: 85, 126
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbladeY
+  rotate: false
+  xy: 2, 639
+  size: 84, 126
+  orig: 84, 126
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbody
+  rotate: false
+  xy: 89, 797
+  size: 85, 96
+  orig: 85, 96
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbodyR
+  rotate: false
+  xy: 176, 827
+  size: 85, 96
+  orig: 85, 96
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbodyV
+  rotate: false
+  xy: 176, 925
+  size: 86, 96
+  orig: 86, 96
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKbodyY
+  rotate: false
+  xy: 264, 925
+  size: 85, 96
+  orig: 85, 96
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKeye1
+  rotate: false
+  xy: 2, 2
+  size: 7, 7
+  orig: 7, 7
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKeye2
+  rotate: true
+  xy: 1011, 992
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKfootBack
+  rotate: true
+  xy: 381, 691
+  size: 21, 17
+  orig: 21, 17
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKfootFront
+  rotate: false
+  xy: 381, 714
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandBack
+  rotate: true
+  xy: 229, 729
+  size: 56, 44
+  orig: 56, 44
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandBackR
+  rotate: false
+  xy: 220, 684
+  size: 56, 43
+  orig: 56, 43
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandBackV
+  rotate: true
+  xy: 336, 680
+  size: 57, 43
+  orig: 57, 43
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandBackY
+  rotate: false
+  xy: 278, 685
+  size: 56, 44
+  orig: 56, 44
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandFront
+  rotate: true
+  xy: 334, 739
+  size: 56, 47
+  orig: 56, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandFrontR
+  rotate: false
+  xy: 275, 780
+  size: 57, 47
+  orig: 57, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandFrontV
+  rotate: false
+  xy: 383, 737
+  size: 56, 47
+  orig: 56, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhandFrontY
+  rotate: false
+  xy: 275, 731
+  size: 57, 47
+  orig: 57, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKhead
+  rotate: true
+  xy: 334, 797
+  size: 53, 52
+  orig: 53, 52
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame1
+  rotate: true
+  xy: 929, 944
+  size: 77, 80
+  orig: 77, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame1R
+  rotate: false
+  xy: 68, 442
+  size: 77, 80
+  orig: 77, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame1V
+  rotate: false
+  xy: 73, 360
+  size: 78, 80
+  orig: 78, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame1Y
+  rotate: false
+  xy: 2, 63
+  size: 77, 81
+  orig: 77, 81
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame2
+  rotate: true
+  xy: 351, 957
+  size: 64, 100
+  orig: 64, 100
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame2R
+  rotate: false
+  xy: 2, 434
+  size: 64, 100
+  orig: 64, 100
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame2V
+  rotate: true
+  xy: 453, 958
+  size: 63, 100
+  orig: 63, 100
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame2Y
+  rotate: false
+  xy: 2, 536
+  size: 64, 101
+  orig: 64, 101
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame3
+  rotate: false
+  xy: 425, 922
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame3R
+  rotate: false
+  xy: 453, 923
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame3V
+  rotate: false
+  xy: 481, 923
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame3Y
+  rotate: false
+  xy: 509, 923
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame4
+  rotate: false
+  xy: 249, 811
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame4R
+  rotate: false
+  xy: 1011, 1007
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame4V
+  rotate: false
+  xy: 537, 942
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame4Y
+  rotate: false
+  xy: 207, 687
+  size: 11, 14
+  orig: 11, 14
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame5
+  rotate: true
+  xy: 81, 45
+  size: 31, 62
+  orig: 31, 62
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame5R
+  rotate: true
+  xy: 69, 12
+  size: 31, 62
+  orig: 31, 62
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame5V
+  rotate: true
+  xy: 155, 703
+  size: 31, 63
+  orig: 31, 63
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame5Y
+  rotate: true
+  xy: 101, 535
+  size: 31, 62
+  orig: 31, 62
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame6
+  rotate: false
+  xy: 73, 223
+  size: 75, 66
+  orig: 75, 66
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame6R
+  rotate: false
+  xy: 73, 154
+  size: 74, 67
+  orig: 74, 67
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame6V
+  rotate: false
+  xy: 73, 291
+  size: 75, 67
+  orig: 75, 67
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame6Y
+  rotate: true
+  xy: 81, 78
+  size: 74, 67
+  orig: 74, 67
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame7
+  rotate: false
+  xy: 2, 11
+  size: 65, 50
+  orig: 65, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame7R
+  rotate: true
+  xy: 388, 850
+  size: 65, 49
+  orig: 65, 49
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame7V
+  rotate: false
+  xy: 162, 736
+  size: 65, 49
+  orig: 65, 49
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame7Y
+  rotate: false
+  xy: 88, 705
+  size: 65, 50
+  orig: 65, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame8
+  rotate: true
+  xy: 176, 787
+  size: 38, 71
+  orig: 38, 71
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame8R
+  rotate: true
+  xy: 89, 757
+  size: 38, 71
+  orig: 38, 71
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame8V
+  rotate: false
+  xy: 101, 568
+  size: 37, 71
+  orig: 37, 71
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame8Y
+  rotate: true
+  xy: 351, 917
+  size: 38, 72
+  orig: 38, 72
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame9
+  rotate: true
+  xy: 143, 649
+  size: 52, 62
+  orig: 52, 62
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame9R
+  rotate: false
+  xy: 388, 786
+  size: 52, 62
+  orig: 52, 62
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame9V
+  rotate: false
+  xy: 88, 641
+  size: 53, 62
+  orig: 53, 62
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKheadFlame9Y
+  rotate: false
+  xy: 334, 852
+  size: 52, 63
+  orig: 52, 63
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshadow
+  rotate: true
+  xy: 68, 524
+  size: 113, 31
+  orig: 113, 31
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderBack
+  rotate: true
+  xy: 555, 963
+  size: 58, 92
+  orig: 58, 92
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderBackR
+  rotate: true
+  xy: 649, 963
+  size: 58, 92
+  orig: 58, 92
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderBackV
+  rotate: true
+  xy: 836, 964
+  size: 57, 91
+  orig: 57, 91
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderBackY
+  rotate: true
+  xy: 743, 963
+  size: 58, 91
+  orig: 58, 91
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderFront
+  rotate: false
+  xy: 263, 829
+  size: 69, 94
+  orig: 69, 94
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderFrontR
+  rotate: false
+  xy: 2, 338
+  size: 69, 94
+  orig: 69, 94
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderFrontV
+  rotate: false
+  xy: 2, 242
+  size: 69, 94
+  orig: 69, 94
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/DeathKnight/uDKshoulderFrontY
+  rotate: false
+  xy: 2, 146
+  size: 69, 94
+  orig: 69, 94
+  offset: 0, 0
+  index: -1

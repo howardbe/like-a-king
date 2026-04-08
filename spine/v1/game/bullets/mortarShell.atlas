@@ -1,0 +1,90 @@
+
+mortarShell.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts01
+  rotate: false
+  xy: 554, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ExplosionParts02
+  rotate: false
+  xy: 554, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+ExplosionParts04
+  rotate: true
+  xy: 2, 13
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 2, 54
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ExplosionParts11
+  rotate: false
+  xy: 706, 148
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+MortarShell
+  rotate: false
+  xy: 818, 190
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+MortarShellR
+  rotate: false
+  xy: 884, 190
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+MortarShellV
+  rotate: false
+  xy: 950, 190
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+MortarShellY
+  rotate: false
+  xy: 818, 124
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+effectSmoke
+  rotate: true
+  xy: 656, 2
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+splashContour
+  rotate: false
+  xy: 204, 81
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+splashRadial
+  rotate: false
+  xy: 379, 81
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1

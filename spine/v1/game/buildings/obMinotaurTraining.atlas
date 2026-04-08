@@ -1,0 +1,48 @@
+
+obMinotaurTraining.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obMinotaurTraining
+  rotate: true
+  xy: 2, 2
+  size: 120, 162
+  orig: 120, 162
+  offset: 0, 0
+  index: -1
+obMinotaurTrainingLight1
+  rotate: false
+  xy: 658, 41
+  size: 43, 34
+  orig: 43, 34
+  offset: 0, 0
+  index: -1
+obMinotaurTrainingLight2
+  rotate: false
+  xy: 658, 77
+  size: 51, 45
+  orig: 51, 45
+  offset: 0, 0
+  index: -1
+obMinotaurTrainingR
+  rotate: true
+  xy: 166, 2
+  size: 120, 162
+  orig: 120, 162
+  offset: 0, 0
+  index: -1
+obMinotaurTrainingV
+  rotate: true
+  xy: 494, 2
+  size: 120, 162
+  orig: 120, 162
+  offset: 0, 0
+  index: -1
+obMinotaurTrainingY
+  rotate: true
+  xy: 330, 2
+  size: 120, 162
+  orig: 120, 162
+  offset: 0, 0
+  index: -1

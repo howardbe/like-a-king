@@ -1,0 +1,174 @@
+
+humanPeasant.png
+size: 1024,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hPbody1
+  rotate: false
+  xy: 161, 12
+  size: 62, 50
+  orig: 62, 50
+  offset: 0, 0
+  index: -1
+hPbody1R
+  rotate: false
+  xy: 352, 13
+  size: 61, 49
+  orig: 61, 49
+  offset: 0, 0
+  index: -1
+hPbody1V
+  rotate: false
+  xy: 225, 13
+  size: 62, 49
+  orig: 62, 49
+  offset: 0, 0
+  index: -1
+hPbody1Y
+  rotate: false
+  xy: 289, 12
+  size: 61, 50
+  orig: 61, 50
+  offset: 0, 0
+  index: -1
+hPclub1
+  rotate: true
+  xy: 2, 30
+  size: 32, 90
+  orig: 32, 90
+  offset: 0, 0
+  index: -1
+hPfootBack1
+  rotate: true
+  xy: 767, 45
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+hPfootBack1R
+  rotate: true
+  xy: 809, 45
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+hPfootBack1V
+  rotate: true
+  xy: 830, 45
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+hPfootBack1Y
+  rotate: true
+  xy: 788, 45
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+hPfootFront1
+  rotate: true
+  xy: 721, 44
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+hPfootFront1R
+  rotate: true
+  xy: 596, 2
+  size: 17, 22
+  orig: 17, 22
+  offset: 0, 0
+  index: -1
+hPfootFront1V
+  rotate: true
+  xy: 744, 44
+  size: 18, 21
+  orig: 18, 21
+  offset: 0, 0
+  index: -1
+hPfootFront1Y
+  rotate: false
+  xy: 75, 7
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+hPhairs1
+  rotate: false
+  xy: 621, 24
+  size: 39, 38
+  orig: 39, 38
+  offset: 0, 0
+  index: -1
+hPhandBack1
+  rotate: false
+  xy: 621, 2
+  size: 30, 20
+  orig: 30, 20
+  offset: 0, 0
+  index: -1
+hPhandFront1
+  rotate: false
+  xy: 662, 40
+  size: 31, 22
+  orig: 31, 22
+  offset: 0, 0
+  index: -1
+hPhead1
+  rotate: false
+  xy: 94, 9
+  size: 65, 53
+  orig: 65, 53
+  offset: 0, 0
+  index: -1
+hPshadow
+  rotate: false
+  xy: 2, 8
+  size: 71, 20
+  orig: 71, 20
+  offset: 0, 0
+  index: -1
+hPshield1
+  rotate: true
+  xy: 415, 20
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+hPshield1R
+  rotate: true
+  xy: 570, 21
+  size: 41, 49
+  orig: 41, 49
+  offset: 0, 0
+  index: -1
+hPshield1V
+  rotate: true
+  xy: 519, 20
+  size: 42, 49
+  orig: 42, 49
+  offset: 0, 0
+  index: -1
+hPshield1Y
+  rotate: true
+  xy: 467, 20
+  size: 42, 50
+  orig: 42, 50
+  offset: 0, 0
+  index: -1
+hPshoulderBack1
+  rotate: true
+  xy: 570, 2
+  size: 17, 24
+  orig: 17, 24
+  offset: 0, 0
+  index: -1
+hPshoulderFront1
+  rotate: true
+  xy: 695, 43
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1

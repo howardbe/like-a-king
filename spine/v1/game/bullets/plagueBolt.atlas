@@ -1,0 +1,62 @@
+
+plagueBolt.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts01
+  rotate: false
+  xy: 691, 123
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ExplosionParts03
+  rotate: false
+  xy: 2, 15
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+ExplosionParts05
+  rotate: true
+  xy: 2, 2
+  size: 11, 171
+  orig: 11, 171
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 212, 23
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+skullCloud
+  rotate: false
+  xy: 589, 122
+  size: 100, 101
+  orig: 100, 101
+  offset: 0, 0
+  index: -1
+splashRadial
+  rotate: false
+  xy: 414, 50
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+ubPlagueTowerMissle
+  rotate: false
+  xy: 793, 190
+  size: 140, 33
+  orig: 140, 33
+  offset: 0, 0
+  index: -1
+unPDdeath05
+  rotate: false
+  xy: 589, 66
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1

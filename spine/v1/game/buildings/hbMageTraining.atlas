@@ -1,0 +1,55 @@
+
+hbMageTraining.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbMageTraining
+  rotate: true
+  xy: 2, 2
+  size: 110, 177
+  orig: 110, 177
+  offset: 0, 0
+  index: -1
+hbMageTrainingLight1
+  rotate: false
+  xy: 717, 24
+  size: 40, 45
+  orig: 40, 45
+  offset: 0, 0
+  index: -1
+hbMageTrainingLight2
+  rotate: true
+  xy: 765, 76
+  size: 36, 43
+  orig: 36, 43
+  offset: 0, 0
+  index: -1
+hbMageTrainingLight4
+  rotate: false
+  xy: 717, 71
+  size: 46, 41
+  orig: 46, 41
+  offset: 0, 0
+  index: -1
+hbMageTrainingR
+  rotate: true
+  xy: 181, 2
+  size: 110, 177
+  orig: 110, 177
+  offset: 0, 0
+  index: -1
+hbMageTrainingV
+  rotate: true
+  xy: 360, 2
+  size: 110, 177
+  orig: 110, 177
+  offset: 0, 0
+  index: -1
+hbMageTrainingY
+  rotate: true
+  xy: 539, 2
+  size: 110, 176
+  orig: 110, 176
+  offset: 0, 0
+  index: -1

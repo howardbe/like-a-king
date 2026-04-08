@@ -1,0 +1,41 @@
+
+poisonSpit.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts01
+  rotate: false
+  xy: 204, 123
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 2, 23
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+uSPpoisonArrow
+  rotate: false
+  xy: 306, 205
+  size: 86, 18
+  orig: 86, 18
+  offset: 0, 0
+  index: -1
+uSPspit
+  rotate: false
+  xy: 2, 2
+  size: 93, 19
+  orig: 93, 19
+  offset: 0, 0
+  index: -1
+unPDdeath05
+  rotate: false
+  xy: 204, 67
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1

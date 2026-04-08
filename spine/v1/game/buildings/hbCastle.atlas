@@ -1,0 +1,55 @@
+
+hbCastle.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbCastle
+  rotate: false
+  xy: 2, 335
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+hbCastleLight1
+  rotate: false
+  xy: 2, 2
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+hbCastleLight2
+  rotate: false
+  xy: 256, 453
+  size: 42, 33
+  orig: 42, 33
+  offset: 0, 0
+  index: -1
+hbCastleLight3
+  rotate: false
+  xy: 129, 278
+  size: 71, 55
+  orig: 71, 55
+  offset: 0, 0
+  index: -1
+hbCastleR
+  rotate: false
+  xy: 2, 182
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+hbCastleV
+  rotate: false
+  xy: 129, 335
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+hbCastleY
+  rotate: false
+  xy: 2, 29
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1

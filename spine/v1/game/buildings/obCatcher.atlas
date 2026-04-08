@@ -1,0 +1,83 @@
+
+obCatcher.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obCatcher
+  rotate: false
+  xy: 2, 104
+  size: 140, 149
+  orig: 140, 149
+  offset: 0, 0
+  index: -1
+obCatcherLight01
+  rotate: false
+  xy: 570, 184
+  size: 84, 69
+  orig: 84, 69
+  offset: 0, 0
+  index: -1
+obCatcherLight02
+  rotate: false
+  xy: 570, 143
+  size: 35, 39
+  orig: 35, 39
+  offset: 0, 0
+  index: -1
+obCatcherLight03
+  rotate: false
+  xy: 167, 55
+  size: 34, 47
+  orig: 34, 47
+  offset: 0, 0
+  index: -1
+obCatcherLight04
+  rotate: false
+  xy: 167, 29
+  size: 25, 24
+  orig: 25, 24
+  offset: 0, 0
+  index: -1
+obCatcherLight05
+  rotate: true
+  xy: 2, 2
+  size: 100, 163
+  orig: 100, 163
+  offset: 0, 0
+  index: -1
+obCatcherLight06
+  rotate: false
+  xy: 203, 96
+  size: 6, 6
+  orig: 6, 6
+  offset: 0, 0
+  index: -1
+obCatcherLight07
+  rotate: false
+  xy: 656, 232
+  size: 46, 21
+  orig: 46, 21
+  offset: 0, 0
+  index: -1
+obCatcherR
+  rotate: false
+  xy: 144, 104
+  size: 140, 149
+  orig: 140, 149
+  offset: 0, 0
+  index: -1
+obCatcherV
+  rotate: false
+  xy: 286, 104
+  size: 140, 149
+  orig: 140, 149
+  offset: 0, 0
+  index: -1
+obCatcherY
+  rotate: false
+  xy: 428, 104
+  size: 140, 149
+  orig: 140, 149
+  offset: 0, 0
+  index: -1

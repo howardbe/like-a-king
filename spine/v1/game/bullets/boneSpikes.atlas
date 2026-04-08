@@ -1,0 +1,48 @@
+
+boneSpikes.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/ExplosionParts01
+  rotate: false
+  xy: 185, 13
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+projectilesAssets/effectSmoke
+  rotate: false
+  xy: 287, 25
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+projectilesAssets/ubBoneTowerSpike1
+  rotate: true
+  xy: 389, 82
+  size: 31, 93
+  orig: 31, 93
+  offset: 0, 0
+  index: -1
+projectilesAssets/ubBoneTowerSpike2
+  rotate: true
+  xy: 2, 2
+  size: 46, 135
+  orig: 46, 135
+  offset: 0, 0
+  index: -1
+projectilesAssets/ubBoneTowerSpike3
+  rotate: true
+  xy: 2, 50
+  size: 63, 181
+  orig: 63, 181
+  offset: 0, 0
+  index: -1
+projectilesAssets/unPDdeath05
+  rotate: false
+  xy: 389, 26
+  size: 54, 54
+  orig: 54, 54
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,62 @@
+
+ubSpiderTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubSpiderTraining
+  rotate: false
+  xy: 2, 65
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingLight01
+  rotate: false
+  xy: 662, 79
+  size: 148, 136
+  orig: 148, 136
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingLight02
+  rotate: false
+  xy: 812, 187
+  size: 26, 28
+  orig: 26, 28
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingLight03
+  rotate: false
+  xy: 2, 24
+  size: 40, 39
+  orig: 40, 39
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingLight04
+  rotate: false
+  xy: 2, 2
+  size: 29, 20
+  orig: 29, 20
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingR
+  rotate: false
+  xy: 167, 65
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingV
+  rotate: false
+  xy: 332, 65
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1
+Undeads/ubSpiderTrainingY
+  rotate: false
+  xy: 497, 65
+  size: 163, 150
+  orig: 163, 150
+  offset: 0, 0
+  index: -1

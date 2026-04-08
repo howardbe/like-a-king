@@ -1,0 +1,55 @@
+
+starCup.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+starCupAssets/starCupBurnParticle
+  rotate: false
+  xy: 427, 467
+  size: 37, 36
+  orig: 37, 36
+  offset: 0, 0
+  index: -1
+starCupAssets/starCupDot
+  rotate: false
+  xy: 2, 2
+  size: 40, 40
+  orig: 40, 40
+  offset: 0, 0
+  index: -1
+starCupAssets/starCupHardShine
+  rotate: false
+  xy: 2, 215
+  size: 281, 288
+  orig: 281, 288
+  offset: 0, 0
+  index: -1
+starCupAssets/starCupInnerGlow
+  rotate: false
+  xy: 285, 227
+  size: 138, 136
+  orig: 138, 136
+  offset: 0, 0
+  index: -1
+starCupAssets/starCupSoftShine
+  rotate: false
+  xy: 2, 44
+  size: 168, 169
+  orig: 168, 169
+  offset: 0, 0
+  index: -1
+starCupAssets/starCupStroke
+  rotate: false
+  xy: 285, 365
+  size: 140, 138
+  orig: 140, 138
+  offset: 0, 0
+  index: -1
+starCupAssets/starCupWhite
+  rotate: true
+  xy: 172, 75
+  size: 138, 136
+  orig: 138, 136
+  offset: 0, 0
+  index: -1

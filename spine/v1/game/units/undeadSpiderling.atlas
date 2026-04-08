@@ -1,0 +1,90 @@
+
+undeadSpiderling.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UnitsAssets/undeads/Spider/uSPbelly
+  rotate: false
+  xy: 190, 16
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPclawBack
+  rotate: false
+  xy: 346, 59
+  size: 16, 30
+  orig: 16, 30
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPclawFront
+  rotate: true
+  xy: 297, 19
+  size: 19, 31
+  orig: 19, 31
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootLong
+  rotate: true
+  xy: 2, 10
+  size: 6, 72
+  orig: 6, 72
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootLongGrey
+  rotate: true
+  xy: 392, 104
+  size: 6, 72
+  orig: 6, 72
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootMiddle
+  rotate: true
+  xy: 78, 50
+  size: 6, 59
+  orig: 6, 59
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootMiddleGrey
+  rotate: true
+  xy: 2, 2
+  size: 6, 59
+  orig: 6, 59
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPhead
+  rotate: false
+  xy: 2, 18
+  size: 74, 58
+  orig: 74, 58
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPposionArrow
+  rotate: false
+  xy: 78, 58
+  size: 86, 18
+  orig: 86, 18
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPshadow
+  rotate: false
+  xy: 2, 78
+  size: 186, 32
+  orig: 186, 32
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPspit
+  rotate: false
+  xy: 297, 91
+  size: 93, 19
+  orig: 93, 19
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPtorso
+  rotate: false
+  xy: 297, 40
+  size: 47, 49
+  orig: 47, 49
+  offset: 0, 0
+  index: -1

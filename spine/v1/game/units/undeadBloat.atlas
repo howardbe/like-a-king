@@ -1,0 +1,363 @@
+
+undeadBloat.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UnitsAssets/undeads/Utoplenica/puddleSplash
+  rotate: true
+  xy: 2, 3
+  size: 97, 148
+  orig: 97, 148
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/splashCenter
+  rotate: false
+  xy: 2, 102
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uSPdot
+  rotate: false
+  xy: 214, 120
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbody
+  rotate: false
+  xy: 154, 114
+  size: 47, 54
+  orig: 47, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbodyR
+  rotate: true
+  xy: 294, 176
+  size: 47, 54
+  orig: 47, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbodyV
+  rotate: true
+  xy: 394, 175
+  size: 47, 54
+  orig: 47, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbodyY
+  rotate: true
+  xy: 450, 171
+  size: 47, 54
+  orig: 47, 54
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbreast
+  rotate: false
+  xy: 350, 176
+  size: 42, 47
+  orig: 42, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbreastR
+  rotate: false
+  xy: 266, 123
+  size: 43, 47
+  orig: 43, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbreastV
+  rotate: false
+  xy: 311, 127
+  size: 43, 47
+  orig: 43, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTbreastY
+  rotate: true
+  xy: 389, 130
+  size: 43, 47
+  orig: 43, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTfeet
+  rotate: false
+  xy: 313, 225
+  size: 79, 27
+  orig: 79, 27
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTfeetR
+  rotate: false
+  xy: 394, 224
+  size: 79, 28
+  orig: 79, 28
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTfeetV
+  rotate: false
+  xy: 212, 202
+  size: 80, 28
+  orig: 80, 28
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTfeetY
+  rotate: false
+  xy: 212, 172
+  size: 80, 28
+  orig: 80, 28
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThairs1
+  rotate: true
+  xy: 214, 107
+  size: 11, 52
+  orig: 11, 52
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThairs2
+  rotate: false
+  xy: 203, 110
+  size: 9, 58
+  orig: 9, 58
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThairs3
+  rotate: true
+  xy: 309, 93
+  size: 8, 38
+  orig: 8, 38
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThairs4
+  rotate: false
+  xy: 167, 35
+  size: 7, 34
+  orig: 7, 34
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThairs5
+  rotate: true
+  xy: 154, 103
+  size: 9, 40
+  orig: 9, 40
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThairs6
+  rotate: false
+  xy: 506, 193
+  size: 4, 25
+  orig: 4, 25
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThandFront
+  rotate: true
+  xy: 265, 84
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThandShirtFront
+  rotate: false
+  xy: 186, 77
+  size: 18, 24
+  orig: 18, 24
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThandShirtFrontR
+  rotate: false
+  xy: 176, 46
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThandShirtFrontV
+  rotate: true
+  xy: 152, 2
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThandShirtFrontY
+  rotate: false
+  xy: 206, 82
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUThead
+  rotate: false
+  xy: 154, 170
+  size: 56, 82
+  orig: 56, 82
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTmouth
+  rotate: true
+  xy: 167, 71
+  size: 30, 17
+  orig: 30, 17
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTpalmBack
+  rotate: false
+  xy: 471, 89
+  size: 32, 32
+  orig: 32, 32
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshadow
+  rotate: false
+  xy: 212, 232
+  size: 99, 20
+  orig: 99, 20
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHandBack
+  rotate: false
+  xy: 226, 88
+  size: 17, 17
+  orig: 17, 17
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHandBackR
+  rotate: false
+  xy: 177, 10
+  size: 17, 16
+  orig: 17, 16
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHandBackV
+  rotate: false
+  xy: 245, 89
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHandBackY
+  rotate: false
+  xy: 176, 28
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleBack
+  rotate: true
+  xy: 311, 118
+  size: 7, 39
+  orig: 7, 39
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleBackR
+  rotate: true
+  xy: 389, 97
+  size: 7, 39
+  orig: 7, 39
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleBackV
+  rotate: true
+  xy: 389, 88
+  size: 7, 39
+  orig: 7, 39
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleBackY
+  rotate: true
+  xy: 430, 88
+  size: 7, 39
+  orig: 7, 39
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleFront
+  rotate: true
+  xy: 309, 103
+  size: 13, 38
+  orig: 13, 38
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleFrontR
+  rotate: true
+  xy: 349, 88
+  size: 13, 38
+  orig: 13, 38
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleFrontV
+  rotate: false
+  xy: 152, 62
+  size: 13, 38
+  orig: 13, 38
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshirtHoleFrontY
+  rotate: false
+  xy: 152, 22
+  size: 13, 38
+  orig: 13, 38
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderBack
+  rotate: false
+  xy: 356, 103
+  size: 31, 34
+  orig: 31, 34
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderBackR
+  rotate: false
+  xy: 356, 139
+  size: 31, 35
+  orig: 31, 35
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderBackV
+  rotate: false
+  xy: 438, 134
+  size: 31, 35
+  orig: 31, 35
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderBackY
+  rotate: false
+  xy: 438, 97
+  size: 31, 35
+  orig: 31, 35
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderFront
+  rotate: false
+  xy: 471, 147
+  size: 39, 22
+  orig: 39, 22
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderFrontR
+  rotate: false
+  xy: 471, 123
+  size: 39, 22
+  orig: 39, 22
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderFrontV
+  rotate: false
+  xy: 389, 106
+  size: 39, 22
+  orig: 39, 22
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUTshoulderFrontY
+  rotate: false
+  xy: 268, 99
+  size: 39, 22
+  orig: 39, 22
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Utoplenica/uUpalmFront
+  rotate: false
+  xy: 475, 220
+  size: 35, 32
+  orig: 35, 32
+  offset: 0, 0
+  index: -1

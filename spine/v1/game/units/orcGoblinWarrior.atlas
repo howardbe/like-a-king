@@ -1,0 +1,223 @@
+
+orcGoblinWarrior.png
+size: 1024,64
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+oGW/OGWearFront1
+  rotate: true
+  xy: 765, 7
+  size: 21, 41
+  orig: 21, 41
+  offset: 0, 0
+  index: -1
+oGW/oGWbody1
+  rotate: false
+  xy: 618, 23
+  size: 47, 39
+  orig: 47, 39
+  offset: 0, 0
+  index: -1
+oGW/oGWearBack1
+  rotate: true
+  xy: 141, 2
+  size: 15, 42
+  orig: 15, 42
+  offset: 0, 0
+  index: -1
+oGW/oGWfeather1
+  rotate: true
+  xy: 2, 7
+  size: 9, 25
+  orig: 9, 25
+  offset: 0, 0
+  index: -1
+oGW/oGWfeather1R
+  rotate: true
+  xy: 834, 19
+  size: 9, 24
+  orig: 9, 24
+  offset: 0, 0
+  index: -1
+oGW/oGWfeather1V
+  rotate: true
+  xy: 618, 12
+  size: 9, 25
+  orig: 9, 25
+  offset: 0, 0
+  index: -1
+oGW/oGWfeather1Y
+  rotate: true
+  xy: 204, 8
+  size: 9, 25
+  orig: 9, 25
+  offset: 0, 0
+  index: -1
+oGW/oGWfootBack1
+  rotate: true
+  xy: 185, 2
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+oGW/oGWfootFront1
+  rotate: false
+  xy: 950, 44
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsLeft1
+  rotate: true
+  xy: 545, 11
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsLeft1R
+  rotate: true
+  xy: 716, 33
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsLeft1V
+  rotate: true
+  xy: 667, 32
+  size: 30, 47
+  orig: 30, 47
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsLeft1Y
+  rotate: true
+  xy: 716, 2
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsRight1
+  rotate: true
+  xy: 337, 15
+  size: 47, 50
+  orig: 47, 50
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsRight1R
+  rotate: true
+  xy: 389, 16
+  size: 46, 50
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsRight1V
+  rotate: true
+  xy: 441, 16
+  size: 46, 50
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+oGW/oGWhairsRight1Y
+  rotate: true
+  xy: 493, 16
+  size: 46, 50
+  orig: 46, 50
+  offset: 0, 0
+  index: -1
+oGW/oGWhandBack1
+  rotate: true
+  xy: 594, 7
+  size: 33, 22
+  orig: 33, 22
+  offset: 0, 0
+  index: -1
+oGW/oGWhandBackFinger1
+  rotate: true
+  xy: 389, 2
+  size: 12, 13
+  orig: 12, 13
+  offset: 0, 0
+  index: -1
+oGW/oGWhandFront1
+  rotate: false
+  xy: 921, 35
+  size: 27, 27
+  orig: 27, 27
+  offset: 0, 0
+  index: -1
+oGW/oGWhead1
+  rotate: false
+  xy: 280, 16
+  size: 55, 46
+  orig: 55, 46
+  offset: 0, 0
+  index: -1
+oGW/oGWshadow
+  rotate: false
+  xy: 545, 42
+  size: 71, 20
+  orig: 71, 20
+  offset: 0, 0
+  index: -1
+oGW/oGWshoulderBack1
+  rotate: true
+  xy: 808, 8
+  size: 20, 24
+  orig: 20, 24
+  offset: 0, 0
+  index: -1
+oGW/oGWshoulderFront1
+  rotate: false
+  xy: 765, 30
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+oGW/oGWshoulderFront1R
+  rotate: false
+  xy: 804, 30
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+oGW/oGWshoulderFront1V
+  rotate: false
+  xy: 843, 30
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+oGW/oGWshoulderFront1Y
+  rotate: false
+  xy: 882, 30
+  size: 37, 32
+  orig: 37, 32
+  offset: 0, 0
+  index: -1
+oGW/oGWspear1
+  rotate: true
+  xy: 2, 41
+  size: 21, 137
+  orig: 21, 137
+  offset: 0, 0
+  index: -1
+oGW/oGWspear1R
+  rotate: true
+  xy: 141, 19
+  size: 20, 137
+  orig: 20, 137
+  offset: 0, 0
+  index: -1
+oGW/oGWspear1V
+  rotate: true
+  xy: 2, 18
+  size: 21, 137
+  orig: 21, 137
+  offset: 0, 0
+  index: -1
+oGW/oGWspear1Y
+  rotate: true
+  xy: 141, 41
+  size: 21, 137
+  orig: 21, 137
+  offset: 0, 0
+  index: -1

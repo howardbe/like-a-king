@@ -1,0 +1,13 @@
+
+nTreeBarrens2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TreeBarrens02
+  rotate: false
+  xy: 2, 2
+  size: 132, 163
+  orig: 132, 163
+  offset: 0, 0
+  index: -1

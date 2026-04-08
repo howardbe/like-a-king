@@ -1,0 +1,41 @@
+
+obMarauderTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obMarauderTraining
+  rotate: false
+  xy: 2, 2
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+obMarauderTrainingLight1
+  rotate: false
+  xy: 518, 25
+  size: 124, 119
+  orig: 124, 119
+  offset: 0, 0
+  index: -1
+obMarauderTrainingR
+  rotate: false
+  xy: 131, 2
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+obMarauderTrainingV
+  rotate: false
+  xy: 389, 2
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1
+obMarauderTrainingY
+  rotate: false
+  xy: 260, 2
+  size: 127, 142
+  orig: 127, 142
+  offset: 0, 0
+  index: -1

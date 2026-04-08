@@ -1,0 +1,48 @@
+
+hbPeasantTraining.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbPeasantTraining
+  rotate: true
+  xy: 2, 2
+  size: 115, 132
+  orig: 115, 132
+  offset: 0, 0
+  index: -1
+hbPeasantTrainingLight1
+  rotate: false
+  xy: 537, 41
+  size: 57, 34
+  orig: 57, 34
+  offset: 0, 0
+  index: -1
+hbPeasantTrainingLight2
+  rotate: false
+  xy: 537, 77
+  size: 64, 40
+  orig: 64, 40
+  offset: 0, 0
+  index: -1
+hbPeasantTrainingR
+  rotate: true
+  xy: 136, 2
+  size: 115, 132
+  orig: 115, 132
+  offset: 0, 0
+  index: -1
+hbPeasantTrainingV
+  rotate: true
+  xy: 270, 2
+  size: 115, 132
+  orig: 115, 132
+  offset: 0, 0
+  index: -1
+hbPeasantTrainingY
+  rotate: true
+  xy: 404, 3
+  size: 114, 131
+  orig: 114, 131
+  offset: 0, 0
+  index: -1

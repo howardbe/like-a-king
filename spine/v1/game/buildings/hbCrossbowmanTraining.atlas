@@ -1,0 +1,41 @@
+
+hbCrossbowmanTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbCrossbowmanTraining
+  rotate: false
+  xy: 2, 71
+  size: 136, 163
+  orig: 136, 163
+  offset: 0, 0
+  index: -1
+hbCrossbowmanTrainingLight1
+  rotate: false
+  xy: 2, 2
+  size: 66, 67
+  orig: 66, 67
+  offset: 0, 0
+  index: -1
+hbCrossbowmanTrainingR
+  rotate: false
+  xy: 140, 71
+  size: 136, 163
+  orig: 136, 163
+  offset: 0, 0
+  index: -1
+hbCrossbowmanTrainingV
+  rotate: false
+  xy: 278, 71
+  size: 136, 163
+  orig: 136, 163
+  offset: 0, 0
+  index: -1
+hbCrossbowmanTrainingY
+  rotate: false
+  xy: 416, 71
+  size: 136, 163
+  orig: 136, 163
+  offset: 0, 0
+  index: -1

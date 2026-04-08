@@ -1,0 +1,160 @@
+
+orcHuntress.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+oSbody1
+  rotate: false
+  xy: 331, 81
+  size: 39, 45
+  orig: 39, 45
+  offset: 0, 0
+  index: -1
+oSbody1R
+  rotate: false
+  xy: 372, 81
+  size: 39, 45
+  orig: 39, 45
+  offset: 0, 0
+  index: -1
+oSbody1V
+  rotate: false
+  xy: 413, 82
+  size: 39, 44
+  orig: 39, 44
+  offset: 0, 0
+  index: -1
+oSbody1Y
+  rotate: false
+  xy: 454, 82
+  size: 39, 44
+  orig: 39, 44
+  offset: 0, 0
+  index: -1
+oSboobs1
+  rotate: false
+  xy: 285, 21
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+oSboobs1R
+  rotate: false
+  xy: 413, 58
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+oSboobs1V
+  rotate: false
+  xy: 458, 58
+  size: 43, 22
+  orig: 43, 22
+  offset: 0, 0
+  index: -1
+oSboobs1Y
+  rotate: false
+  xy: 239, 21
+  size: 44, 22
+  orig: 44, 22
+  offset: 0, 0
+  index: -1
+oSfootBack1
+  rotate: true
+  xy: 243, 2
+  size: 17, 26
+  orig: 17, 26
+  offset: 0, 0
+  index: -1
+oSfootFront1
+  rotate: false
+  xy: 402, 25
+  size: 18, 26
+  orig: 18, 26
+  offset: 0, 0
+  index: -1
+oShandBack1
+  rotate: true
+  xy: 373, 53
+  size: 26, 35
+  orig: 26, 35
+  offset: 0, 0
+  index: -1
+oShandFront1
+  rotate: true
+  xy: 373, 29
+  size: 22, 27
+  orig: 22, 27
+  offset: 0, 0
+  index: -1
+oShead1
+  rotate: true
+  xy: 2, 3
+  size: 79, 82
+  orig: 79, 82
+  offset: 0, 0
+  index: -1
+oShead1R
+  rotate: true
+  xy: 86, 3
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+oShead1V
+  rotate: false
+  xy: 169, 45
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+oShead1Y
+  rotate: false
+  xy: 250, 45
+  size: 79, 81
+  orig: 79, 81
+  offset: 0, 0
+  index: -1
+oSmouth1
+  rotate: false
+  xy: 198, 2
+  size: 43, 17
+  orig: 43, 17
+  offset: 0, 0
+  index: -1
+oSroar1
+  rotate: false
+  xy: 331, 48
+  size: 40, 31
+  orig: 40, 31
+  offset: 0, 0
+  index: -1
+oSshadow
+  rotate: false
+  xy: 169, 24
+  size: 68, 19
+  orig: 68, 19
+  offset: 0, 0
+  index: -1
+oSshoulderBack1
+  rotate: false
+  xy: 169, 2
+  size: 27, 20
+  orig: 27, 20
+  offset: 0, 0
+  index: -1
+oSshoulderFront1
+  rotate: false
+  xy: 271, 3
+  size: 26, 16
+  orig: 26, 16
+  offset: 0, 0
+  index: -1
+oSspear1
+  rotate: true
+  xy: 2, 84
+  size: 42, 162
+  orig: 42, 162
+  offset: 0, 0
+  index: -1

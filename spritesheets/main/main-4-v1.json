@@ -1,0 +1,201 @@
+{"frames": {
+
+"cardFront_epic.png":
+{
+	"frame": {"x":1083,"y":3,"w":222,"h":292},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":222,"h":292},
+	"sourceSize": {"w":222,"h":293}
+},
+"cardFront_legendary.png":
+{
+	"frame": {"x":1311,"y":3,"w":222,"h":292},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":222,"h":292},
+	"sourceSize": {"w":222,"h":293}
+},
+"cardShirtUnknown.png":
+{
+	"frame": {"x":3,"y":3,"w":218,"h":288},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":5,"w":218,"h":288},
+	"sourceSize": {"w":230,"h":293}
+},
+"endGameAdsPopupCharacter.png":
+{
+	"frame": {"x":292,"y":1325,"w":504,"h":520},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":504,"h":520},
+	"sourceSize": {"w":504,"h":520}
+},
+"gameActionsMenuBackAsset.png":
+{
+	"frame": {"x":3,"y":602,"w":298,"h":296},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":2,"w":298,"h":296},
+	"sourceSize": {"w":300,"h":300}
+},
+"gameOver_blueBack.png":
+{
+	"frame": {"x":1213,"y":602,"w":345,"h":309},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":345,"h":309},
+	"sourceSize": {"w":345,"h":309}
+},
+"gameOver_grayBack.png":
+{
+	"frame": {"x":1564,"y":602,"w":345,"h":309},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":345,"h":309},
+	"sourceSize": {"w":345,"h":309}
+},
+"gameOver_redBack.png":
+{
+	"frame": {"x":3,"y":917,"w":345,"h":309},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":345,"h":309},
+	"sourceSize": {"w":345,"h":309}
+},
+"gameOver_violetBack.png":
+{
+	"frame": {"x":354,"y":917,"w":345,"h":309},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":345,"h":309},
+	"sourceSize": {"w":345,"h":309}
+},
+"gameOver_winTittleBack.png":
+{
+	"frame": {"x":227,"y":3,"w":850,"h":291},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":850,"h":291},
+	"sourceSize": {"w":850,"h":300}
+},
+"gameOver_yellowBack.png":
+{
+	"frame": {"x":705,"y":917,"w":345,"h":309},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":345,"h":309},
+	"sourceSize": {"w":345,"h":309}
+},
+"homeMenuSeasonBlock_bankBack.png":
+{
+	"frame": {"x":307,"y":602,"w":296,"h":308},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":296,"h":308},
+	"sourceSize": {"w":296,"h":308}
+},
+"homeMenuSeasonBlock_fullBack.png":
+{
+	"frame": {"x":609,"y":602,"w":296,"h":308},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":296,"h":308},
+	"sourceSize": {"w":296,"h":308}
+},
+"homeMenuSeasonBlock_pointsBack.png":
+{
+	"frame": {"x":911,"y":602,"w":296,"h":308},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":296,"h":308},
+	"sourceSize": {"w":296,"h":308}
+},
+"managerMenu_titleBack.png":
+{
+	"frame": {"x":1566,"y":917,"w":260,"h":402},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":260,"h":402},
+	"sourceSize": {"w":260,"h":402}
+},
+"offerPopup_back.png":
+{
+	"frame": {"x":3,"y":1325,"w":283,"h":430},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":283,"h":430},
+	"sourceSize": {"w":283,"h":430}
+},
+"popupLockPic.png":
+{
+	"frame": {"x":1056,"y":917,"w":222,"h":319},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":222,"h":319},
+	"sourceSize": {"w":222,"h":320}
+},
+"popupNotEnoughtResourcesPic.png":
+{
+	"frame": {"x":1284,"y":917,"w":276,"h":326},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":276,"h":326},
+	"sourceSize": {"w":276,"h":326}
+},
+"questsPopup_paneCell_quest1.png":
+{
+	"frame": {"x":3,"y":301,"w":852,"h":295},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":852,"h":295},
+	"sourceSize": {"w":860,"h":305}
+},
+"questsPopup_paneCell_quest2.png":
+{
+	"frame": {"x":861,"y":301,"w":852,"h":295},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":5,"w":852,"h":295},
+	"sourceSize": {"w":860,"h":305}
+},
+"shopMenu_itemBack1.png":
+{
+	"frame": {"x":802,"y":1325,"w":386,"h":540},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":123,"w":386,"h":540},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_itemBack2.png":
+{
+	"frame": {"x":1194,"y":1325,"w":386,"h":540},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":123,"w":386,"h":540},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_itemBack3.png":
+{
+	"frame": {"x":1586,"y":1325,"w":386,"h":584},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":79,"w":386,"h":584},
+	"sourceSize": {"w":386,"h":663}
+}},
+"animations": {
+	"questsPopup_paneCell_quest": ["questsPopup_paneCell_quest1.png","questsPopup_paneCell_quest2.png"],
+	"shopMenu_itemBack": ["shopMenu_itemBack1.png","shopMenu_itemBack2.png","shopMenu_itemBack3.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "main-4-v1.png",
+	"format": "RGBA8888",
+	"size": {"w":1975,"h":1912},
+	"scale": "1",
+	"related_multi_packs": [ "main-1-v1.json", "main-2-v1.json", "main-3-v1.json", "main-5-v1.json", "main-6-v1.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:0ddd05a60bd7e97d786fa2e61d780f6f:8640c72ec03c2534ea44140b09a674ed:a0437c4ac7eb8e369edb8b5099b241fc$"
+}
+}

@@ -1,0 +1,181 @@
+
+cat.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+assets/catEarLeft
+  rotate: true
+  xy: 771, 430
+  size: 57, 77
+  orig: 57, 77
+  offset: 0, 0
+  index: -1
+assets/catEarRight
+  rotate: false
+  xy: 109, 13
+  size: 53, 82
+  orig: 53, 82
+  offset: 0, 0
+  index: -1
+assets/catEyePart
+  rotate: false
+  xy: 850, 469
+  size: 33, 18
+  orig: 33, 18
+  offset: 0, 0
+  index: -1
+assets/catHead
+  rotate: false
+  xy: 372, 167
+  size: 113, 69
+  orig: 113, 69
+  offset: 0, 0
+  index: -1
+assets/catHeadLight
+  rotate: false
+  xy: 927, 493
+  size: 53, 14
+  orig: 53, 14
+  offset: 0, 0
+  index: -1
+assets/catLieBody
+  rotate: false
+  xy: 211, 91
+  size: 102, 98
+  orig: 102, 98
+  offset: 0, 0
+  index: -1
+assets/catLieHip
+  rotate: true
+  xy: 234, 191
+  size: 161, 136
+  orig: 161, 136
+  offset: 0, 0
+  index: -1
+assets/catLieTailPart1
+  rotate: false
+  xy: 771, 489
+  size: 154, 18
+  orig: 154, 18
+  offset: 0, 0
+  index: -1
+assets/catLieTailPart2
+  rotate: false
+  xy: 315, 150
+  size: 28, 39
+  orig: 28, 39
+  offset: 0, 0
+  index: -1
+assets/catLieTorso
+  rotate: false
+  xy: 2, 97
+  size: 207, 101
+  orig: 207, 101
+  offset: 0, 0
+  index: -1
+assets/catShadow
+  rotate: false
+  xy: 346, 447
+  size: 259, 60
+  orig: 259, 60
+  offset: 0, 0
+  index: -1
+assets/catSitBody
+  rotate: false
+  xy: 372, 238
+  size: 124, 131
+  orig: 124, 131
+  offset: 0, 0
+  index: -1
+assets/catSitTail
+  rotate: false
+  xy: 607, 460
+  size: 162, 47
+  orig: 162, 47
+  offset: 0, 0
+  index: -1
+assets/catSitTorso
+  rotate: true
+  xy: 2, 2
+  size: 93, 105
+  orig: 93, 105
+  offset: 0, 0
+  index: -1
+assets/catbox1
+  rotate: false
+  xy: 2, 200
+  size: 230, 152
+  orig: 230, 152
+  offset: 0, 0
+  index: -1
+assets/catbox1shadow
+  rotate: false
+  xy: 346, 371
+  size: 223, 74
+  orig: 223, 74
+  offset: 0, 0
+  index: -1
+assets/ghostCatBodyFull2
+  rotate: false
+  xy: 2, 354
+  size: 342, 153
+  orig: 342, 153
+  offset: 0, 0
+  index: -1
+assets/ghostCatEyeLeft
+  rotate: false
+  xy: 164, 75
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+assets/ghostCatEyeRight
+  rotate: false
+  xy: 571, 425
+  size: 32, 20
+  orig: 32, 20
+  offset: 0, 0
+  index: -1
+assets/ghostCatHead
+  rotate: true
+  xy: 498, 253
+  size: 116, 109
+  orig: 116, 109
+  offset: 0, 0
+  index: -1
+assets/ghostCatParticle01
+  rotate: false
+  xy: 211, 191
+  size: 6, 7
+  orig: 6, 7
+  offset: 0, 0
+  index: -1
+assets/ghostCatParticle02
+  rotate: false
+  xy: 109, 6
+  size: 4, 5
+  orig: 4, 5
+  offset: 0, 0
+  index: -1
+assets/ghostCatParticle03
+  rotate: false
+  xy: 487, 231
+  size: 6, 5
+  orig: 6, 5
+  offset: 0, 0
+  index: -1
+assets/ghostCatParticle04
+  rotate: false
+  xy: 346, 359
+  size: 9, 10
+  orig: 9, 10
+  offset: 0, 0
+  index: -1
+assets/ghostCatParticle05
+  rotate: false
+  xy: 498, 243
+  size: 9, 8
+  orig: 9, 8
+  offset: 0, 0
+  index: -1

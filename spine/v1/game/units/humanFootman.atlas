@@ -1,0 +1,111 @@
+
+humanFootman.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hFbody1
+  rotate: false
+  xy: 47, 2
+  size: 66, 52
+  orig: 66, 52
+  offset: 0, 0
+  index: -1
+hFhandBack1
+  rotate: false
+  xy: 431, 63
+  size: 46, 41
+  orig: 46, 41
+  offset: 0, 0
+  index: -1
+hFhandFront1
+  rotate: false
+  xy: 277, 11
+  size: 40, 45
+  orig: 40, 45
+  offset: 0, 0
+  index: -1
+hFhead1
+  rotate: false
+  xy: 305, 73
+  size: 67, 53
+  orig: 67, 53
+  offset: 0, 0
+  index: -1
+hFleg1
+  rotate: false
+  xy: 479, 82
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+hFplum1
+  rotate: false
+  xy: 374, 74
+  size: 55, 52
+  orig: 55, 52
+  offset: 0, 0
+  index: -1
+hFplum1R
+  rotate: true
+  xy: 223, 2
+  size: 54, 52
+  orig: 54, 52
+  offset: 0, 0
+  index: -1
+hFplum1V
+  rotate: true
+  xy: 169, 2
+  size: 54, 52
+  orig: 54, 52
+  offset: 0, 0
+  index: -1
+hFplum1Y
+  rotate: true
+  xy: 115, 2
+  size: 54, 52
+  orig: 54, 52
+  offset: 0, 0
+  index: -1
+hFshadow
+  rotate: false
+  xy: 431, 106
+  size: 71, 20
+  orig: 71, 20
+  offset: 0, 0
+  index: -1
+hFshield1Front
+  rotate: false
+  xy: 47, 56
+  size: 64, 70
+  orig: 64, 70
+  offset: 0, 0
+  index: -1
+hFshield1R
+  rotate: false
+  xy: 241, 58
+  size: 62, 68
+  orig: 62, 68
+  offset: 0, 0
+  index: -1
+hFshield1V
+  rotate: false
+  xy: 177, 58
+  size: 62, 68
+  orig: 62, 68
+  offset: 0, 0
+  index: -1
+hFshield1Y
+  rotate: false
+  xy: 113, 58
+  size: 62, 68
+  orig: 62, 68
+  offset: 0, 0
+  index: -1
+hFsword1
+  rotate: false
+  xy: 2, 5
+  size: 43, 121
+  orig: 43, 121
+  offset: 0, 0
+  index: -1

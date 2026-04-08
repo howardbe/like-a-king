@@ -1,0 +1,34 @@
+
+hnTree1.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TreeHumans01Blue
+  rotate: false
+  xy: 2, 2
+  size: 110, 142
+  orig: 110, 142
+  offset: 0, 0
+  index: -1
+TreeHumans01Red
+  rotate: false
+  xy: 114, 2
+  size: 110, 142
+  orig: 110, 142
+  offset: 0, 0
+  index: -1
+TreeHumans01Violet
+  rotate: false
+  xy: 338, 2
+  size: 110, 142
+  orig: 110, 142
+  offset: 0, 0
+  index: -1
+TreeHumans01Yellow
+  rotate: false
+  xy: 226, 2
+  size: 110, 142
+  orig: 110, 142
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,48 @@
+
+hbDwarfWarriorTraining.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbDwarfWarriorTraining
+  rotate: true
+  xy: 2, 2
+  size: 122, 144
+  orig: 122, 144
+  offset: 0, 0
+  index: -1
+hbDwarfWarriorTrainingLight1
+  rotate: false
+  xy: 666, 83
+  size: 37, 41
+  orig: 37, 41
+  offset: 0, 0
+  index: -1
+hbDwarfWarriorTrainingLight2
+  rotate: false
+  xy: 586, 21
+  size: 78, 103
+  orig: 78, 103
+  offset: 0, 0
+  index: -1
+hbDwarfWarriorTrainingR
+  rotate: true
+  xy: 148, 2
+  size: 122, 144
+  orig: 122, 144
+  offset: 0, 0
+  index: -1
+hbDwarfWarriorTrainingV
+  rotate: true
+  xy: 440, 2
+  size: 122, 144
+  orig: 122, 144
+  offset: 0, 0
+  index: -1
+hbDwarfWarriorTrainingY
+  rotate: true
+  xy: 294, 2
+  size: 122, 144
+  orig: 122, 144
+  offset: 0, 0
+  index: -1

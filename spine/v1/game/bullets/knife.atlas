@@ -1,0 +1,48 @@
+
+knife.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitCircle
+  rotate: false
+  xy: 94, 10
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Hit
+  rotate: false
+  xy: 2, 2
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+projectilesAssets/oBRblade1_
+  rotate: true
+  xy: 339, 30
+  size: 48, 84
+  orig: 48, 84
+  offset: 0, 0
+  index: -1
+projectilesAssets/oBRblade1_R
+  rotate: true
+  xy: 252, 30
+  size: 48, 85
+  orig: 48, 85
+  offset: 0, 0
+  index: -1
+projectilesAssets/oBRblade1_V
+  rotate: true
+  xy: 165, 30
+  size: 48, 85
+  orig: 48, 85
+  offset: 0, 0
+  index: -1
+projectilesAssets/oBRblade1_Y
+  rotate: true
+  xy: 425, 30
+  size: 48, 84
+  orig: 48, 84
+  offset: 0, 0
+  index: -1

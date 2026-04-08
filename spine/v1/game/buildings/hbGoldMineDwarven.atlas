@@ -1,0 +1,83 @@
+
+hbGoldMineDwarven.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbGoldmine2
+  rotate: false
+  xy: 2, 270
+  size: 137, 119
+  orig: 137, 119
+  offset: 0, 0
+  index: -1
+hbGoldmine2Lights01
+  rotate: false
+  xy: 141, 212
+  size: 53, 56
+  orig: 53, 56
+  offset: 0, 0
+  index: -1
+hbGoldmine2Lights02
+  rotate: false
+  xy: 2, 2
+  size: 23, 24
+  orig: 23, 24
+  offset: 0, 0
+  index: -1
+hbGoldmine2Lights03
+  rotate: false
+  xy: 141, 188
+  size: 24, 22
+  orig: 24, 22
+  offset: 0, 0
+  index: -1
+hbGoldmine2Lights04
+  rotate: false
+  xy: 280, 363
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+hbGoldmine2Lights05
+  rotate: false
+  xy: 308, 379
+  size: 11, 10
+  orig: 11, 10
+  offset: 0, 0
+  index: -1
+hbGoldmine2Lights06
+  rotate: false
+  xy: 196, 245
+  size: 17, 23
+  orig: 17, 23
+  offset: 0, 0
+  index: -1
+hbGoldmine2R
+  rotate: false
+  xy: 2, 149
+  size: 137, 119
+  orig: 137, 119
+  offset: 0, 0
+  index: -1
+hbGoldmine2V
+  rotate: false
+  xy: 141, 270
+  size: 137, 119
+  orig: 137, 119
+  offset: 0, 0
+  index: -1
+hbGoldmine2Y
+  rotate: false
+  xy: 2, 28
+  size: 137, 119
+  orig: 137, 119
+  offset: 0, 0
+  index: -1
+hbGoldmineLight1
+  rotate: false
+  xy: 280, 342
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1

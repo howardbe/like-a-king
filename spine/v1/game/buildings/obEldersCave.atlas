@@ -1,0 +1,41 @@
+
+obEldersCave.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obEldersCave
+  rotate: false
+  xy: 2, 93
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1
+obEldersCaveLight1
+  rotate: false
+  xy: 2, 2
+  size: 74, 89
+  orig: 74, 89
+  offset: 0, 0
+  index: -1
+obEldersCaveR
+  rotate: false
+  xy: 129, 93
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1
+obEldersCaveV
+  rotate: false
+  xy: 383, 93
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1
+obEldersCaveY
+  rotate: false
+  xy: 256, 93
+  size: 125, 150
+  orig: 125, 150
+  offset: 0, 0
+  index: -1

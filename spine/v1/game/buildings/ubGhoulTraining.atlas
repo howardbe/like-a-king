@@ -1,0 +1,41 @@
+
+ubGhoulTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubGhoulTraining
+  rotate: false
+  xy: 2, 2
+  size: 139, 160
+  orig: 139, 160
+  offset: 0, 0
+  index: -1
+Undeads/ubGhoulTrainingLight01
+  rotate: false
+  xy: 566, 20
+  size: 132, 142
+  orig: 132, 142
+  offset: 0, 0
+  index: -1
+Undeads/ubGhoulTrainingR
+  rotate: false
+  xy: 143, 2
+  size: 139, 160
+  orig: 139, 160
+  offset: 0, 0
+  index: -1
+Undeads/ubGhoulTrainingV
+  rotate: false
+  xy: 284, 2
+  size: 139, 160
+  orig: 139, 160
+  offset: 0, 0
+  index: -1
+Undeads/ubGhoulTrainingY
+  rotate: false
+  xy: 425, 2
+  size: 139, 160
+  orig: 139, 160
+  offset: 0, 0
+  index: -1

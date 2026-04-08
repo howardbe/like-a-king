@@ -1,0 +1,83 @@
+
+obGoldMineRaider.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbGoldmineLight1
+  rotate: false
+  xy: 314, 391
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+obGoldmine2
+  rotate: false
+  xy: 2, 285
+  size: 136, 125
+  orig: 136, 125
+  offset: 0, 0
+  index: -1
+obGoldmine2Lights01
+  rotate: false
+  xy: 140, 201
+  size: 66, 82
+  orig: 66, 82
+  offset: 0, 0
+  index: -1
+obGoldmine2Lights02
+  rotate: false
+  xy: 278, 355
+  size: 14, 20
+  orig: 14, 20
+  offset: 0, 0
+  index: -1
+obGoldmine2Lights03
+  rotate: false
+  xy: 140, 179
+  size: 22, 20
+  orig: 22, 20
+  offset: 0, 0
+  index: -1
+obGoldmine2Lights04
+  rotate: false
+  xy: 208, 263
+  size: 16, 20
+  orig: 16, 20
+  offset: 0, 0
+  index: -1
+obGoldmine2Lights05
+  rotate: false
+  xy: 2, 2
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+obGoldmine2Lights06
+  rotate: false
+  xy: 278, 377
+  size: 34, 33
+  orig: 34, 33
+  offset: 0, 0
+  index: -1
+obGoldmine2R
+  rotate: false
+  xy: 2, 158
+  size: 136, 125
+  orig: 136, 125
+  offset: 0, 0
+  index: -1
+obGoldmine2V
+  rotate: false
+  xy: 140, 285
+  size: 136, 125
+  orig: 136, 125
+  offset: 0, 0
+  index: -1
+obGoldmine2Y
+  rotate: false
+  xy: 2, 31
+  size: 136, 125
+  orig: 136, 125
+  offset: 0, 0
+  index: -1

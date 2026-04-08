@@ -1,0 +1,48 @@
+
+hbArcherTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hbArcherTraining
+  rotate: false
+  xy: 2, 78
+  size: 126, 140
+  orig: 126, 140
+  offset: 0, 0
+  index: -1
+hbArcherTrainingLight1
+  rotate: false
+  xy: 2, 2
+  size: 43, 74
+  orig: 43, 74
+  offset: 0, 0
+  index: -1
+hbArcherTrainingLight2
+  rotate: false
+  xy: 514, 166
+  size: 44, 52
+  orig: 44, 52
+  offset: 0, 0
+  index: -1
+hbArcherTrainingR
+  rotate: false
+  xy: 130, 78
+  size: 126, 140
+  orig: 126, 140
+  offset: 0, 0
+  index: -1
+hbArcherTrainingV
+  rotate: false
+  xy: 386, 78
+  size: 126, 140
+  orig: 126, 140
+  offset: 0, 0
+  index: -1
+hbArcherTrainingY
+  rotate: false
+  xy: 258, 78
+  size: 126, 140
+  orig: 126, 140
+  offset: 0, 0
+  index: -1

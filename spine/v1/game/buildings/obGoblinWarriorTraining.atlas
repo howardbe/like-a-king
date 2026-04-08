@@ -1,0 +1,48 @@
+
+obGoblinWarriorTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obGoblinWarriorTraining
+  rotate: false
+  xy: 2, 85
+  size: 145, 152
+  orig: 145, 152
+  offset: 0, 0
+  index: -1
+obGoblinWarriorTrainingLights01
+  rotate: false
+  xy: 590, 183
+  size: 110, 54
+  orig: 110, 54
+  offset: 0, 0
+  index: -1
+obGoblinWarriorTrainingLights02
+  rotate: true
+  xy: 2, 2
+  size: 81, 102
+  orig: 81, 102
+  offset: 0, 0
+  index: -1
+obGoblinWarriorTrainingR
+  rotate: false
+  xy: 149, 85
+  size: 145, 152
+  orig: 145, 152
+  offset: 0, 0
+  index: -1
+obGoblinWarriorTrainingV
+  rotate: false
+  xy: 443, 85
+  size: 145, 152
+  orig: 145, 152
+  offset: 0, 0
+  index: -1
+obGoblinWarriorTrainingY
+  rotate: false
+  xy: 296, 85
+  size: 145, 152
+  orig: 145, 152
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,272 @@
+
+emojiOrcs.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+emojiAssets/common/crown1
+  rotate: false
+  xy: 289, 190
+  size: 75, 57
+  orig: 75, 57
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerBeard
+  rotate: false
+  xy: 328, 338
+  size: 142, 54
+  orig: 142, 54
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerEyeLeft
+  rotate: true
+  xy: 366, 198
+  size: 49, 37
+  orig: 49, 37
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerEyeRight
+  rotate: false
+  xy: 409, 260
+  size: 34, 27
+  orig: 34, 27
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerFire1
+  rotate: false
+  xy: 2, 326
+  size: 170, 182
+  orig: 170, 182
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerFire2
+  rotate: false
+  xy: 2, 2
+  size: 148, 157
+  orig: 148, 157
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerHeadTop
+  rotate: false
+  xy: 758, 436
+  size: 154, 72
+  orig: 154, 72
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerHeadTopRed
+  rotate: false
+  xy: 602, 435
+  size: 154, 73
+  orig: 154, 73
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerJaw
+  rotate: false
+  xy: 602, 345
+  size: 135, 88
+  orig: 135, 88
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerJawRed
+  rotate: false
+  xy: 590, 254
+  size: 135, 89
+  orig: 135, 89
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerMouth
+  rotate: false
+  xy: 914, 441
+  size: 108, 67
+  orig: 108, 67
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerTeeth
+  rotate: false
+  xy: 305, 288
+  size: 100, 48
+  orig: 100, 48
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcAngerTeethBottom
+  rotate: true
+  xy: 229, 155
+  size: 106, 58
+  orig: 106, 58
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryEyeLeft
+  rotate: false
+  xy: 768, 393
+  size: 39, 41
+  orig: 39, 41
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryEyeLeftTears
+  rotate: true
+  xy: 727, 315
+  size: 28, 9
+  orig: 28, 9
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryEyeRight
+  rotate: false
+  xy: 407, 289
+  size: 53, 47
+  orig: 53, 47
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryEyeRightTears
+  rotate: true
+  xy: 590, 351
+  size: 37, 10
+  orig: 37, 10
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryEyeball
+  rotate: false
+  xy: 971, 418
+  size: 22, 21
+  orig: 22, 21
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryHead
+  rotate: false
+  xy: 2, 161
+  size: 153, 163
+  orig: 153, 163
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryLip
+  rotate: false
+  xy: 809, 402
+  size: 48, 32
+  orig: 48, 32
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryNose
+  rotate: true
+  xy: 462, 308
+  size: 28, 8
+  orig: 28, 8
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryTear
+  rotate: true
+  xy: 157, 287
+  size: 16, 10
+  orig: 16, 10
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryTearDrop
+  rotate: false
+  xy: 347, 169
+  size: 9, 19
+  orig: 9, 19
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryTearSlide
+  rotate: false
+  xy: 945, 419
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryTearfallLeft2
+  rotate: false
+  xy: 739, 348
+  size: 27, 85
+  orig: 27, 85
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryTearfallRight
+  rotate: true
+  xy: 305, 249
+  size: 37, 102
+  orig: 37, 102
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryWave1
+  rotate: false
+  xy: 462, 286
+  size: 8, 20
+  orig: 8, 20
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcCryWave2
+  rotate: true
+  xy: 859, 413
+  size: 21, 54
+  orig: 21, 54
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcLaughtHeadBottom
+  rotate: false
+  xy: 328, 394
+  size: 142, 114
+  orig: 142, 114
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcLaughtHeadTop
+  rotate: false
+  xy: 174, 263
+  size: 129, 80
+  orig: 129, 80
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcLaughtMouth
+  rotate: true
+  xy: 472, 390
+  size: 118, 128
+  orig: 118, 128
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcLaughtMouthPart
+  rotate: true
+  xy: 289, 159
+  size: 29, 56
+  orig: 29, 56
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcRespectBrowLeft
+  rotate: true
+  xy: 157, 305
+  size: 19, 15
+  orig: 19, 15
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcRespectBrowRight
+  rotate: false
+  xy: 915, 416
+  size: 28, 23
+  orig: 28, 23
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcRespectEarring
+  rotate: false
+  xy: 768, 358
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcRespectHand
+  rotate: false
+  xy: 157, 162
+  size: 70, 99
+  orig: 70, 99
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcRespectHead
+  rotate: false
+  xy: 174, 345
+  size: 152, 163
+  orig: 152, 163
+  offset: 0, 0
+  index: -1
+emojiAssets/orcs/orcRespectMouth
+  rotate: false
+  xy: 472, 294
+  size: 116, 94
+  orig: 116, 94
+  offset: 0, 0
+  index: -1

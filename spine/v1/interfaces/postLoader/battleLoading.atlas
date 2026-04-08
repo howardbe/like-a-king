@@ -1,0 +1,41 @@
+
+battleLoading.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BLassets/BLarrow1
+  rotate: false
+  xy: 583, 113
+  size: 148, 121
+  orig: 148, 121
+  offset: 0, 0
+  index: -1
+BLassets/BLarrow2
+  rotate: false
+  xy: 733, 154
+  size: 149, 80
+  orig: 149, 80
+  offset: 0, 0
+  index: -1
+BLassets/BLarrow3
+  rotate: false
+  xy: 2, 2
+  size: 106, 55
+  orig: 106, 55
+  offset: 0, 0
+  index: -1
+BLassets/BLbody
+  rotate: true
+  xy: 2, 59
+  size: 175, 315
+  orig: 175, 315
+  offset: 0, 0
+  index: -1
+BLassets/BLhelmet
+  rotate: true
+  xy: 319, 53
+  size: 181, 262
+  orig: 181, 262
+  offset: 0, 0
+  index: -1

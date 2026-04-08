@@ -1,0 +1,13 @@
+Like A King deduplicated files
+=============================
+
+`v07` assets were excluded entirely.
+
+Skipped exact duplicate files after that: 2
+
+kept	graph/animations/v1/game/bullets/arrow.json
+skip	graph/animations/v1/game/bullets/arrowSkeleton.json
+
+kept	graph/animations/v1/game/bullets/arrow.png
+skip	graph/animations/v1/game/bullets/arrowSkeleton.png
+

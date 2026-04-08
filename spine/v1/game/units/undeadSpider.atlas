@@ -1,0 +1,237 @@
+
+undeadSpider.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UnitsAssets/undeads/Spider/ExplosionParts02
+  rotate: false
+  xy: 204, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/ExplosionParts04
+  rotate: true
+  xy: 280, 63
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/ExplosionParts09
+  rotate: false
+  xy: 2, 54
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/legPlaces_01
+  rotate: false
+  xy: 1000, 233
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/legPlaces_02
+  rotate: false
+  xy: 854, 176
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/splashCenter
+  rotate: false
+  xy: 356, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbelly
+  rotate: false
+  xy: 508, 160
+  size: 105, 94
+  orig: 105, 94
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip1
+  rotate: true
+  xy: 773, 156
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip2
+  rotate: false
+  xy: 450, 63
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip3
+  rotate: true
+  xy: 249, 18
+  size: 36, 28
+  orig: 36, 28
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip4
+  rotate: false
+  xy: 583, 118
+  size: 34, 40
+  orig: 34, 40
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip5
+  rotate: false
+  xy: 800, 164
+  size: 26, 33
+  orig: 26, 33
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip6
+  rotate: false
+  xy: 619, 122
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip7
+  rotate: true
+  xy: 204, 2
+  size: 52, 43
+  orig: 52, 43
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip8
+  rotate: false
+  xy: 661, 122
+  size: 40, 37
+  orig: 40, 37
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyChip9
+  rotate: false
+  xy: 828, 167
+  size: 24, 30
+  orig: 24, 30
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPbellyExploded
+  rotate: false
+  xy: 615, 161
+  size: 105, 93
+  orig: 105, 93
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPclawBack
+  rotate: true
+  xy: 2, 2
+  size: 16, 30
+  orig: 16, 30
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPclawFront
+  rotate: true
+  xy: 457, 83
+  size: 19, 31
+  orig: 19, 31
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPdot
+  rotate: false
+  xy: 948, 204
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootLong
+  rotate: true
+  xy: 798, 199
+  size: 6, 72
+  orig: 6, 72
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootLongGrey
+  rotate: true
+  xy: 34, 12
+  size: 6, 72
+  orig: 6, 72
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootMiddle
+  rotate: true
+  xy: 872, 199
+  size: 6, 59
+  orig: 6, 59
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPfootMiddleGrey
+  rotate: true
+  xy: 34, 4
+  size: 6, 59
+  orig: 6, 59
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPhead
+  rotate: false
+  xy: 722, 196
+  size: 74, 58
+  orig: 74, 58
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPmark
+  rotate: false
+  xy: 204, 56
+  size: 74, 46
+  orig: 74, 46
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPmarkR
+  rotate: false
+  xy: 508, 111
+  size: 73, 47
+  orig: 73, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPmarkV
+  rotate: false
+  xy: 798, 207
+  size: 73, 47
+  orig: 73, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPmarkY
+  rotate: false
+  xy: 873, 207
+  size: 73, 47
+  orig: 73, 47
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPposionArrow
+  rotate: false
+  xy: 362, 63
+  size: 86, 18
+  orig: 86, 18
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPshadow
+  rotate: false
+  xy: 2, 20
+  size: 186, 32
+  orig: 186, 32
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPspit
+  rotate: false
+  xy: 362, 83
+  size: 93, 19
+  orig: 93, 19
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Spider/uSPtorso
+  rotate: true
+  xy: 722, 147
+  size: 47, 49
+  orig: 47, 49
+  offset: 0, 0
+  index: -1

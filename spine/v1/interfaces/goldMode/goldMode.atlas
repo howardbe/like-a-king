@@ -1,0 +1,223 @@
+
+goldMode.png
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+assets/blink
+  rotate: false
+  xy: 1207, 518
+  size: 41, 70
+  orig: 41, 70
+  offset: 0, 0
+  index: -1
+assets/coin1
+  rotate: false
+  xy: 995, 509
+  size: 102, 75
+  orig: 102, 75
+  offset: 0, 0
+  index: -1
+assets/coin1Shine
+  rotate: true
+  xy: 238, 89
+  size: 102, 74
+  orig: 102, 74
+  offset: 0, 0
+  index: -1
+assets/coin2
+  rotate: false
+  xy: 777, 509
+  size: 108, 75
+  orig: 108, 75
+  offset: 0, 0
+  index: -1
+assets/coin2Shine
+  rotate: false
+  xy: 887, 509
+  size: 106, 75
+  orig: 106, 75
+  offset: 0, 0
+  index: -1
+assets/coin3
+  rotate: false
+  xy: 1960, 894
+  size: 82, 107
+  orig: 82, 107
+  offset: 0, 0
+  index: -1
+assets/coin3Shine
+  rotate: true
+  xy: 1099, 514
+  size: 77, 106
+  orig: 77, 106
+  offset: 0, 0
+  index: -1
+assets/coin4
+  rotate: false
+  xy: 314, 117
+  size: 82, 100
+  orig: 82, 100
+  offset: 0, 0
+  index: -1
+assets/coin4Shine
+  rotate: false
+  xy: 398, 124
+  size: 79, 93
+  orig: 79, 93
+  offset: 0, 0
+  index: -1
+assets/coin5
+  rotate: false
+  xy: 1077, 593
+  size: 131, 48
+  orig: 131, 48
+  offset: 0, 0
+  index: -1
+assets/coin5Shine
+  rotate: false
+  xy: 1648, 808
+  size: 130, 46
+  orig: 130, 46
+  offset: 0, 0
+  index: -1
+assets/coinsColumn
+  rotate: false
+  xy: 1077, 643
+  size: 204, 358
+  orig: 204, 358
+  offset: 0, 0
+  index: -1
+assets/coinsColumnShine1
+  rotate: false
+  xy: 2, 2
+  size: 32, 18
+  orig: 32, 18
+  offset: 0, 0
+  index: -1
+assets/coinsColumnShine2
+  rotate: false
+  xy: 238, 26
+  size: 68, 61
+  orig: 68, 61
+  offset: 0, 0
+  index: -1
+assets/coinsColumnShine3
+  rotate: false
+  xy: 531, 232
+  size: 102, 81
+  orig: 102, 81
+  offset: 0, 0
+  index: -1
+assets/coinsColumnShine4
+  rotate: true
+  xy: 1584, 685
+  size: 118, 57
+  orig: 118, 57
+  offset: 0, 0
+  index: -1
+assets/coinsColumnShine5
+  rotate: false
+  xy: 661, 511
+  size: 114, 73
+  orig: 114, 73
+  offset: 0, 0
+  index: -1
+assets/coinsColumnShine6
+  rotate: false
+  xy: 516, 489
+  size: 143, 95
+  orig: 143, 95
+  offset: 0, 0
+  index: -1
+assets/gemBlink
+  rotate: true
+  xy: 637, 464
+  size: 23, 14
+  orig: 23, 14
+  offset: 0, 0
+  index: -1
+assets/glow
+  rotate: false
+  xy: 2, 488
+  size: 512, 513
+  orig: 512, 513
+  offset: 0, 0
+  index: -1
+assets/stripeShine1
+  rotate: false
+  xy: 1210, 590
+  size: 78, 51
+  orig: 78, 51
+  offset: 0, 0
+  index: -1
+assets/stripeShine2
+  rotate: false
+  xy: 2, 22
+  size: 234, 169
+  orig: 234, 169
+  offset: 0, 0
+  index: -1
+assets/stripe_blue0
+  rotate: false
+  xy: 1283, 805
+  size: 363, 196
+  orig: 363, 196
+  offset: 0, 0
+  index: -1
+assets/stripe_blue1
+  rotate: true
+  xy: 479, 119
+  size: 98, 62
+  orig: 98, 62
+  offset: 0, 0
+  index: -1
+assets/stripe_blue2
+  rotate: true
+  xy: 531, 315
+  size: 172, 104
+  orig: 172, 104
+  offset: 0, 0
+  index: -1
+assets/stripe_red
+  rotate: false
+  xy: 1283, 676
+  size: 299, 127
+  orig: 299, 127
+  offset: 0, 0
+  index: -1
+assets/sword
+  rotate: true
+  xy: 516, 586
+  size: 415, 559
+  orig: 415, 559
+  offset: 0, 0
+  index: -1
+assets/swordGemShine1
+  rotate: true
+  xy: 1810, 869
+  size: 132, 148
+  orig: 132, 148
+  offset: 0, 0
+  index: -1
+assets/swordGemShine2
+  rotate: false
+  xy: 1648, 856
+  size: 160, 145
+  orig: 160, 145
+  offset: 0, 0
+  index: -1
+assets/swordShine1
+  rotate: false
+  xy: 2, 193
+  size: 281, 293
+  orig: 281, 293
+  offset: 0, 0
+  index: -1
+assets/swordShine2
+  rotate: true
+  xy: 285, 219
+  size: 267, 244
+  orig: 267, 244
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,286 @@
+
+humanCrossbowman.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hCR/hCRbody1
+  rotate: true
+  xy: 131, 7
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+hCR/hCRbody1R
+  rotate: false
+  xy: 184, 39
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+hCR/hCRbody1V
+  rotate: false
+  xy: 600, 75
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+hCR/hCRbody1Y
+  rotate: false
+  xy: 661, 75
+  size: 59, 51
+  orig: 59, 51
+  offset: 0, 0
+  index: -1
+hCR/hCRbolt1
+  rotate: true
+  xy: 252, 103
+  size: 23, 85
+  orig: 23, 85
+  offset: 0, 0
+  index: -1
+hCR/hCRbolt1R
+  rotate: true
+  xy: 339, 103
+  size: 23, 85
+  orig: 23, 85
+  offset: 0, 0
+  index: -1
+hCR/hCRbolt1V
+  rotate: true
+  xy: 513, 104
+  size: 22, 85
+  orig: 22, 85
+  offset: 0, 0
+  index: -1
+hCR/hCRbolt1Y
+  rotate: true
+  xy: 426, 103
+  size: 23, 85
+  orig: 23, 85
+  offset: 0, 0
+  index: -1
+hCR/hCRcrossbow1
+  rotate: true
+  xy: 167, 92
+  size: 34, 83
+  orig: 34, 83
+  offset: 0, 0
+  index: -1
+hCR/hCRfeather
+  rotate: true
+  xy: 2, 6
+  size: 18, 53
+  orig: 18, 53
+  offset: 0, 0
+  index: -1
+hCR/hCRfootBack1
+  rotate: false
+  xy: 451, 82
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hCR/hCRfootBack1R
+  rotate: false
+  xy: 471, 82
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hCR/hCRfootBack1V
+  rotate: false
+  xy: 491, 82
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hCR/hCRfootBack1Y
+  rotate: false
+  xy: 229, 18
+  size: 18, 19
+  orig: 18, 19
+  offset: 0, 0
+  index: -1
+hCR/hCRfootFront1
+  rotate: false
+  xy: 57, 2
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+hCR/hCRfootFront1R
+  rotate: false
+  xy: 388, 79
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+hCR/hCRfootFront1V
+  rotate: false
+  xy: 409, 79
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+hCR/hCRfootFront1Y
+  rotate: false
+  xy: 430, 79
+  size: 19, 22
+  orig: 19, 22
+  offset: 0, 0
+  index: -1
+hCR/hCRhandBack1
+  rotate: false
+  xy: 809, 93
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+hCR/hCRhandBack1R
+  rotate: false
+  xy: 842, 93
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+hCR/hCRhandBack1V
+  rotate: false
+  xy: 875, 93
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+hCR/hCRhandBack1Y
+  rotate: false
+  xy: 908, 93
+  size: 31, 33
+  orig: 31, 33
+  offset: 0, 0
+  index: -1
+hCR/hCRhandCrossbowPart1
+  rotate: false
+  xy: 245, 56
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hCR/hCRhandCrossbowPart1R
+  rotate: false
+  xy: 263, 56
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hCR/hCRhandCrossbowPart1V
+  rotate: false
+  xy: 281, 56
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hCR/hCRhandCrossbowPart1Y
+  rotate: false
+  xy: 299, 56
+  size: 16, 17
+  orig: 16, 17
+  offset: 0, 0
+  index: -1
+hCR/hCRhandFront1
+  rotate: false
+  xy: 941, 100
+  size: 37, 26
+  orig: 37, 26
+  offset: 0, 0
+  index: -1
+hCR/hCRhandFront1R
+  rotate: false
+  xy: 980, 100
+  size: 37, 26
+  orig: 37, 26
+  offset: 0, 0
+  index: -1
+hCR/hCRhandFront1V
+  rotate: false
+  xy: 252, 75
+  size: 37, 26
+  orig: 37, 26
+  offset: 0, 0
+  index: -1
+hCR/hCRhandFront1Y
+  rotate: false
+  xy: 291, 75
+  size: 37, 26
+  orig: 37, 26
+  offset: 0, 0
+  index: -1
+hCR/hCRhatBack
+  rotate: true
+  xy: 79, 2
+  size: 64, 50
+  orig: 64, 50
+  offset: 0, 0
+  index: -1
+hCR/hCRhatFront
+  rotate: false
+  xy: 79, 68
+  size: 86, 58
+  orig: 86, 58
+  offset: 0, 0
+  index: -1
+hCR/hCRhead1
+  rotate: false
+  xy: 2, 48
+  size: 75, 78
+  orig: 75, 78
+  offset: 0, 0
+  index: -1
+hCR/hCRquiver1
+  rotate: true
+  xy: 184, 10
+  size: 27, 43
+  orig: 27, 43
+  offset: 0, 0
+  index: -1
+hCR/hCRquiver1R
+  rotate: false
+  xy: 722, 83
+  size: 27, 43
+  orig: 27, 43
+  offset: 0, 0
+  index: -1
+hCR/hCRquiver1V
+  rotate: false
+  xy: 751, 83
+  size: 27, 43
+  orig: 27, 43
+  offset: 0, 0
+  index: -1
+hCR/hCRquiver1Y
+  rotate: false
+  xy: 780, 83
+  size: 27, 43
+  orig: 27, 43
+  offset: 0, 0
+  index: -1
+hCR/hCRshadow
+  rotate: false
+  xy: 2, 26
+  size: 70, 20
+  orig: 70, 20
+  offset: 0, 0
+  index: -1
+hCR/hCRshoulderBack1
+  rotate: false
+  xy: 330, 76
+  size: 27, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1
+hCR/hCRshoulderFront
+  rotate: false
+  xy: 359, 76
+  size: 27, 25
+  orig: 27, 25
+  offset: 0, 0
+  index: -1

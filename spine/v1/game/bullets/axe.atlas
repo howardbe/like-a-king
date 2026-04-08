@@ -1,0 +1,48 @@
+
+axe.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitCircle
+  rotate: false
+  xy: 94, 41
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1
+  rotate: true
+  xy: 2, 2
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Hit
+  rotate: false
+  xy: 2, 33
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1R
+  rotate: true
+  xy: 51, 2
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1V
+  rotate: false
+  xy: 165, 62
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Y
+  rotate: false
+  xy: 196, 62
+  size: 29, 47
+  orig: 29, 47
+  offset: 0, 0
+  index: -1

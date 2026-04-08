@@ -1,0 +1,62 @@
+
+huntSpear.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitRound
+  rotate: true
+  xy: 422, 2
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitWave
+  rotate: false
+  xy: 422, 51
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Hit
+  rotate: false
+  xy: 330, 43
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+projectilesAssets/oSspear1
+  rotate: true
+  xy: 2, 78
+  size: 41, 162
+  orig: 41, 162
+  offset: 0, 0
+  index: -1
+projectilesAssets/oSspear1R
+  rotate: true
+  xy: 166, 35
+  size: 41, 162
+  orig: 41, 162
+  offset: 0, 0
+  index: -1
+projectilesAssets/oSspear1V
+  rotate: true
+  xy: 2, 35
+  size: 41, 162
+  orig: 41, 162
+  offset: 0, 0
+  index: -1
+projectilesAssets/oSspear1Y
+  rotate: true
+  xy: 166, 78
+  size: 41, 162
+  orig: 41, 162
+  offset: 0, 0
+  index: -1
+projectilesAssets/oSspearCut
+  rotate: true
+  xy: 2, 17
+  size: 16, 106
+  orig: 16, 106
+  offset: 0, 0
+  index: -1

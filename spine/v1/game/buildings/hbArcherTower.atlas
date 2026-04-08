@@ -1,0 +1,244 @@
+
+hbArcherTower.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hAarrow1
+  rotate: true
+  xy: 306, 37
+  size: 17, 83
+  orig: 17, 83
+  offset: 0, 0
+  index: -1
+hAarrow1R
+  rotate: true
+  xy: 2, 10
+  size: 18, 83
+  orig: 18, 83
+  offset: 0, 0
+  index: -1
+hAarrow1V
+  rotate: true
+  xy: 87, 10
+  size: 18, 83
+  orig: 18, 83
+  offset: 0, 0
+  index: -1
+hAarrow1Y
+  rotate: true
+  xy: 221, 36
+  size: 18, 83
+  orig: 18, 83
+  offset: 0, 0
+  index: -1
+hAbody1
+  rotate: false
+  xy: 279, 56
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+hAbody1R
+  rotate: false
+  xy: 336, 56
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+hAbody1V
+  rotate: false
+  xy: 221, 56
+  size: 56, 48
+  orig: 56, 48
+  offset: 0, 0
+  index: -1
+hAbody1Y
+  rotate: false
+  xy: 430, 129
+  size: 56, 48
+  orig: 56, 48
+  offset: 0, 0
+  index: -1
+hAbow1
+  rotate: false
+  xy: 393, 37
+  size: 31, 67
+  orig: 31, 67
+  offset: 0, 0
+  index: -1
+hAhandBack1
+  rotate: false
+  xy: 426, 34
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+hAhandFront1
+  rotate: false
+  xy: 455, 81
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+hAhead1
+  rotate: false
+  xy: 2, 30
+  size: 71, 74
+  orig: 71, 74
+  offset: 0, 0
+  index: -1
+hAhead1R
+  rotate: false
+  xy: 430, 179
+  size: 72, 73
+  orig: 72, 73
+  offset: 0, 0
+  index: -1
+hAhead1V
+  rotate: false
+  xy: 148, 30
+  size: 71, 74
+  orig: 71, 74
+  offset: 0, 0
+  index: -1
+hAhead1Y
+  rotate: false
+  xy: 75, 30
+  size: 71, 74
+  orig: 71, 74
+  offset: 0, 0
+  index: -1
+hAlegBack1
+  rotate: false
+  xy: 312, 17
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+hAlegBack1R
+  rotate: false
+  xy: 331, 17
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+hAlegBack1V
+  rotate: false
+  xy: 293, 15
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+hAlegBack1Y
+  rotate: false
+  xy: 489, 85
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+hAlegFront1
+  rotate: true
+  xy: 488, 159
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+hAlegFront1R
+  rotate: true
+  xy: 488, 139
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+hAlegFront1V
+  rotate: false
+  xy: 273, 12
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+hAlegFront1Y
+  rotate: true
+  xy: 454, 35
+  size: 17, 22
+  orig: 17, 22
+  offset: 0, 0
+  index: -1
+hAquiver1
+  rotate: false
+  xy: 426, 60
+  size: 27, 44
+  orig: 27, 44
+  offset: 0, 0
+  index: -1
+hAshadow
+  rotate: false
+  xy: 430, 106
+  size: 71, 21
+  orig: 71, 21
+  offset: 0, 0
+  index: -1
+hAshoulderBack1
+  rotate: false
+  xy: 252, 10
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+hAshoulderFront1
+  rotate: true
+  xy: 455, 54
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+hAshoulderFront1R
+  rotate: true
+  xy: 172, 3
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+hAshoulderFront1V
+  rotate: false
+  xy: 226, 8
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+hAshoulderFront1Y
+  rotate: false
+  xy: 200, 2
+  size: 24, 26
+  orig: 24, 26
+  offset: 0, 0
+  index: -1
+hbArcherTower
+  rotate: false
+  xy: 2, 106
+  size: 105, 146
+  orig: 105, 146
+  offset: 0, 0
+  index: -1
+hbArcherTowerR
+  rotate: false
+  xy: 109, 106
+  size: 105, 146
+  orig: 105, 146
+  offset: 0, 0
+  index: -1
+hbArcherTowerV
+  rotate: false
+  xy: 323, 106
+  size: 105, 146
+  orig: 105, 146
+  offset: 0, 0
+  index: -1
+hbArcherTowerY
+  rotate: false
+  xy: 216, 106
+  size: 105, 146
+  orig: 105, 146
+  offset: 0, 0
+  index: -1

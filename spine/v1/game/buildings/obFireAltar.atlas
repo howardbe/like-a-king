@@ -1,0 +1,216 @@
+
+obFireAltar.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BP0
+  rotate: false
+  xy: 324, 112
+  size: 118, 117
+  orig: 118, 117
+  offset: 0, 0
+  index: -1
+ExplosionParts03
+  rotate: false
+  xy: 2, 295
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 2, 93
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+obFAelementalBody
+  rotate: false
+  xy: 2, 5
+  size: 107, 86
+  orig: 107, 86
+  offset: 0, 0
+  index: -1
+obFAelementalFire1
+  rotate: false
+  xy: 204, 100
+  size: 118, 129
+  orig: 118, 129
+  offset: 0, 0
+  index: -1
+obFAelementalFire2
+  rotate: false
+  xy: 490, 427
+  size: 13, 22
+  orig: 13, 22
+  offset: 0, 0
+  index: -1
+obFAelementalFire3
+  rotate: false
+  xy: 424, 53
+  size: 10, 14
+  orig: 10, 14
+  offset: 0, 0
+  index: -1
+obFAelementalFire4
+  rotate: false
+  xy: 490, 407
+  size: 16, 18
+  orig: 16, 18
+  offset: 0, 0
+  index: -1
+obFAelementalHandBack
+  rotate: true
+  xy: 247, 9
+  size: 39, 43
+  orig: 39, 43
+  offset: 0, 0
+  index: -1
+obFAelementalHandFront
+  rotate: false
+  xy: 444, 99
+  size: 56, 58
+  orig: 56, 58
+  offset: 0, 0
+  index: -1
+obFAelementalHandFrontUp
+  rotate: false
+  xy: 444, 159
+  size: 54, 70
+  orig: 54, 70
+  offset: 0, 0
+  index: -1
+obFAelementalHeadTop
+  rotate: false
+  xy: 111, 35
+  size: 82, 56
+  orig: 82, 56
+  offset: 0, 0
+  index: -1
+obFAelementalJaw
+  rotate: false
+  xy: 324, 71
+  size: 63, 39
+  orig: 63, 39
+  offset: 0, 0
+  index: -1
+obFAelementalMouthOpen
+  rotate: false
+  xy: 321, 27
+  size: 51, 42
+  orig: 51, 42
+  offset: 0, 0
+  index: -1
+obFAelementalShoulderBack
+  rotate: false
+  xy: 247, 50
+  size: 49, 48
+  orig: 49, 48
+  offset: 0, 0
+  index: -1
+obFAelementalShoulderFront
+  rotate: false
+  xy: 389, 69
+  size: 53, 41
+  orig: 53, 41
+  offset: 0, 0
+  index: -1
+obFAelementalShoulderFrontUp
+  rotate: false
+  xy: 374, 19
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+obFAelementalTail
+  rotate: true
+  xy: 477, 16
+  size: 35, 28
+  orig: 35, 28
+  offset: 0, 0
+  index: -1
+obFAfireball
+  rotate: true
+  xy: 195, 38
+  size: 53, 50
+  orig: 53, 50
+  offset: 0, 0
+  index: -1
+obFireAltar
+  rotate: false
+  xy: 212, 368
+  size: 137, 135
+  orig: 137, 135
+  offset: 0, 0
+  index: -1
+obFireAltarCrack1
+  rotate: false
+  xy: 298, 46
+  size: 21, 52
+  orig: 21, 52
+  offset: 0, 0
+  index: -1
+obFireAltarCrack2
+  rotate: false
+  xy: 167, 7
+  size: 15, 26
+  orig: 15, 26
+  offset: 0, 0
+  index: -1
+obFireAltarCrack3
+  rotate: false
+  xy: 490, 475
+  size: 15, 28
+  orig: 15, 28
+  offset: 0, 0
+  index: -1
+obFireAltarLava0
+  rotate: false
+  xy: 444, 53
+  size: 59, 44
+  orig: 59, 44
+  offset: 0, 0
+  index: -1
+obFireAltarLava1
+  rotate: false
+  xy: 424, 16
+  size: 51, 35
+  orig: 51, 35
+  offset: 0, 0
+  index: -1
+obFireAltarLava2
+  rotate: false
+  xy: 111, 2
+  size: 54, 31
+  orig: 54, 31
+  offset: 0, 0
+  index: -1
+obFireAltarLava3
+  rotate: true
+  xy: 490, 451
+  size: 22, 16
+  orig: 22, 16
+  offset: 0, 0
+  index: -1
+obFireAltarR
+  rotate: false
+  xy: 351, 368
+  size: 137, 135
+  orig: 137, 135
+  offset: 0, 0
+  index: -1
+obFireAltarV
+  rotate: false
+  xy: 212, 231
+  size: 137, 135
+  orig: 137, 135
+  offset: 0, 0
+  index: -1
+obFireAltarY
+  rotate: false
+  xy: 351, 231
+  size: 137, 135
+  orig: 137, 135
+  offset: 0, 0
+  index: -1

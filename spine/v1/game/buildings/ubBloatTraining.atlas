@@ -1,0 +1,41 @@
+
+ubBloatTraining.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubBloatTraining
+  rotate: true
+  xy: 2, 2
+  size: 116, 145
+  orig: 116, 145
+  offset: 0, 0
+  index: -1
+Undeads/ubBloatTrainingLight01
+  rotate: false
+  xy: 590, 11
+  size: 90, 107
+  orig: 90, 107
+  offset: 0, 0
+  index: -1
+Undeads/ubBloatTrainingR
+  rotate: true
+  xy: 149, 2
+  size: 116, 145
+  orig: 116, 145
+  offset: 0, 0
+  index: -1
+Undeads/ubBloatTrainingV
+  rotate: true
+  xy: 296, 2
+  size: 116, 145
+  orig: 116, 145
+  offset: 0, 0
+  index: -1
+Undeads/ubBloatTrainingY
+  rotate: true
+  xy: 443, 2
+  size: 116, 145
+  orig: 116, 145
+  offset: 0, 0
+  index: -1

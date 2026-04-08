@@ -1,0 +1,160 @@
+
+undeadGhoul.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+UnitsAssets/undeads/Ghoul/uGbody
+  rotate: false
+  xy: 2, 2
+  size: 63, 57
+  orig: 63, 57
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGfootBack
+  rotate: true
+  xy: 594, 85
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGfootFront
+  rotate: false
+  xy: 888, 106
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandBack
+  rotate: false
+  xy: 236, 15
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandBackR
+  rotate: false
+  xy: 325, 76
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandBackV
+  rotate: false
+  xy: 394, 76
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandBackY
+  rotate: false
+  xy: 463, 76
+  size: 67, 50
+  orig: 67, 50
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandFront
+  rotate: true
+  xy: 91, 67
+  size: 59, 76
+  orig: 59, 76
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandFrontR
+  rotate: true
+  xy: 169, 67
+  size: 59, 76
+  orig: 59, 76
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandFrontV
+  rotate: true
+  xy: 158, 6
+  size: 59, 76
+  orig: 59, 76
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhandFrontY
+  rotate: true
+  xy: 247, 67
+  size: 59, 76
+  orig: 59, 76
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGhead
+  rotate: false
+  xy: 2, 61
+  size: 87, 65
+  orig: 87, 65
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGjaw
+  rotate: false
+  xy: 91, 2
+  size: 65, 63
+  orig: 65, 63
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGjawTeeth
+  rotate: false
+  xy: 532, 68
+  size: 60, 35
+  orig: 60, 35
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGpants
+  rotate: false
+  xy: 612, 100
+  size: 47, 26
+  orig: 47, 26
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGpantsR
+  rotate: false
+  xy: 661, 100
+  size: 47, 26
+  orig: 47, 26
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGpantsV
+  rotate: false
+  xy: 710, 100
+  size: 47, 26
+  orig: 47, 26
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGpantsY
+  rotate: false
+  xy: 759, 100
+  size: 47, 26
+  orig: 47, 26
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGshadow
+  rotate: false
+  xy: 532, 105
+  size: 78, 21
+  orig: 78, 21
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGshoulderBack
+  rotate: false
+  xy: 848, 101
+  size: 38, 25
+  orig: 38, 25
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGshoulderFront
+  rotate: false
+  xy: 808, 98
+  size: 38, 28
+  orig: 38, 28
+  offset: 0, 0
+  index: -1
+UnitsAssets/undeads/Ghoul/uGtongue
+  rotate: true
+  xy: 67, 26
+  size: 33, 21
+  orig: 33, 21
+  offset: 0, 0
+  index: -1

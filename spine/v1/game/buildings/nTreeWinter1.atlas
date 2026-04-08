@@ -1,0 +1,13 @@
+
+nTreeWinter1.png
+size: 128,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+TreeWinter01
+  rotate: false
+  xy: 2, 2
+  size: 110, 142
+  orig: 110, 142
+  offset: 0, 0
+  index: -1

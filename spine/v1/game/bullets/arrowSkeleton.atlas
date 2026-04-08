@@ -1,0 +1,90 @@
+
+arrowSkeleton.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1
+  rotate: true
+  xy: 143, 102
+  size: 17, 83
+  orig: 17, 83
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1Cut
+  rotate: true
+  xy: 143, 51
+  size: 17, 46
+  orig: 17, 46
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitCircle
+  rotate: false
+  xy: 2, 51
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitRound
+  rotate: true
+  xy: 87, 2
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitSpark
+  rotate: true
+  xy: 143, 70
+  size: 11, 53
+  orig: 11, 53
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitWave
+  rotate: false
+  xy: 73, 51
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1R
+  rotate: true
+  xy: 2, 31
+  size: 18, 83
+  orig: 18, 83
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1RCut
+  rotate: false
+  xy: 137, 3
+  size: 18, 46
+  orig: 18, 46
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1V
+  rotate: true
+  xy: 143, 83
+  size: 17, 83
+  orig: 17, 83
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1VCut
+  rotate: false
+  xy: 176, 3
+  size: 17, 46
+  orig: 17, 46
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1Y
+  rotate: true
+  xy: 2, 12
+  size: 17, 83
+  orig: 17, 83
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1YCut
+  rotate: false
+  xy: 157, 3
+  size: 17, 46
+  orig: 17, 46
+  offset: 0, 0
+  index: -1

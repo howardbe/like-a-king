@@ -1,0 +1,48 @@
+
+shellMusket.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitCircle
+  rotate: false
+  xy: 94, 36
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/oAaxe1Hit
+  rotate: false
+  xy: 2, 28
+  size: 90, 76
+  orig: 90, 76
+  offset: 0, 0
+  index: -1
+projectilesAssets/shellMusket
+  rotate: false
+  xy: 2, 2
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+projectilesAssets/shellMusketR
+  rotate: false
+  xy: 165, 54
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+projectilesAssets/shellMusketV
+  rotate: false
+  xy: 28, 2
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1
+projectilesAssets/shellMusketY
+  rotate: false
+  xy: 165, 80
+  size: 24, 24
+  orig: 24, 24
+  offset: 0, 0
+  index: -1

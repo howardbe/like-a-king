@@ -1,0 +1,83 @@
+
+ubGoldMine.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Undeads/ubGoldmine
+  rotate: false
+  xy: 2, 327
+  size: 144, 137
+  orig: 144, 137
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineLight01
+  rotate: false
+  xy: 148, 224
+  size: 87, 101
+  orig: 87, 101
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineLight02
+  rotate: false
+  xy: 294, 411
+  size: 29, 53
+  orig: 29, 53
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineLight03
+  rotate: false
+  xy: 2, 2
+  size: 34, 45
+  orig: 34, 45
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineLight04
+  rotate: false
+  xy: 148, 184
+  size: 18, 38
+  orig: 18, 38
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineLight05
+  rotate: false
+  xy: 294, 391
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineLight06
+  rotate: false
+  xy: 325, 453
+  size: 13, 11
+  orig: 13, 11
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineR
+  rotate: false
+  xy: 2, 188
+  size: 144, 137
+  orig: 144, 137
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineV
+  rotate: false
+  xy: 148, 327
+  size: 144, 137
+  orig: 144, 137
+  offset: 0, 0
+  index: -1
+Undeads/ubGoldmineY
+  rotate: false
+  xy: 2, 49
+  size: 144, 137
+  orig: 144, 137
+  offset: 0, 0
+  index: -1
+hbGoldmineLight1
+  rotate: false
+  xy: 237, 306
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1

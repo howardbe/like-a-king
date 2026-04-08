@@ -1,0 +1,55 @@
+
+obSapperTraining.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obSapperTraining
+  rotate: false
+  xy: 2, 111
+  size: 126, 134
+  orig: 126, 134
+  offset: 0, 0
+  index: -1
+obSapperTrainingLight1
+  rotate: false
+  xy: 2, 2
+  size: 91, 107
+  orig: 91, 107
+  offset: 0, 0
+  index: -1
+obSapperTrainingLight2
+  rotate: false
+  xy: 514, 228
+  size: 23, 17
+  orig: 23, 17
+  offset: 0, 0
+  index: -1
+obSapperTrainingLight3
+  rotate: false
+  xy: 95, 94
+  size: 25, 15
+  orig: 25, 15
+  offset: 0, 0
+  index: -1
+obSapperTrainingR
+  rotate: false
+  xy: 130, 111
+  size: 126, 134
+  orig: 126, 134
+  offset: 0, 0
+  index: -1
+obSapperTrainingV
+  rotate: false
+  xy: 258, 111
+  size: 126, 134
+  orig: 126, 134
+  offset: 0, 0
+  index: -1
+obSapperTrainingY
+  rotate: false
+  xy: 386, 111
+  size: 126, 134
+  orig: 126, 134
+  offset: 0, 0
+  index: -1

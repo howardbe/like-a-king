@@ -1,0 +1,41 @@
+
+obWolfriderTraining.png
+size: 512,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obWolfriderTraining
+  rotate: true
+  xy: 119, 129
+  size: 125, 144
+  orig: 125, 144
+  offset: 0, 0
+  index: -1
+obWolfriderTrainingLight1
+  rotate: false
+  xy: 2, 144
+  size: 115, 110
+  orig: 115, 110
+  offset: 0, 0
+  index: -1
+obWolfriderTrainingR
+  rotate: true
+  xy: 265, 129
+  size: 125, 144
+  orig: 125, 144
+  offset: 0, 0
+  index: -1
+obWolfriderTrainingV
+  rotate: true
+  xy: 148, 2
+  size: 125, 144
+  orig: 125, 144
+  offset: 0, 0
+  index: -1
+obWolfriderTrainingY
+  rotate: true
+  xy: 2, 2
+  size: 125, 144
+  orig: 125, 144
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,55 @@
+
+obCastle.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obCastle
+  rotate: false
+  xy: 2, 349
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+obCastleLight1
+  rotate: false
+  xy: 137, 284
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+obCastleLight2
+  rotate: false
+  xy: 2, 2
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+obCastleLight3
+  rotate: false
+  xy: 30, 2
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+obCastleR
+  rotate: false
+  xy: 2, 23
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+obCastleV
+  rotate: false
+  xy: 2, 186
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+obCastleY
+  rotate: false
+  xy: 137, 349
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1

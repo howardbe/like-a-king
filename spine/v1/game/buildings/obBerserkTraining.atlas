@@ -1,0 +1,48 @@
+
+obBerserkTraining.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+obBerserkTraining
+  rotate: true
+  xy: 2, 2
+  size: 122, 147
+  orig: 122, 147
+  offset: 0, 0
+  index: -1
+obBerserkTrainingLight1
+  rotate: false
+  xy: 664, 59
+  size: 68, 65
+  orig: 68, 65
+  offset: 0, 0
+  index: -1
+obBerserkTrainingLight2
+  rotate: false
+  xy: 598, 47
+  size: 64, 77
+  orig: 64, 77
+  offset: 0, 0
+  index: -1
+obBerserkTrainingR
+  rotate: true
+  xy: 151, 2
+  size: 122, 147
+  orig: 122, 147
+  offset: 0, 0
+  index: -1
+obBerserkTrainingV
+  rotate: true
+  xy: 449, 2
+  size: 122, 147
+  orig: 122, 147
+  offset: 0, 0
+  index: -1
+obBerserkTrainingY
+  rotate: true
+  xy: 300, 2
+  size: 122, 147
+  orig: 122, 147
+  offset: 0, 0
+  index: -1

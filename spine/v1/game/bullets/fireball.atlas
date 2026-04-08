@@ -1,0 +1,62 @@
+
+fireball.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/ExplosionParts01
+  rotate: false
+  xy: 379, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+projectilesAssets/ExplosionParts02
+  rotate: false
+  xy: 379, 104
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+projectilesAssets/ExplosionParts04
+  rotate: false
+  xy: 531, 174
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+projectilesAssets/ExplosionParts09
+  rotate: false
+  xy: 2, 54
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+projectilesAssets/darkSmoke
+  rotate: false
+  xy: 481, 2
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+projectilesAssets/hMstaffF1Y
+  rotate: true
+  xy: 57, 12
+  size: 40, 60
+  orig: 40, 60
+  offset: 0, 0
+  index: -1
+projectilesAssets/obFAfireballY
+  rotate: false
+  xy: 2, 2
+  size: 53, 50
+  orig: 53, 50
+  offset: 0, 0
+  index: -1
+projectilesAssets/splashRadial
+  rotate: false
+  xy: 204, 81
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1

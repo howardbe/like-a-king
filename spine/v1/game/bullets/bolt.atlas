@@ -1,0 +1,90 @@
+
+bolt.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+projectilesAssets/hAarrow1HitCircle
+  rotate: false
+  xy: 2, 52
+  size: 69, 68
+  orig: 69, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitRound
+  rotate: false
+  xy: 89, 2
+  size: 47, 48
+  orig: 47, 48
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitSpark
+  rotate: true
+  xy: 143, 60
+  size: 11, 53
+  orig: 11, 53
+  offset: 0, 0
+  index: -1
+projectilesAssets/hAarrow1HitWave
+  rotate: false
+  xy: 73, 52
+  size: 68, 68
+  orig: 68, 68
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1
+  rotate: true
+  xy: 2, 27
+  size: 23, 85
+  orig: 23, 85
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1Cut
+  rotate: true
+  xy: 138, 28
+  size: 14, 45
+  orig: 14, 45
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1CutR
+  rotate: true
+  xy: 143, 44
+  size: 14, 46
+  orig: 14, 46
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1CutV
+  rotate: false
+  xy: 230, 74
+  size: 15, 46
+  orig: 15, 46
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1CutY
+  rotate: true
+  xy: 138, 12
+  size: 14, 45
+  orig: 14, 45
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1R
+  rotate: true
+  xy: 143, 97
+  size: 23, 85
+  orig: 23, 85
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1V
+  rotate: true
+  xy: 143, 73
+  size: 22, 85
+  orig: 22, 85
+  offset: 0, 0
+  index: -1
+projectilesAssets/hCRbolt1Y
+  rotate: true
+  xy: 2, 2
+  size: 23, 85
+  orig: 23, 85
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,104 @@
+
+ubPlagueTower.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+0_SpecialEffect_angelWave2
+  rotate: false
+  xy: 204, 77
+  size: 173, 173
+  orig: 173, 173
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 2, 50
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTower
+  rotate: false
+  xy: 379, 96
+  size: 131, 154
+  orig: 131, 154
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerCore01
+  rotate: false
+  xy: 279, 32
+  size: 43, 43
+  orig: 43, 43
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerCore02
+  rotate: false
+  xy: 911, 53
+  size: 92, 92
+  orig: 92, 92
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerCore03
+  rotate: false
+  xy: 911, 147
+  size: 104, 103
+  orig: 104, 103
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerFlame1
+  rotate: false
+  xy: 324, 41
+  size: 30, 34
+  orig: 30, 34
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerFlame2
+  rotate: true
+  xy: 279, 2
+  size: 28, 39
+  orig: 28, 39
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerFlame3
+  rotate: true
+  xy: 144, 19
+  size: 29, 39
+  orig: 29, 39
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerFlameGlow
+  rotate: false
+  xy: 204, 2
+  size: 73, 73
+  orig: 73, 73
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerMissle
+  rotate: false
+  xy: 2, 15
+  size: 140, 33
+  orig: 140, 33
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerR
+  rotate: false
+  xy: 512, 96
+  size: 131, 154
+  orig: 131, 154
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerV
+  rotate: false
+  xy: 645, 96
+  size: 131, 154
+  orig: 131, 154
+  offset: 0, 0
+  index: -1
+Undeads/ubPlagueTowerY
+  rotate: false
+  xy: 778, 96
+  size: 131, 154
+  orig: 131, 154
+  offset: 0, 0
+  index: -1

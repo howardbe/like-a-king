@@ -1,0 +1,443 @@
+{"frames": {
+
+"cardFront_common.png":
+{
+	"frame": {"x":1064,"y":1744,"w":216,"h":283},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":216,"h":283},
+	"sourceSize": {"w":222,"h":293}
+},
+"cardFront_rare.png":
+{
+	"frame": {"x":1286,"y":1744,"w":216,"h":283},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":216,"h":283},
+	"sourceSize": {"w":222,"h":293}
+},
+"coin03.png":
+{
+	"frame": {"x":245,"y":667,"w":192,"h":229},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":192,"h":229},
+	"sourceSize": {"w":192,"h":229}
+},
+"coin04.png":
+{
+	"frame": {"x":3,"y":667,"w":236,"h":226},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":236,"h":226},
+	"sourceSize": {"w":236,"h":226}
+},
+"coin05.png":
+{
+	"frame": {"x":1308,"y":667,"w":222,"h":238},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":222,"h":238},
+	"sourceSize": {"w":222,"h":238}
+},
+"coin06.png":
+{
+	"frame": {"x":563,"y":1744,"w":273,"h":279},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":273,"h":279},
+	"sourceSize": {"w":273,"h":279}
+},
+"cupMenu_header.png":
+{
+	"frame": {"x":3,"y":911,"w":250,"h":240},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":250,"h":240},
+	"sourceSize": {"w":250,"h":240}
+},
+"game_info_blueBack.png":
+{
+	"frame": {"x":444,"y":911,"w":250,"h":250},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":250,"h":250},
+	"sourceSize": {"w":250,"h":250}
+},
+"game_info_crown_0.png":
+{
+	"frame": {"x":3,"y":1462,"w":282,"h":275},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":275},
+	"sourceSize": {"w":282,"h":275}
+},
+"game_info_crown_1.png":
+{
+	"frame": {"x":291,"y":1462,"w":282,"h":275},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":275},
+	"sourceSize": {"w":282,"h":275}
+},
+"game_info_crown_2.png":
+{
+	"frame": {"x":579,"y":1462,"w":282,"h":275},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":275},
+	"sourceSize": {"w":282,"h":275}
+},
+"game_info_crown_3.png":
+{
+	"frame": {"x":867,"y":1462,"w":282,"h":275},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":275},
+	"sourceSize": {"w":282,"h":275}
+},
+"game_info_crownEmpty.png":
+{
+	"frame": {"x":1409,"y":1181,"w":282,"h":275},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":282,"h":275},
+	"sourceSize": {"w":282,"h":275}
+},
+"game_info_titleBack.png":
+{
+	"frame": {"x":187,"y":3,"w":525,"h":203},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":525,"h":203},
+	"sourceSize": {"w":525,"h":203}
+},
+"gameActionsMenu_meleeCard_human.png":
+{
+	"frame": {"x":645,"y":436,"w":214,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":5,"w":214,"h":220},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_meleeCard_orc.png":
+{
+	"frame": {"x":1557,"y":216,"w":235,"h":214},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":11,"w":235,"h":214},
+	"sourceSize": {"w":235,"h":250}
+},
+"gameActionsMenu_meleeCard_undead.png":
+{
+	"frame": {"x":865,"y":436,"w":215,"h":220},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":5,"w":215,"h":220},
+	"sourceSize": {"w":235,"h":250}
+},
+"gameActionsMenu_mineCard_human.png":
+{
+	"frame": {"x":984,"y":216,"w":185,"h":211},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":14,"w":185,"h":211},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_mineCard_orc.png":
+{
+	"frame": {"x":1175,"y":216,"w":185,"h":211},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":14,"w":185,"h":211},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_mineCard_undead.png":
+{
+	"frame": {"x":1366,"y":216,"w":185,"h":211},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":18,"y":14,"w":185,"h":211},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_rangeCard_human.png":
+{
+	"frame": {"x":3,"y":216,"w":219,"h":208},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":17,"w":219,"h":208},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_rangeCard_orc.png":
+{
+	"frame": {"x":1247,"y":3,"w":219,"h":207},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":18,"w":219,"h":207},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_rangeCard_undead.png":
+{
+	"frame": {"x":228,"y":216,"w":217,"h":208},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":17,"w":217,"h":208},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_towerCard_human.png":
+{
+	"frame": {"x":375,"y":436,"w":185,"h":215},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":23,"w":185,"h":215},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_towerCard_orc.png":
+{
+	"frame": {"x":1472,"y":3,"w":199,"h":207},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":18,"w":199,"h":207},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameActionsMenu_towerCard_undead.png":
+{
+	"frame": {"x":1270,"y":436,"w":185,"h":225},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":17,"y":12,"w":185,"h":225},
+	"sourceSize": {"w":220,"h":250}
+},
+"gameOver_lossTittleBack.png":
+{
+	"frame": {"x":700,"y":911,"w":850,"h":258},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":32,"w":850,"h":258},
+	"sourceSize": {"w":850,"h":290}
+},
+"gameOver_vsAsset1.png":
+{
+	"frame": {"x":566,"y":436,"w":73,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":73,"h":215},
+	"sourceSize": {"w":73,"h":215}
+},
+"gem02.png":
+{
+	"frame": {"x":870,"y":3,"w":193,"h":205},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":193,"h":205},
+	"sourceSize": {"w":193,"h":205}
+},
+"gem03.png":
+{
+	"frame": {"x":874,"y":667,"w":186,"h":235},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":186,"h":235},
+	"sourceSize": {"w":186,"h":235}
+},
+"gem04.png":
+{
+	"frame": {"x":1066,"y":667,"w":236,"h":235},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":236,"h":235},
+	"sourceSize": {"w":236,"h":235}
+},
+"gem05.png":
+{
+	"frame": {"x":1556,"y":911,"w":222,"h":264},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":222,"h":264},
+	"sourceSize": {"w":222,"h":264}
+},
+"gem06.png":
+{
+	"frame": {"x":285,"y":1744,"w":272,"h":277},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":272,"h":277},
+	"sourceSize": {"w":272,"h":277}
+},
+"icon_ut_bones.png":
+{
+	"frame": {"x":718,"y":3,"w":146,"h":203},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":146,"h":203},
+	"sourceSize": {"w":146,"h":203}
+},
+"icon_ut_plague.png":
+{
+	"frame": {"x":451,"y":216,"w":155,"h":208},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":155,"h":208},
+	"sourceSize": {"w":155,"h":208}
+},
+"league_2.png":
+{
+	"frame": {"x":612,"y":216,"w":180,"h":210},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":210},
+	"sourceSize": {"w":180,"h":210}
+},
+"league_2_light.png":
+{
+	"frame": {"x":798,"y":216,"w":180,"h":210},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":210},
+	"sourceSize": {"w":180,"h":210}
+},
+"league_4.png":
+{
+	"frame": {"x":3,"y":436,"w":180,"h":214},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":214},
+	"sourceSize": {"w":180,"h":214}
+},
+"league_4_light.png":
+{
+	"frame": {"x":189,"y":436,"w":180,"h":214},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":180,"h":214},
+	"sourceSize": {"w":180,"h":214}
+},
+"league_5.png":
+{
+	"frame": {"x":259,"y":911,"w":179,"h":241},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":179,"h":241},
+	"sourceSize": {"w":185,"h":241}
+},
+"league_5_light.png":
+{
+	"frame": {"x":259,"y":911,"w":179,"h":241},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":179,"h":241},
+	"sourceSize": {"w":185,"h":241}
+},
+"lightAsset.png":
+{
+	"frame": {"x":443,"y":667,"w":225,"h":229},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":13,"y":11,"w":225,"h":229},
+	"sourceSize": {"w":250,"h":250}
+},
+"mainMenu_deckIcon_up.png":
+{
+	"frame": {"x":3,"y":3,"w":178,"h":200},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":1,"y":0,"w":178,"h":200},
+	"sourceSize": {"w":180,"h":200}
+},
+"mapLevel_current.png":
+{
+	"frame": {"x":1069,"y":3,"w":172,"h":205},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":33,"w":172,"h":205},
+	"sourceSize": {"w":180,"h":240}
+},
+"resourceCardFront.png":
+{
+	"frame": {"x":842,"y":1744,"w":216,"h":282},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":11,"w":216,"h":282},
+	"sourceSize": {"w":222,"h":293}
+},
+"resourceIcon1_big.png":
+{
+	"frame": {"x":674,"y":667,"w":194,"h":230},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":0,"w":194,"h":230},
+	"sourceSize": {"w":200,"h":230}
+},
+"resourceIcon2_big.png":
+{
+	"frame": {"x":1536,"y":667,"w":236,"h":238},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":12,"w":236,"h":238},
+	"sourceSize": {"w":236,"h":250}
+},
+"shopMenu_backAsset5.png":
+{
+	"frame": {"x":3,"y":1181,"w":1400,"h":270},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":60,"w":1400,"h":270},
+	"sourceSize": {"w":1400,"h":330}
+},
+"tilingBack_blue_backAsset3.png":
+{
+	"frame": {"x":1155,"y":1462,"w":276,"h":276},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":276,"h":276},
+	"sourceSize": {"w":276,"h":276}
+},
+"tilingBack_green_backAsset3.png":
+{
+	"frame": {"x":1437,"y":1462,"w":276,"h":276},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":276,"h":276},
+	"sourceSize": {"w":276,"h":276}
+},
+"tilingBack_violet_backAsset3.png":
+{
+	"frame": {"x":3,"y":1744,"w":276,"h":276},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":276,"h":276},
+	"sourceSize": {"w":276,"h":276}
+},
+"tutorialHand.png":
+{
+	"frame": {"x":1086,"y":436,"w":178,"h":224},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":178,"h":224},
+	"sourceSize": {"w":178,"h":224}
+},
+"tutorialPaneBack.png":
+{
+	"frame": {"x":1461,"y":436,"w":175,"h":225},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":175,"h":225},
+	"sourceSize": {"w":175,"h":225}
+}},
+"animations": {
+	"coin": ["coin03.png","coin04.png","coin05.png","coin06.png"],
+	"game_info_crown": ["game_info_crown_0.png","game_info_crown_1.png","game_info_crown_2.png","game_info_crown_3.png"],
+	"gem": ["gem02.png","gem03.png","gem04.png","gem05.png","gem06.png"],
+	"league": ["league_2.png","league_4.png","league_5.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "main-3-v1.png",
+	"format": "RGBA8888",
+	"size": {"w":1795,"h":2030},
+	"scale": "1",
+	"related_multi_packs": [ "main-1-v1.json", "main-2-v1.json", "main-4-v1.json", "main-5-v1.json", "main-6-v1.json" ],
+	"smartupdate": "$TexturePacker:SmartUpdate:0ddd05a60bd7e97d786fa2e61d780f6f:8640c72ec03c2534ea44140b09a674ed:a0437c4ac7eb8e369edb8b5099b241fc$"
+}
+}
