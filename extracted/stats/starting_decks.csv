@@ -1,0 +1,9 @@
+deckId,active,slot,cardId,name,type,race
+1,yes,mine,h_mine,Gold Mine,mine,human
+1,yes,tower,ht_archer,Crossbow Tower,tower,human
+1,yes,melee,hb_peasant,Militia Hut,melee,human
+1,yes,range,hb_archer,Archer Yard,range,human
+2,,mine,h_mine,Gold Mine,mine,human
+2,,tower,ht_archer,Crossbow Tower,tower,human
+2,,melee,hb_peasant,Militia Hut,melee,human
+2,,range,hb_archer,Archer Yard,range,human

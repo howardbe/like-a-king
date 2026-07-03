@@ -1,0 +1,207 @@
+id,name,type,race,deck,unlockLevel,category,level,produces,bullet,buildPrice,destroyPrice,timeToBuild,timeToRespawn,mineTime,mineCoins,moveSpeed,attackRange,attackSpeed,reloadAttackSpeed,hp,damageToUnitsMin,damageToUnitsMax,damageToBuildingsMin,damageToBuildingsMax,mass,special,sourceFile
+h_castle,Castle,castle,human,,1,1,1,,,,,,,3000,8,,,,,700,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,2,,,,,,,3000,9,,,,,840,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,3,,,,,,,3000,10,,,,,1008,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,4,,,,,,,3000,11,,,,,1210,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,5,,,,,,,3000,12,,,,,1452,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,6,,,,,,,3000,13,,,,,1597,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,7,,,,,,,3000,14,,,,,1757,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,8,,,,,,,3000,15,,,,,1933,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,9,,,,,,,3000,16,,,,,2126,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,10,,,,,,,3000,17,,,,,2232,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,11,,,,,,,3000,18,,,,,2344,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,12,,,,,,,3000,19,,,,,2461,,,,,,,cards/human/buildings/h_castle.json
+h_castle,Castle,castle,human,,1,1,13,,,,,,,3000,20,,,,,2584,,,,,,,cards/human/buildings/h_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,1,,,,,,,3000,8,,,,,700,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,2,,,,,,,3000,9,,,,,840,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,3,,,,,,,3000,10,,,,,1008,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,4,,,,,,,3000,11,,,,,1210,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,5,,,,,,,3000,12,,,,,1452,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,6,,,,,,,3000,13,,,,,1597,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,7,,,,,,,3000,14,,,,,1757,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,8,,,,,,,3000,15,,,,,1933,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,9,,,,,,,3000,16,,,,,2126,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,10,,,,,,,3000,17,,,,,2232,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,11,,,,,,,3000,18,,,,,2344,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,12,,,,,,,3000,19,,,,,2461,,,,,,,cards/orc/buildings/o_castle.json
+o_castle,Chief Tent,castle,orc,,1,1,13,,,,,,,3000,20,,,,,2584,,,,,,,cards/orc/buildings/o_castle.json
+h_mine,Gold Mine,mine,human,yes,1,2,1,,,170,-85,3000,,2000,10,,,,,150,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,2,,,170,-85,3000,,2000,11,,,,,180,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,3,,,170,-85,3000,,2000,13,,,,,216,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,4,,,170,-85,3000,,2000,14,,,,,259,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,5,,,170,-85,3000,,2000,15,,,,,285,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,6,,,170,-85,3000,,2000,16,,,,,314,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,7,,,170,-85,3000,,2000,17,,,,,345,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,8,,,170,-85,3000,,2000,18,,,,,380,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,9,,,170,-85,3000,,2000,19,,,,,399,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,10,,,170,-85,3000,,2000,20,,,,,419,,,,,,,cards/human/buildings/h_mine.json
+h_mine,Gold Mine,mine,human,yes,1,2,11,,,170,-85,3000,,2000,21,,,,,440,,,,,,,cards/human/buildings/h_mine.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,1,,,190,-95,3000,,2000,15,,,,,300,,,,,,mine_decor(val=3),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,2,,,190,-95,3000,,2000,16,,,,,369,,,,,,mine_decor(val=4),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,3,,,190,-95,3000,,2000,17,,,,,452,,,,,,mine_decor(val=5),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,4,,,190,-95,3000,,2000,18,,,,,548,,,,,,mine_decor(val=5),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,5,,,190,-95,3000,,2000,19,,,,,657,,,,,,mine_decor(val=5),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,6,,,190,-95,3000,,2000,20,,,,,780,,,,,,mine_decor(val=6),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,7,,,190,-95,3000,,2000,21,,,,,917,,,,,,mine_decor(val=6),cards/human/buildings/h_mineDwarven.json
+h_mineDwarven,Dwarven Shaft,mine,human,yes,4,3,8,,,190,-95,3000,,2000,22,,,,,1067,,,,,,mine_decor(val=7),cards/human/buildings/h_mineDwarven.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,1,,,170,-85,3000,,2000,14,,,,,220,,,,,,mine_destroyer(val=100),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,2,,,170,-85,3000,,2000,15,,,,,271,,,,,,mine_destroyer(val=125),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,3,,,170,-85,3000,,2000,16,,,,,332,,,,,,mine_destroyer(val=140),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,4,,,170,-85,3000,,2000,17,,,,,402,,,,,,mine_destroyer(val=150),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,5,,,170,-85,3000,,2000,18,,,,,482,,,,,,mine_destroyer(val=160),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,6,,,170,-85,3000,,2000,19,,,,,572,,,,,,mine_destroyer(val=170),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,7,,,170,-85,3000,,2000,20,,,,,672,,,,,,mine_destroyer(val=180),cards/orc/buildings/o_mineRaider.json
+o_mineRaider,Raider's Pit,mine,orc,yes,3,3,8,,,170,-85,3000,,2000,21,,,,,782,,,,,,mine_destroyer(val=200),cards/orc/buildings/o_mineRaider.json
+hb_assassin,Hideout,melee,human,yes,3,2,1,hu_assassin,,220,-110,4000,6000-8000,,,,,,,180,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,2,hu_assassin,,220,-110,4000,6000-8000,,,,,,,216,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,3,hu_assassin,,220,-110,4000,6000-8000,,,,,,,257,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,4,hu_assassin,,220,-110,4000,6000-8000,,,,,,,302,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,5,hu_assassin,,220,-110,4000,6000-8000,,,,,,,352,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,6,hu_assassin,,220,-110,4000,6000-8000,,,,,,,406,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,7,hu_assassin,,220,-110,4000,6000-8000,,,,,,,463,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,8,hu_assassin,,220,-110,4000,6000-8000,,,,,,,523,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,9,hu_assassin,,220,-110,4000,6000-8000,,,,,,,585,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,10,hu_assassin,,220,-110,4000,6000-8000,,,,,,,648,,,,,,,cards/human/buildings/hb_assassin.json
+hb_assassin,Hideout,melee,human,yes,3,2,11,hu_assassin,,220,-110,4000,6000-8000,,,,,,,710,,,,,,,cards/human/buildings/hb_assassin.json
+hb_knight,Stables,melee,human,yes,6,4,1,hu_knight,,270,-135,6000,8000-11000,,,,,,,360,,,,,,,cards/human/buildings/hb_knight.json
+hb_knight,Stables,melee,human,yes,6,4,2,hu_knight,,270,-135,6000,8000-11000,,,,,,,457,,,,,,,cards/human/buildings/hb_knight.json
+hb_knight,Stables,melee,human,yes,6,4,3,hu_knight,,270,-135,6000,8000-11000,,,,,,,575,,,,,,,cards/human/buildings/hb_knight.json
+hb_knight,Stables,melee,human,yes,6,4,4,hu_knight,,270,-135,6000,8000-11000,,,,,,,716,,,,,,,cards/human/buildings/hb_knight.json
+hb_knight,Stables,melee,human,yes,6,4,5,hu_knight,,270,-135,6000,8000-11000,,,,,,,882,,,,,,,cards/human/buildings/hb_knight.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,1,hu_peasant,,200,-100,5000,5000-7000,,,,,,,130,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,2,hu_peasant,,200,-100,5000,5000-7000,,,,,,,156,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,3,hu_peasant,,200,-100,5000,5000-7000,,,,,,,185,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,4,hu_peasant,,200,-100,5000,5000-7000,,,,,,,216,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,5,hu_peasant,,200,-100,5000,5000-7000,,,,,,,248,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,6,hu_peasant,,200,-100,5000,5000-7000,,,,,,,281,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,7,hu_peasant,,200,-100,5000,5000-7000,,,,,,,314,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,8,hu_peasant,,200,-100,5000,5000-7000,,,,,,,346,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,9,hu_peasant,,200,-100,5000,5000-7000,,,,,,,376,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,10,hu_peasant,,200,-100,5000,5000-7000,,,,,,,403,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,11,hu_peasant,,200,-100,5000,5000-7000,,,,,,,426,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,12,hu_peasant,,200,-100,5000,5000-7000,,,,,,,444,,,,,,,cards/human/buildings/hb_peasant.json
+hb_peasant,Militia Hut,melee,human,yes,1,1,13,hu_peasant,,200,-100,5000,5000-7000,,,,,,,456,,,,,,,cards/human/buildings/hb_peasant.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,1,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,180,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,2,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,216,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,3,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,259,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,4,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,306,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,5,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,357,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,6,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,411,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,7,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,466,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,8,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,521,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,9,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,574,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,10,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,624,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,11,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,669,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,12,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,707,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_goblinWarrior,Wigwam of Spear,melee,orc,yes,2,1,13,ou_goblinWarrior,,200,-100,4000,4000-5000,,,,,,,737,,,,,,,cards/orc/buildings/ob_goblinWarrior.json
+ob_marauder,Boar Farm,melee,orc,yes,4,4,1,ou_marauder,,270,-135,6000,6000-11000,,,,,,,160,,,,,,,cards/orc/buildings/ob_marauder.json
+ob_marauder,Boar Farm,melee,orc,yes,4,4,2,ou_marauder,,270,-135,6000,6000-11000,,,,,,,203,,,,,,,cards/orc/buildings/ob_marauder.json
+ob_marauder,Boar Farm,melee,orc,yes,4,4,3,ou_marauder,,270,-135,6000,6000-11000,,,,,,,255,,,,,,,cards/orc/buildings/ob_marauder.json
+ob_marauder,Boar Farm,melee,orc,yes,4,4,4,ou_marauder,,270,-135,6000,6000-11000,,,,,,,317,,,,,,,cards/orc/buildings/ob_marauder.json
+ob_marauder,Boar Farm,melee,orc,yes,4,4,5,ou_marauder,,270,-135,6000,6000-11000,,,,,,,391,,,,,,,cards/orc/buildings/ob_marauder.json
+hb_archer,Archer Yard,range,human,yes,1,1,1,hu_archer,,210,-105,5500,6000-8000,,,,,,,160,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,2,hu_archer,,210,-105,5500,6000-8000,,,,,,,192,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,3,hu_archer,,210,-105,5500,6000-8000,,,,,,,227,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,4,hu_archer,,210,-105,5500,6000-8000,,,,,,,265,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,5,hu_archer,,210,-105,5500,6000-8000,,,,,,,305,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,6,hu_archer,,210,-105,5500,6000-8000,,,,,,,346,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,7,hu_archer,,210,-105,5500,6000-8000,,,,,,,387,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,8,hu_archer,,210,-105,5500,6000-8000,,,,,,,427,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,9,hu_archer,,210,-105,5500,6000-8000,,,,,,,464,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,10,hu_archer,,210,-105,5500,6000-8000,,,,,,,497,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,11,hu_archer,,210,-105,5500,6000-8000,,,,,,,525,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,12,hu_archer,,210,-105,5500,6000-8000,,,,,,,547,,,,,,,cards/human/buildings/hb_archer.json
+hb_archer,Archer Yard,range,human,yes,1,1,13,hu_archer,,210,-105,5500,6000-8000,,,,,,,562,,,,,,,cards/human/buildings/hb_archer.json
+hb_mage,Academy,range,human,yes,5,3,1,hu_mage,,250,-125,5000,7000-11000,,,,,,,300,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,2,hu_mage,,250,-125,5000,7000-11000,,,,,,,369,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,3,hu_mage,,250,-125,5000,7000-11000,,,,,,,452,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,4,hu_mage,,250,-125,5000,7000-11000,,,,,,,548,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,5,hu_mage,,250,-125,5000,7000-11000,,,,,,,657,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,6,hu_mage,,250,-125,5000,7000-11000,,,,,,,780,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,7,hu_mage,,250,-125,5000,7000-11000,,,,,,,917,,,,,,,cards/human/buildings/hb_mage.json
+hb_mage,Academy,range,human,yes,5,3,8,hu_mage,,250,-125,5000,7000-11000,,,,,,,1067,,,,,,,cards/human/buildings/hb_mage.json
+hb_rifleman,Tavern,range,human,yes,3,2,1,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,220,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,2,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,264,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,3,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,314,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,4,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,369,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,5,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,430,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,6,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,496,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,7,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,566,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,8,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,639,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,9,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,715,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,10,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,792,,,,,,,cards/human/buildings/hb_rifleman.json
+hb_rifleman,Tavern,range,human,yes,3,2,11,hu_rifleman,,230,-115,5000,7000-9000,,,,,,,868,,,,,,,cards/human/buildings/hb_rifleman.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,1,ou_hunter,,210,-105,6500,6000-9000,,,,,,,180,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,2,ou_hunter,,210,-105,6500,6000-9000,,,,,,,216,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,3,ou_hunter,,210,-105,6500,6000-9000,,,,,,,256,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,4,ou_hunter,,210,-105,6500,6000-9000,,,,,,,299,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,5,ou_hunter,,210,-105,6500,6000-9000,,,,,,,344,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,6,ou_hunter,,210,-105,6500,6000-9000,,,,,,,390,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,7,ou_hunter,,210,-105,6500,6000-9000,,,,,,,436,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,8,ou_hunter,,210,-105,6500,6000-9000,,,,,,,481,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,9,ou_hunter,,210,-105,6500,6000-9000,,,,,,,523,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,10,ou_hunter,,210,-105,6500,6000-9000,,,,,,,561,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,11,ou_hunter,,210,-105,6500,6000-9000,,,,,,,593,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,12,ou_hunter,,210,-105,6500,6000-9000,,,,,,,618,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_hunter,Huntress Hall,range,orc,yes,2,1,13,ou_hunter,,210,-105,6500,6000-9000,,,,,,,635,,,,,,,cards/orc/buildings/ob_hunter.json
+ob_sapper,Laboratory,range,orc,yes,5,2,1,ou_sapper,,230,-115,6000,7000-10000,,,,,,,300,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,2,ou_sapper,,230,-115,6000,7000-10000,,,,,,,360,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,3,ou_sapper,,230,-115,6000,7000-10000,,,,,,,428,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,4,ou_sapper,,230,-115,6000,7000-10000,,,,,,,503,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,5,ou_sapper,,230,-115,6000,7000-10000,,,,,,,586,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,6,ou_sapper,,230,-115,6000,7000-10000,,,,,,,675,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,7,ou_sapper,,230,-115,6000,7000-10000,,,,,,,770,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,8,ou_sapper,,230,-115,6000,7000-10000,,,,,,,870,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,9,ou_sapper,,230,-115,6000,7000-10000,,,,,,,973,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,10,ou_sapper,,230,-115,6000,7000-10000,,,,,,,1077,,,,,,,cards/orc/buildings/ob_sapper.json
+ob_sapper,Laboratory,range,orc,yes,5,2,11,ou_sapper,,230,-115,6000,7000-10000,,,,,,,1181,,,,,,,cards/orc/buildings/ob_sapper.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,1,,bul_bolt,150,-75,5000,,,,,170,100,1700,170,24,45,6,16,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,2,,bul_bolt,150,-75,5000,,,,,173,100,1700,204,29,54,7,19,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,3,,bul_bolt,150,-75,5000,,,,,176,100,1700,241,34,64,8,22,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,4,,bul_bolt,150,-75,5000,,,,,180,100,1700,281,40,75,9,26,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,5,,bul_bolt,150,-75,5000,,,,,184,100,1700,323,46,86,10,30,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,6,,bul_bolt,150,-75,5000,,,,,187,100,1700,366,52,98,11,34,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,7,,bul_bolt,150,-75,5000,,,,,190,100,1700,409,58,110,12,38,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,8,,bul_bolt,150,-75,5000,,,,,193,100,1700,451,64,121,13,42,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,9,,bul_bolt,150,-75,5000,,,,,196,100,1700,490,70,132,14,46,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,10,,bul_bolt,150,-75,5000,,,,,198,100,1700,525,75,142,15,49,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,11,,bul_bolt,150,-75,5000,,,,,200,100,1700,555,79,150,16,52,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,12,,bul_bolt,150,-75,5000,,,,,202,100,1700,578,82,156,17,54,,,cards/human/buildings/ht_archer.json
+ht_archer,Crossbow Tower,tower,human,yes,1,1,13,,bul_bolt,150,-75,5000,,,,,204,100,1700,594,84,160,17,55,,,cards/human/buildings/ht_archer.json
+ht_mage,Mage Tower,tower,human,yes,5,3,1,,bul_fireball,220,-110,5000,,,,,190,500,1500,250,46,110,32,46,,splash(dist=40),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,2,,bul_fireball,220,-110,5000,,,,,194,500,1500,308,57,135,39,57,,splash(dist=45),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,3,,bul_fireball,220,-110,5000,,,,,198,500,1500,377,70,165,48,70,,splash(dist=50),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,4,,bul_fireball,220,-110,5000,,,,,202,500,1500,457,85,200,58,85,,splash(dist=55),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,5,,bul_fireball,220,-110,5000,,,,,205,500,1500,548,102,240,70,102,,splash(dist=60),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,6,,bul_fireball,220,-110,5000,,,,,208,500,1500,651,121,285,83,121,,splash(dist=65),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,7,,bul_fireball,220,-110,5000,,,,,211,500,1500,765,142,335,98,142,,splash(dist=70),cards/human/buildings/ht_mage.json
+ht_mage,Mage Tower,tower,human,yes,5,3,8,,bul_fireball,220,-110,5000,,,,,214,500,1500,890,165,390,114,165,,splash(dist=75),cards/human/buildings/ht_mage.json
+ht_mortar,Mortar,tower,human,yes,6,4,1,,bul_mortarShell,280,-140,6000,,,,,214,200,1800,300,100,200,90,120,,splash(dist=50),cards/human/buildings/ht_mortar.json
+ht_mortar,Mortar,tower,human,yes,6,4,2,,bul_mortarShell,280,-140,6000,,,,,218,200,1800,381,127,254,114,152,,splash(dist=60),cards/human/buildings/ht_mortar.json
+ht_mortar,Mortar,tower,human,yes,6,4,3,,bul_mortarShell,280,-140,6000,,,,,222,200,1800,479,160,319,143,191,,splash(dist=70),cards/human/buildings/ht_mortar.json
+ht_mortar,Mortar,tower,human,yes,6,4,4,,bul_mortarShell,280,-140,6000,,,,,226,200,1800,596,199,397,178,238,,splash(dist=80),cards/human/buildings/ht_mortar.json
+ht_mortar,Mortar,tower,human,yes,6,4,5,,bul_mortarShell,280,-140,6000,,,,,231,200,1800,734,245,489,219,293,,splash(dist=90),cards/human/buildings/ht_mortar.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,1,,bul_arrow,170,-85,4500,,,,,180,100,1600,190,26,58,14,22,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,2,,bul_arrow,170,-85,4500,,,,,184,100,1600,228,31,70,17,26,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,3,,bul_arrow,170,-85,4500,,,,,188,100,1600,270,37,83,20,31,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,4,,bul_arrow,170,-85,4500,,,,,192,100,1600,315,43,97,23,36,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,5,,bul_arrow,170,-85,4500,,,,,196,100,1600,362,49,112,36,41,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,6,,bul_arrow,170,-85,4500,,,,,199,100,1600,411,56,127,29,47,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,7,,bul_arrow,170,-85,4500,,,,,202,100,1600,460,63,142,32,53,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,8,,bul_arrow,170,-85,4500,,,,,205,100,1600,507,69,157,35,58,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,9,,bul_arrow,170,-85,4500,,,,,208,100,1600,551,75,171,38,63,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,10,,bul_arrow,170,-85,4500,,,,,210,100,1600,591,80,183,41,68,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,11,,bul_arrow,170,-85,4500,,,,,212,100,1600,625,85,193,43,72,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,12,,bul_arrow,170,-85,4500,,,,,214,100,1600,651,89,201,45,75,,,cards/orc/buildings/ot_archer.json
+ot_archer,Shoota Tower,tower,orc,yes,2,1,13,,bul_arrow,170,-85,4500,,,,,216,100,1600,669,91,207,46,77,,,cards/orc/buildings/ot_archer.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,1,,,90,-40,2000,,,,,0,0,0,170,0,0,0,0,,return(val=0.25),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,2,,,90,-40,2000,,,,,0,0,0,204,0,0,0,0,,return(val=0.3),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,3,,,90,-40,2000,,,,,0,0,0,242,0,0,0,0,,return(val=0.35),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,4,,,90,-40,2000,,,,,0,0,0,285,0,0,0,0,,return(val=0.4),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,5,,,90,-40,2000,,,,,0,0,0,332,0,0,0,0,,return(val=0.45),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,6,,,90,-40,2000,,,,,0,0,0,383,0,0,0,0,,return(val=0.5),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,7,,,90,-40,2000,,,,,0,0,0,437,0,0,0,0,,return(val=0.55),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,8,,,90,-40,2000,,,,,0,0,0,494,0,0,0,0,,return(val=0.6),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,9,,,90,-40,2000,,,,,0,0,0,553,0,0,0,0,,return(val=0.65),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,10,,,90,-40,2000,,,,,0,0,0,612,0,0,0,0,,return(val=0.7),cards/orc/buildings/ot_trap.json
+ot_trap,Idol of Revenge,tower,orc,yes,4,2,11,,,90,-40,2000,,,,,0,0,0,671,0,0,0,0,,return(val=0.75),cards/orc/buildings/ot_trap.json
