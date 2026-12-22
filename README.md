@@ -62,4 +62,4 @@ pnpm install --ignore-scripts
 node decompile.mjs OUT_DIR main.js FrameModule=frame.js
 ```
 
-`OUT_DIR` is deleted first. The decompiler stops if any piece of a module is missing from its output. `node rebuild.mjs ../../code OUT_DIR` does the reverse and bundles `code/` back into `main.js` and `frame.js`.
+`OUT_DIR` is deleted first. The decompiler stops with an error if a module's exports, names, literals or statements no longer match the original. `node rebuild.mjs ../../code OUT_DIR` does the reverse and bundles `code/` back into `main.js` and `frame.js`.

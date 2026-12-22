@@ -1,15 +1,12 @@
 // Infers readable names for the one-letter locals that minification left behind.
 // Every name produced here is a guess taken from how the value is used. It never changes behavior.
+import traverse from "@babel/traverse";
 import * as t from "@babel/types";
 
 export const MINIFIED = /^(_0x[0-9a-f]+|(?!(?:dx|dy|id)$)[a-zA-Z_$][a-zA-Z0-9_$]?)$/;
 const PASSES = 5;
-const RESERVED = new Set(
-  ("abstract arguments await boolean break byte case catch char class const continue debugger default delete do double " +
-    "else enum eval export extends false final finally float for function goto if implements import in instanceof int " +
-    "interface let long native new null package private protected public return short static super switch synchronized " +
-    "this throw throws transient true try typeof undefined var void volatile while with yield async of NaN Infinity").split(" "),
-);
+// Legal identifiers that would still mislead or break as a local name.
+const SPECIAL = new Set(["arguments", "async", "eval", "of", "undefined"]);
 const PLAIN_VERBS = /^(get|create|make|find|load|parse|calc|calculate|check|build|read|take|fetch)(?=[A-Z])/;
 const GENERIC_METHODS = new Set(["call", "apply", "bind", "then", "catch", "push", "slice", "map", "filter", "concat", "toString", "sort", "splice"]);
 
@@ -19,7 +16,7 @@ function clean(raw) {
   if (/^[A-Z0-9_]+$/.test(name)) name = name.toLowerCase().replace(/_+([a-z0-9])/g, (_, c) => c.toUpperCase());
   name = name.replace(/^[A-Z]+(?=[A-Z][a-z])|^[A-Z]+/, (m) => m.toLowerCase());
   if (!name || name.length < 2 || /^\d/.test(name)) return null;
-  return RESERVED.has(name) ? `${name}Value` : name;
+  return t.isValidES3Identifier(name) && !SPECIAL.has(name) ? name : `${name}Value`;
 }
 
 function singular(name) {
@@ -83,9 +80,8 @@ function fromExpression(node) {
   return null;
 }
 
-function callKey(call) {
-  if (t.isNewExpression(call)) return null;
-  const method = propertyName(call.callee);
+function callKey(callee) {
+  const method = propertyName(callee);
   return method && !GENERIC_METHODS.has(method) && !MINIFIED.test(method) ? `.${method}` : null;
 }
 
@@ -99,7 +95,7 @@ const CONFIRMED = {
 };
 
 /** Parameter names already known for each constructor or method, shared across all modules. */
-export class Signatures {
+class Signatures {
   known = new Map();
   votes = new Map();
   parents = new Map();
@@ -156,7 +152,7 @@ function fromCallee(path, call, index, signatures) {
   if (t.isThisExpression(callee.object)) return signatures.inFamily(ownerOf(path)?.id?.name, method, index);
   if (t.isSuper(callee.object)) return signatures.inFamily(ownerOf(path)?.superClass?.name, method, index);
   if (t.isIdentifier(callee.object) && signatures.parents.has(callee.object.name)) return signatures.inFamily(callee.object.name, method, index);
-  const key = callKey(call);
+  const key = callKey(callee);
   return key && signatures.name(key, index);
 }
 
@@ -270,32 +266,24 @@ function describe(binding) {
   return returned && values.length ? "result" : null;
 }
 
-function renameInModule(ast, traverse, name) {
+function renameInModule(ast, name) {
   let renamed = 0;
   traverse(ast, {
     Program(program) {
-      const taken = new Set(Object.keys(program.scope.globals));
-      const bindings = [];
-      const collect = (scope) => {
-        for (const binding of Object.values(scope.bindings)) {
-          if (!bindings.includes(binding)) bindings.push(binding);
-          taken.add(binding.identifier.name);
-        }
-      };
-      collect(program.scope);
-      program.traverse({ Scope: (p) => collect(p.scope) });
+      const moduleNames = [...Object.keys(program.scope.bindings), ...Object.keys(program.scope.globals)];
+      const bindings = new Set();
+      program.traverse({ Scope: (p) => Object.values(p.scope.bindings).forEach((binding) => bindings.add(binding)) });
       const local = new Map();
       for (const binding of bindings) {
         const current = binding.identifier.name;
-        if (binding.scope === program.scope || !MINIFIED.test(current)) continue;
+        if (!MINIFIED.test(current)) continue;
         const wanted = name(binding);
         if (!wanted) continue;
         // Names stay unique per outermost function, so no rename can capture or shadow another local.
         const root = binding.scope.path.findParent((p) => p.isFunction() && !p.getFunctionParent()) ?? binding.scope.path;
         if (!local.has(root.node)) {
-          const used = new Set([...program.scope.getAllBindings ? Object.keys(program.scope.bindings) : [], ...Object.keys(program.scope.globals)]);
+          const used = new Set(moduleNames);
           root.traverse({ Identifier: (p) => void ((p.isReferencedIdentifier() || p.isBindingIdentifier()) && used.add(p.node.name)) });
-          for (const p of root.node.params ?? []) used.add(t.isAssignmentPattern(p) ? p.left.name : p.name);
           local.set(root.node, used);
         }
         const used = local.get(root.node);
@@ -310,7 +298,7 @@ function renameInModule(ast, traverse, name) {
   return renamed;
 }
 
-function learnFromModule(ast, traverse, signatures) {
+function learnFromModule(ast, signatures) {
   traverse(ast, {
     Class(path) {
       if (path.node.id) signatures.parents.set(path.node.id.name, path.node.superClass?.name ?? null);
@@ -327,7 +315,7 @@ function learnFromModule(ast, traverse, signatures) {
     "CallExpression|NewExpression"(path) {
       const { callee } = path.node;
       const receiver = t.isIdentifier(callee.object) && signatures.parents.has(callee.object.name) ? callee.object.name : t.isThisExpression(callee.object) ? ownerOf(path)?.id?.name : null;
-      const key = t.isNewExpression(path.node) ? callee.name && `${callee.name}#constructor` : receiver ? `${receiver}#${propertyName(callee)}` : callKey(path.node);
+      const key = t.isNewExpression(path.node) ? callee.name && `${callee.name}#constructor` : receiver ? `${receiver}#${propertyName(callee)}` : callKey(callee);
       if (!key) return;
       // Unnamed arguments also vote, so a few odd calls cannot name a parameter.
       path.node.arguments.forEach((arg, i) => {
@@ -338,16 +326,16 @@ function learnFromModule(ast, traverse, signatures) {
   });
 }
 
-export function inferNames(modules, traverse) {
+export function inferNames(modules) {
   const renameAll = (name) =>
     modules.reduce((total, { ast }) => {
       traverse.cache.clear();
-      return total + renameInModule(ast, traverse, name);
+      return total + renameInModule(ast, name);
     }, 0);
   let total = 0;
   for (let pass = 0; pass < PASSES; pass++) {
     const signatures = new Signatures();
-    for (const { ast } of modules) learnFromModule(ast, traverse, signatures);
+    for (const { ast } of modules) learnFromModule(ast, signatures);
     const renamed = renameAll((binding) => suggest(binding, signatures));
     total += renamed;
     if (!renamed) break;

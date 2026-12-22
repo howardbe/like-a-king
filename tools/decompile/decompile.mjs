@@ -8,18 +8,17 @@ import fs from "node:fs";
 import path from "node:path";
 import { webcrack } from "webcrack";
 import { parse } from "@babel/parser";
-import _generate from "@babel/generator";
-import _traverse from "@babel/traverse";
+import generate from "@babel/generator";
+import traverse from "@babel/traverse";
 import * as t from "@babel/types";
 import * as prettier from "prettier";
 import { inferNames, MINIFIED } from "./names.mjs";
 import { decodeStrings } from "./strings.mjs";
 
-const generate = _generate.default ?? _generate;
-const traverse = _traverse.default ?? _traverse;
 const EXTERNAL = new Set(["sprintf"]);
 
 const isDefine = (n) => t.isExpressionStatement(n) && t.isCallExpression(n.expression) && t.isIdentifier(n.expression.callee, { name: "define" });
+const isEsModuleFlag = (n) => t.isCallExpression(n.expression) && t.isStringLiteral(n.expression.arguments[1], { value: "__esModule" });
 const isMemberOf = (n, name) => t.isMemberExpression(n) && !n.computed && t.isIdentifier(n.object, { name });
 
 /** `return __awaiter(this, void 0, void 0, function* () { ... })` becomes an async function. */
@@ -50,7 +49,7 @@ function restoreAsync(ast) {
           if (!access.isCallExpression() || !t.isStringLiteral(access.node.arguments[0])) throw new Error(`unexpected super helper use: ${generate(access.parent).code.slice(0, 200)}`);
           const member = t.memberExpression(t.super(), t.identifier(access.node.arguments[0].value));
           const outer = access.parentPath.parentPath;
-          if (!isCallWithThis(access, outer)) throw new Error("super helper is not called with this");
+          if (access.parent.property?.name !== "call" || !outer.isCallExpression() || !t.isThisExpression(outer.node.arguments[0])) throw new Error("super helper is not called with this");
           outer.replaceWith(t.callExpression(member, outer.node.arguments.slice(1)));
         }
       }
@@ -76,10 +75,6 @@ function separateScopes(fn, generator) {
   }
 }
 
-function isCallWithThis(access, outer) {
-  return t.isMemberExpression(access.parent) && access.parent.property.name === "call" && outer.isCallExpression() && t.isThisExpression(outer.node.arguments[0]);
-}
-
 const relative = (from, to) => {
   if (EXTERNAL.has(to)) return to;
   const rel = path.posix.relative(path.posix.dirname(from), to);
@@ -88,20 +83,23 @@ const relative = (from, to) => {
 
 function convertModule(name, deps, factory) {
   const file = t.file(t.program(factory.body.body, [], "module"));
-  const [, exportsParam] = [null, factory.params[deps.indexOf("exports")]?.name];
+  const exportsParam = factory.params[deps.indexOf("exports")]?.name;
   const taken = new Set();
   traverse(file, { Identifier: (p) => void taken.add(p.node.name) });
 
   // Exported names, in either `t.Name = class {}` or `class i {} ... t.Name = i` form.
   const exported = new Map();
+  const placeholders = [];
   const body = [];
   for (const statement of file.program.body) {
     const e = statement.expression;
-    if (t.isCallExpression(e) && t.isStringLiteral(e.arguments[1], { value: "__esModule" })) continue;
     if (t.isAssignmentExpression(e) && isMemberOf(e.left, exportsParam)) {
       const id = e.left.property.name;
-      if (t.isIdentifier(e.right)) exported.set(e.right.name, id);
-      else if (t.isClassExpression(e.right)) {
+      if (t.isIdentifier(e.right, { name: "undefined" })) placeholders.push(id);
+      else if (t.isIdentifier(e.right)) {
+        if (exported.has(e.right.name)) throw new Error(`${name}: ${exported.get(e.right.name)} and ${id} export the same value`);
+        exported.set(e.right.name, id);
+      } else if (t.isClassExpression(e.right)) {
         const { superClass, body: classBody } = e.right;
         body.push(t.exportNamedDeclaration(t.classDeclaration(t.identifier(id), superClass, classBody)));
       } else body.push(t.exportNamedDeclaration(t.variableDeclaration("const", [t.variableDeclarator(t.identifier(id), e.right)])));
@@ -126,6 +124,8 @@ function convertModule(name, deps, factory) {
   // Restore real names for module-level bindings.
   const topLevel = new Set(["PIXI", "gsap", ...exported.values()]);
   for (const s of folded) if (t.isExportNamedDeclaration(s)) topLevel.add(s.declaration.id?.name ?? s.declaration.declarations[0].id.name);
+  // TypeScript emits `t.Name = undefined` first and the real value later.
+  for (const id of placeholders) if (!topLevel.has(id)) throw new Error(`${name}: ${id} is exported without a value`);
   const claim = (wanted) => {
     let unique = wanted;
     for (let n = 2; topLevel.has(unique) || taken.has(unique) && unique !== wanted; n++) unique = `${wanted}${n}`;
@@ -195,11 +195,12 @@ function convertModule(name, deps, factory) {
   return file;
 }
 
-/** Counts every property name and literal, so dropped or invented code is visible. */
+/** Counts property names, literals, statements and unbound names, so dropped, invented or rewired code is visible. */
 function fingerprint(ast) {
   const counts = new Map();
   const add = (k) => counts.set(k, (counts.get(k) ?? 0) + 1);
   traverse(ast, {
+    ReferencedIdentifier: (p) => void (!p.scope.getBinding(p.node.name) && add(`global ${p.node.name}`)),
     MemberExpression: (p) => void (!p.node.computed && add(`.${p.node.property.name}`)),
     "ClassMethod|ObjectProperty|ObjectMethod": (p) => void (!p.node.computed && add(`${p.node.key.name ?? p.node.key.value}:`)),
     StringLiteral: (p) => void (!p.parentPath.isImportDeclaration() && add(JSON.stringify(p.node.value))),
@@ -231,26 +232,29 @@ async function readBundle(file, fallbackName) {
   const plain = [];
   for (const statement of ast.program.body) {
     if (!isDefine(statement)) {
-      if (!generate(statement).code.startsWith("var __awaiter")) plain.push(statement);
+      if (statement.declarations?.[0].id.name !== "__awaiter") plain.push(statement);
       continue;
     }
     const args = [...statement.expression.arguments];
     const name = t.isStringLiteral(args[0]) ? args.shift().value : fallbackName;
     const deps = t.isArrayExpression(args[0]) ? args.shift().elements.map((d) => d.value) : ["require", "exports", "module"];
     if (!name || !t.isFunction(args[0])) throw new Error(`${file}: unsupported define()`);
-    modules.push({ name, deps, factory: args[0] });
+    const [factory] = args;
+    factory.body.body = factory.body.body.filter((s) => !isEsModuleFlag(s));
+    modules.push({ name, deps, factory });
   }
-  if (plain.length) modules.push({ name: fallbackName, plain });
+  if (plain.length) {
+    if (!fallbackName) throw new Error(`${file}: has code outside define(), pass it as NAME=${file}`);
+    modules.push({ name: fallbackName, plain });
+  }
   console.log(`${file}: ${modules.length} modules, string array ${decoded ? "decoded" : "not used"}`);
   return modules;
 }
 
 /** Import and export plumbing disappears on conversion. Everything else must survive it. */
-function checkConversion(name, factory, converted) {
-  const plumbing = /^(\.|value:|"__esModule"|<(AssignmentExpression =|CallExpression)>)/;
-  const keep = (counts) => new Map([...counts].filter(([key]) => !plumbing.test(key)));
-  const source = t.file(t.program(t.cloneNode(factory.body, true).body, [], "script"));
-  compare(name, keep(fingerprint(source)), keep(fingerprint(converted)));
+function withoutPlumbing(counts) {
+  const plumbing = /^(\.|global undefined$|<AssignmentExpression =>)/;
+  return new Map([...counts].filter(([key]) => !plumbing.test(key)));
 }
 
 const [outDir, ...bundles] = process.argv.slice(2);
@@ -261,16 +265,16 @@ for (const spec of bundles) {
   const [, name, file] = spec.match(/^(?:([^=]+)=)?(.+)$/);
   for (const m of await readBundle(file, name)) {
     if (modules.some((other) => other.name === m.name)) throw new Error(`duplicate module ${m.name}`);
-    const original = m.factory && t.cloneNode(m.factory, true);
-    const ast = m.plain ? t.file(t.program(m.plain, [], "script")) : convertModule(m.name, m.deps, m.factory);
-    if (original) checkConversion(m.name, original, ast);
+    const original = fingerprint(t.file(t.program(m.plain ?? [t.expressionStatement(m.factory)], [], "script")));
+    const converted = m.plain ? t.file(t.program(m.plain, [], "script")) : convertModule(m.name, m.deps, m.factory);
     // Reparse so that scopes and positions match the converted code.
-    const code = generate(ast).code;
-    modules.push({ name: m.name, ast: parse(code, { sourceType: m.plain ? "script" : "module" }) });
+    const ast = parse(generate(converted).code, { sourceType: m.plain ? "script" : "module" });
+    compare(m.name, withoutPlumbing(original), withoutPlumbing(fingerprint(ast)));
+    modules.push({ name: m.name, ast });
   }
 }
 const before = modules.map((m) => fingerprint(m.ast));
-const renamed = inferNames(modules, traverse);
+const renamed = inferNames(modules);
 traverse.cache.clear();
 modules.forEach((m, i) => compare(m.name, before[i], fingerprint(m.ast)));
 

@@ -1,12 +1,9 @@
 // Statically undoes the obfuscator.io string array used by the loader and the older bundles.
 // The bundle is only parsed. None of its code is executed.
 import { parse } from "@babel/parser";
-import _generate from "@babel/generator";
-import _traverse from "@babel/traverse";
+import generate from "@babel/generator";
+import traverse from "@babel/traverse";
 import * as t from "@babel/types";
-
-const generate = _generate.default ?? _generate;
-const traverse = _traverse.default ?? _traverse;
 
 const declarator = (statement) => (t.isVariableDeclaration(statement) && statement.declarations.length === 1 ? statement.declarations[0] : null);
 
