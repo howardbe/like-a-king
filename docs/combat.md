@@ -9,8 +9,8 @@ Units: a tile is 100 px. Positions are the item's centre on the ground. Paths be
 
 The range is not random. Each troop has one fixed `attackRange`, the same at every level. Four things make it look random:
 
-1. **Troops walk with a random offset.** Each soldier gets a random shift of up to 30 px on each axis when it spawns (`game/manage/behaviors/respawn/RespawnBehavior.js:57`). Two soldiers of the same type rarely stand on the same spot.
-2. **Troops look for enemies by tile, not by distance.** A troop checks its own tile and the next `round(attackRange / 100)` tiles of its path (`finder/PatrolBehavior.js:12`). That is 0 extra tiles for melee, 1 for hunter, archer and sapper, 2 for mage and rifleman. An enemy already in range is ignored until its tile is checked, so the attack often starts later than the range allows.
+1. **Troops walk with a random offset.** Each soldier gets a random shift of up to 30 px on each axis when it spawns (`game/manage/behaviors/respawn/RespawnBehavior.js:57`). Two soldiers of the same type rarely stand on the same spot. This is the soldier's real position, not a visual effect: range checks, projectiles and splash all use it. The range itself does not change.
+2. **Troops first look for enemies by tile, then check the distance.** An enemy already in range is ignored until its tile is searched, so the attack often starts later than the range allows. See [Tile first, then distance](#tile-first-then-distance).
 3. **The hit lands even if the target has left.** Range is checked when the attack starts, not when it lands. **Measured**, with the target moved away during the swing: a knight (reach 140) still hit from 523 px, an archer (reach 235) from 465 px and a mage (reach 245) from 535 px.
 4. **Big targets are hit from further away**, because the target's radius is added to the reach (see question 3).
 
@@ -29,7 +29,7 @@ Distance between the two centres when the attack starts, **measured** over 20 he
 | Mage | 150 | 245 | 242 to 245 |
 | Rifleman | 160 | 255 | 233 to 255 |
 
-Mage and rifleman look the most consistent because they check two tiles ahead, so their range is the real limit. The others are mostly limited by tiles.
+Mage and rifleman look the most consistent because they search the most tiles, so their range is the real limit. The others are mostly limited by tiles.
 
 What is random is the damage: a value between the card's minimum and maximum, then scaled by attacker power / target power (`attack/AttackBehavior.js`).
 
@@ -74,11 +74,33 @@ distance between centres < attacker.attackRange + attacker.radius + target.radiu
 | Goblin warrior | 35 | | Mage | 35 |
 | Marauder | 60 | | Rifleman | 35 |
 
-**Choosing a target**
+### Tile first, then distance
 
-- Troops only see enemies on the tiles of their own path. **Measured**: an archer walked past an enemy one tile to the side, 100 px away, and never shot.
-- They stop at the first tile that has enemies and take the closest one there.
-- After each reload they check the distance again and keep the same target if it is still in range.
+A walking troop runs two checks every frame, and both must pass (`game/manage/behaviors/finder/PatrolBehavior.js:68`):
+
+1. **Tile.** It searches the tile it just left, the tile it is walking to, and `round(attackRange / 100)` tiles after that. Melee troops get 0 extra tiles, hunter, archer and sapper 1, mage and rifleman 2. The search moves forward when the troop reaches the middle of a tile, not its border. It stops at the first tile that has enemies and takes the closest one there.
+2. **Distance.** The formula above, in pixels. Positions inside a tile count.
+
+An enemy's tile is the one its centre is on. So 4 px can change everything. Below, two knights with a reach of 130 walk towards a standing knight. The top one attacks from 130 px. The bottom one is already 54 px away and still walks, because the enemy's centre is just past the border of the last tile it searches.
+
+![Tile check, drawn over the original game](images/tiles.png)
+
+This gives each troop a distance at which it is sure to have searched the enemy's tile. **Measured** against the same troop standing at a random spot of its tile, 40 runs each:
+
+| Troop | Enemy's tile is first searched at | Maximum reach | Attack started at |
+|---|---|---|---|
+| Peasant | 50 to 150 | 90 | 35 to 90 |
+| Knight | 50 to 150 | 130 | 46 to 130 |
+| Marauder | 50 to 150 | 150 | 44 to 150 |
+| Archer | 150 to 250 | 210 | 146 to 210 |
+| Mage | 250 to 350 | 220 | 219 to 220 |
+
+The second column ignores the random walking offset, which moves it by up to 30 px.
+
+- Being on the same tile is not enough. **Measured**: an assassin (reach 70) with an enemy at the far edge of a searched tile only attacked from 69 px.
+- Tiles beside the path are never searched. **Measured**: a knight walked past an enemy 52 px to the side, one row over, and never attacked. At 48 px, on the path's own row, it attacked from 109 px.
+- In a fight between two identical troops, each one searches for itself. The first to see the other stops and attacks, while the other keeps walking until its own check passes. So one side can start from much further than the other. **Measured** over 40 fights each, typical distance of the first and second attacker: knight 125 and 95, marauder 127 and 89, archer 208 and 171, mage 219 and 219. One marauder fight started at 99 and 31.
+- Once a fight has started, tiles no longer matter. After each reload the troop only checks the distance, and keeps the same target if it is still in range.
 
 **Towers**
 
