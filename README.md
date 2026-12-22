@@ -1,75 +1,65 @@
 # Like A King
 
-Extracted assets from `like-a-king-1-1-23.apk`.
+Decompiled code, config, art and sounds of the game Like A King.
 
-## Version
-
-- APK version in source file name: `1.1.23`
+**How combat works** (attack range, hitboxes, area of effect, screen shake): [`docs/combat.md`](docs/combat.md)
 
 ## Contents
 
-- `audio/`: MP3 music and sound effects
-- `fonts/`: BMFont files and font textures
-- `images/`: static images and price/shop art
-- `spine/`: Spine skeleton JSON, atlas, and PNG assets
-- `spritesheets/`: TexturePacker JSON atlases with PNG/JPG sheets
-- `extracted/`: APK boot code, decoded Android metadata, recovered remote web code/config, and generated stats
+| Folder | What is in it |
+|---|---|
+| [`code/`](code) | Decompiled game code, one readable file per original module |
+| [`web/`](web) | The page around the game: loader, provider, ads, analytics and Yandex connector. The original files, which were never minified. |
+| [`config/`](config) | Game config: cards, levels, campaign, economy, seasons, texts |
+| [`stats/`](stats) | Card and troop tables generated from `config/`. Start with [`cards_summary.md`](stats/cards_summary.md). |
+| [`assets/`](assets) | Audio, fonts, images, Spine skeletons and TexturePacker sheets |
+| [`docs/`](docs) | Findings about how the game works |
+| [`tools/`](tools) | The decompiler and the stats generator |
 
-This repo keeps only the `v1` asset pack.
-The `v07` asset pack was removed, and exact duplicate files were deduplicated.
-See `DEDUPLICATED.txt` for the files that were skipped.
+## Versions
 
-## Extraction Notes
+- Code and config: Yandex web build `scr=19`, `cnf=820`, the newest one online on 2026-12-22
+- Art and sounds: Android APK 1.1.23, which has them at full size. The web builds only serve art at 0.7 scale.
 
-1. Unpacked the APK as a ZIP archive.
-2. Extracted all files to a raw working directory.
-3. Identified the game assets under `assets/www/resources`.
-4. Classified the asset types:
-   - Spine exports: `.json`, `.atlas`, `.png`
-   - TexturePacker sheets: `.json`, `.png`, `.jpg`
-   - Audio: `.mp3`
-   - Fonts: `.fnt`, `.png`
-5. Determined that `v1` and `v07` are scale variants from the loader manifests:
-   - `v1` uses `scale: 1`
-   - `v07` uses `scale: 0.7`
-6. Kept only `v1` assets and removed exact duplicates.
-7. Reorganized the remaining assets into browsing-friendly folders.
+The server code is not included. The game's servers are offline and it was never shipped to players.
 
-## Extracted Code And Config
+## Reading the code
 
-The APK does not contain the main gameplay/bot implementation directly. It contains a Cordova/Pixi loader that fetches the real game bundle and JSON config remotely.
+- **Original:** file paths, class, method and property names, strings, numbers and logic.
+- **Guessed:** names of parameters and local variables. The build does not contain them, so the decompiler infers them from how each value is used. `unnamed` means it found nothing. Do not trust a local name over the code around it.
+- **Lost:** comments and TypeScript types.
 
-Recovered code/config is organized under `extracted/`:
+The code was bundled again and run offline next to the original. It boots into the same match, and logged combat tests (range, splash, moving targets, screen shake) gave the same results.
 
-- `extracted/apk/`: APK-local web boot code and Android metadata
-- `extracted/remote/minijuegos/`: Minijuegos/Y8 web build, including decoded `main.js` and full config JSON
-- `extracted/remote/yandex/`: newer Yandex web build, including decoded `main.js` and full config JSON
-- `extracted/remote/discovery/`: HTML pages used while discovering public web builds
-- `extracted/stats/`: generated troop/card stat tables from the recovered config
+Good places to start:
 
-Important entry points:
+- `code/game/manage/behaviors/`: what troops, towers and projectiles do
+- `code/game/manage/special/AbilityOperator.js`: card abilities, including splash
+- `code/game/scene/SceneCamera.js`: camera and screen shake
+- `code/game/bot/AI2.js`: normal campaign bot. `TutorialBot1.js` to `TutorialBot4.js` are the tutorial ones.
+- `code/game/ways/BotWaysAStar.js`: bot pathfinding
 
-- `extracted/apk/www/scr/loader.js`: APK production endpoint config
-- `extracted/apk/www/scr/frame.js`: loader that imports remote `Main`
-- `extracted/remote/minijuegos/scr/main.full_decoded.js`: best readable recovered gameplay/bot bundle
-- `extracted/remote/yandex/scr/main.full_decoded.js`: newer recovered gameplay/bot bundle
-- `extracted/remote/minijuegos/conf/`: downloaded gameplay/stat/economy/campaign config
-- `extracted/remote/yandex/conf/`: downloaded Yandex config
-- `extracted/stats/cards_summary.md`: readable troop/card summary
-- `extracted/stats/cards_by_level.csv`: complete per-level card stats
-- `extracted/stats/cards_normalized.json`: normalized machine-readable card database
+## Assets
 
-Main bot modules in `main.full_decoded.js`:
+- `assets/spine/scale-0.7/` holds the two skeletons that have no full-size version: the plague tower, and the newer peasant rig used by the web build. The APK's own peasant is in `assets/spine/game/units/`.
+- `assets/images/languages/` has the German and Turkish flags, cut from the web build's sheet.
+- `arrowSkeleton` is not included because it is an exact copy of `arrow`.
+- The code loads assets by their original paths, such as `graph/animations/v1/game/units/`, which is `assets/spine/game/units/` here.
 
-- `game/bot/AI2`: normal campaign bot
-- `game/bot/TutorialBot1` through `game/bot/TutorialBot4`: tutorial bots
-- `game/ways/BotWaysAStar`: bot pathfinding
-- `game/manage/GameItemAI`: per-item behavior scheduler
-- `collections/campaigns/AIMap`: bot key mapping
+## Tools
 
-See `extracted/README.md` for source URLs and extraction notes.
+Regenerate the stat tables:
 
-## Notes
+```sh
+node tools/generate_card_stats.mjs
+```
 
-- The source APK also contains Cordova/web boot code and Android app resources. The main gameplay code and config are remote-loaded and now preserved under `extracted/`.
-- Most animation assets are already in directly usable Spine runtime formats.
+Decompile a build. The original bundles are not in this repo. Build 19 came from `https://app-140656.games.s3.yandex.net/140656/sanz7sup5jvyxn2tbva0htnqji6191c8/scr/` (`main.js` SHA-256 `fa8121b2aa4a71fd0b3d32da99d8cb4b8fb4b0170aae0d660cef9269652d8de9`).
+
+```sh
+cd tools/decompile
+pnpm install --ignore-scripts
+node decompile.mjs OUT_DIR main.js FrameModule=frame.js
+```
+
+`OUT_DIR` is deleted first. The decompiler stops if any piece of a module is missing from its output. `node rebuild.mjs ../../code OUT_DIR` does the reverse and bundles `code/` back into `main.js` and `frame.js`.

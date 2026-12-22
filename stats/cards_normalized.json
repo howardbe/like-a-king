@@ -1,0 +1,6142 @@
+{
+  "source": "config",
+  "generatedFrom": [
+    "cards/cards_conf.json",
+    "cards/categories_conf.json",
+    "locale/content.json",
+    "cards/**/*.json"
+  ],
+  "counts": {
+    "castle": 2,
+    "mine": 3,
+    "melee": 5,
+    "range": 5,
+    "tower": 5,
+    "unit": 10,
+    "bullet": 7,
+    "decor": 36
+  },
+  "startingCards": {
+    "h_mine": {
+      "exp": 0,
+      "lvl": 1
+    },
+    "ht_archer": {
+      "exp": 0,
+      "lvl": 1
+    },
+    "hb_archer": {
+      "exp": 0,
+      "lvl": 1
+    },
+    "hb_peasant": {
+      "exp": 0,
+      "lvl": 1
+    }
+  },
+  "startingDecks": {
+    "active": "1",
+    "decks": {
+      "1": {
+        "cards": {
+          "mine": "h_mine",
+          "tower": "ht_archer",
+          "melee": "hb_peasant",
+          "range": "hb_archer"
+        }
+      },
+      "2": {
+        "cards": {
+          "mine": "h_mine",
+          "tower": "ht_archer",
+          "melee": "hb_peasant",
+          "range": "hb_archer"
+        }
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": 1,
+      "uexp": [
+        4,
+        5,
+        6,
+        10,
+        25,
+        50,
+        100,
+        200,
+        400,
+        600,
+        800,
+        1600,
+        0
+      ],
+      "exp": [
+        2,
+        4,
+        10,
+        20,
+        50,
+        100,
+        200,
+        400,
+        800,
+        1000,
+        2000,
+        5000,
+        0
+      ],
+      "price": [
+        5,
+        20,
+        50,
+        150,
+        400,
+        1000,
+        2000,
+        4000,
+        8000,
+        20000,
+        50000,
+        100000,
+        0
+      ],
+      "shopPrice": [
+        20,
+        40,
+        100,
+        250,
+        600,
+        1500,
+        3000,
+        6000,
+        12000,
+        30000,
+        75000,
+        150000,
+        0
+      ],
+      "power": [
+        10,
+        14,
+        20,
+        28,
+        40,
+        56,
+        79,
+        111,
+        156,
+        219,
+        307,
+        430,
+        602
+      ],
+      "extraloot": 5
+    },
+    {
+      "id": 2,
+      "uexp": [
+        6,
+        10,
+        25,
+        50,
+        100,
+        200,
+        400,
+        600,
+        800,
+        1600,
+        0
+      ],
+      "exp": [
+        2,
+        4,
+        10,
+        20,
+        50,
+        100,
+        200,
+        400,
+        800,
+        1000,
+        0
+      ],
+      "price": [
+        50,
+        150,
+        400,
+        1000,
+        2000,
+        4000,
+        8000,
+        20000,
+        50000,
+        100000,
+        0
+      ],
+      "shopPrice": [
+        100,
+        250,
+        600,
+        2000,
+        3000,
+        6000,
+        12000,
+        30000,
+        75000,
+        150000,
+        0
+      ],
+      "power": [
+        20,
+        28,
+        40,
+        56,
+        79,
+        111,
+        156,
+        219,
+        307,
+        430,
+        602
+      ],
+      "extraloot": 10
+    },
+    {
+      "id": 3,
+      "uexp": [
+        25,
+        50,
+        100,
+        200,
+        400,
+        800,
+        1600,
+        0
+      ],
+      "exp": [
+        2,
+        4,
+        10,
+        20,
+        50,
+        100,
+        200,
+        0
+      ],
+      "price": [
+        400,
+        1000,
+        5000,
+        10000,
+        20000,
+        50000,
+        100000,
+        0
+      ],
+      "shopPrice": [
+        800,
+        1500,
+        7500,
+        15000,
+        30000,
+        75000,
+        150000,
+        0
+      ],
+      "power": [
+        35,
+        53,
+        80,
+        120,
+        180,
+        270,
+        405,
+        608
+      ],
+      "extraloot": 15
+    },
+    {
+      "id": 4,
+      "uexp": [
+        250,
+        600,
+        800,
+        1600,
+        0
+      ],
+      "exp": [
+        2,
+        4,
+        10,
+        20,
+        0
+      ],
+      "price": [
+        5000,
+        20000,
+        50000,
+        100000,
+        0
+      ],
+      "shopPrice": [
+        7500,
+        30000,
+        75000,
+        150000,
+        0
+      ],
+      "power": [
+        58,
+        105,
+        189,
+        341,
+        614
+      ],
+      "extraloot": 30
+    }
+  ],
+  "cards": [
+    {
+      "id": "h_castle",
+      "name": "Castle",
+      "nameKey": "H_CASTLE",
+      "cardType": "castle",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": 1,
+      "category": 1,
+      "sourceFile": "cards/human/buildings/h_castle.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": 3000,
+      "radius": 50,
+      "height": 38,
+      "skin": "hCastle",
+      "icon": "icon_h_castle.png",
+      "base": {},
+      "actions": [
+        "leave"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 700,
+          "mineCoins": 8
+        },
+        {
+          "level": 2,
+          "hp": 840,
+          "mineCoins": 9
+        },
+        {
+          "level": 3,
+          "hp": 1008,
+          "mineCoins": 10
+        },
+        {
+          "level": 4,
+          "hp": 1210,
+          "mineCoins": 11
+        },
+        {
+          "level": 5,
+          "hp": 1452,
+          "mineCoins": 12
+        },
+        {
+          "level": 6,
+          "hp": 1597,
+          "mineCoins": 13
+        },
+        {
+          "level": 7,
+          "hp": 1757,
+          "mineCoins": 14
+        },
+        {
+          "level": 8,
+          "hp": 1933,
+          "mineCoins": 15
+        },
+        {
+          "level": 9,
+          "hp": 2126,
+          "mineCoins": 16
+        },
+        {
+          "level": 10,
+          "hp": 2232,
+          "mineCoins": 17
+        },
+        {
+          "level": 11,
+          "hp": 2344,
+          "mineCoins": 18
+        },
+        {
+          "level": 12,
+          "hp": 2461,
+          "mineCoins": 19
+        },
+        {
+          "level": 13,
+          "hp": 2584,
+          "mineCoins": 20
+        }
+      ]
+    },
+    {
+      "id": "o_castle",
+      "name": "Chief Tent",
+      "nameKey": "O_CASTLE",
+      "cardType": "castle",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": 1,
+      "category": 1,
+      "sourceFile": "cards/orc/buildings/o_castle.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": 3000,
+      "radius": 50,
+      "height": 38,
+      "skin": "oCastle",
+      "icon": "icon_o_castle.png",
+      "base": {},
+      "actions": [
+        "leave"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 700,
+          "mineCoins": 8
+        },
+        {
+          "level": 2,
+          "hp": 840,
+          "mineCoins": 9
+        },
+        {
+          "level": 3,
+          "hp": 1008,
+          "mineCoins": 10
+        },
+        {
+          "level": 4,
+          "hp": 1210,
+          "mineCoins": 11
+        },
+        {
+          "level": 5,
+          "hp": 1452,
+          "mineCoins": 12
+        },
+        {
+          "level": 6,
+          "hp": 1597,
+          "mineCoins": 13
+        },
+        {
+          "level": 7,
+          "hp": 1757,
+          "mineCoins": 14
+        },
+        {
+          "level": 8,
+          "hp": 1933,
+          "mineCoins": 15
+        },
+        {
+          "level": 9,
+          "hp": 2126,
+          "mineCoins": 16
+        },
+        {
+          "level": 10,
+          "hp": 2232,
+          "mineCoins": 17
+        },
+        {
+          "level": 11,
+          "hp": 2344,
+          "mineCoins": 18
+        },
+        {
+          "level": 12,
+          "hp": 2461,
+          "mineCoins": 19
+        },
+        {
+          "level": 13,
+          "hp": 2584,
+          "mineCoins": 20
+        }
+      ]
+    },
+    {
+      "id": "h_mine",
+      "name": "Gold Mine",
+      "nameKey": "H_MINE",
+      "cardType": "mine",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 1,
+      "category": 2,
+      "sourceFile": "cards/human/buildings/h_mine.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": 170,
+      "destroyPrice": -85,
+      "timeToBuild": 3000,
+      "timeToRespawn": "",
+      "mineTime": 2000,
+      "radius": 50,
+      "height": 30,
+      "skin": "hGoldmine",
+      "icon": "icon_h_mine.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 150,
+          "mineCoins": 10
+        },
+        {
+          "level": 2,
+          "hp": 180,
+          "mineCoins": 11
+        },
+        {
+          "level": 3,
+          "hp": 216,
+          "mineCoins": 13
+        },
+        {
+          "level": 4,
+          "hp": 259,
+          "mineCoins": 14
+        },
+        {
+          "level": 5,
+          "hp": 285,
+          "mineCoins": 15
+        },
+        {
+          "level": 6,
+          "hp": 314,
+          "mineCoins": 16
+        },
+        {
+          "level": 7,
+          "hp": 345,
+          "mineCoins": 17
+        },
+        {
+          "level": 8,
+          "hp": 380,
+          "mineCoins": 18
+        },
+        {
+          "level": 9,
+          "hp": 399,
+          "mineCoins": 19
+        },
+        {
+          "level": 10,
+          "hp": 419,
+          "mineCoins": 20
+        },
+        {
+          "level": 11,
+          "hp": 440,
+          "mineCoins": 21
+        }
+      ]
+    },
+    {
+      "id": "h_mineDwarven",
+      "name": "Dwarven Shaft",
+      "nameKey": "H_MINE_DWARVEN",
+      "cardType": "mine",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 4,
+      "category": 3,
+      "sourceFile": "cards/human/buildings/h_mineDwarven.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": 190,
+      "destroyPrice": -95,
+      "timeToBuild": 3000,
+      "timeToRespawn": "",
+      "mineTime": 2000,
+      "radius": 50,
+      "height": 30,
+      "skin": "hGoldmineDwarven",
+      "icon": "icon_h_mine2.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 300,
+          "mineCoins": 15,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 3
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 369,
+          "mineCoins": 16,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 4
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 452,
+          "mineCoins": 17,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 5
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 548,
+          "mineCoins": 18,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 5
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 657,
+          "mineCoins": 19,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 780,
+          "mineCoins": 20,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 6
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 917,
+          "mineCoins": 21,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 6
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 1067,
+          "mineCoins": 22,
+          "special": [
+            {
+              "t": "mine_decor",
+              "val": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "o_mineRaider",
+      "name": "Raider's Pit",
+      "nameKey": "O_MINE_RAIDER",
+      "cardType": "mine",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 3,
+      "category": 3,
+      "sourceFile": "cards/orc/buildings/o_mineRaider.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": 170,
+      "destroyPrice": -85,
+      "timeToBuild": 3000,
+      "timeToRespawn": "",
+      "mineTime": 2000,
+      "radius": 50,
+      "height": 30,
+      "skin": "oGoldmineRaider",
+      "icon": "icon_o_mine2.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 220,
+          "mineCoins": 14,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 100
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 271,
+          "mineCoins": 15,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 125
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 332,
+          "mineCoins": 16,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 140
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 402,
+          "mineCoins": 17,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 150
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 482,
+          "mineCoins": 18,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 160
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 572,
+          "mineCoins": 19,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 170
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 672,
+          "mineCoins": 20,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 180
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 782,
+          "mineCoins": 21,
+          "special": [
+            {
+              "t": "mine_destroyer",
+              "val": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hb_assassin",
+      "name": "Hideout",
+      "nameKey": "H_B_ASSASSIN",
+      "cardType": "melee",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 3,
+      "category": 2,
+      "sourceFile": "cards/human/buildings/hb_assassin.json",
+      "unit": "hu_assassin",
+      "bullet": "",
+      "buildPrice": 220,
+      "destroyPrice": -110,
+      "timeToBuild": 4000,
+      "timeToRespawn": [
+        6000,
+        8000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "hbAssasin",
+      "icon": "icon_hb_assasin.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 180
+        },
+        {
+          "level": 2,
+          "hp": 216
+        },
+        {
+          "level": 3,
+          "hp": 257
+        },
+        {
+          "level": 4,
+          "hp": 302
+        },
+        {
+          "level": 5,
+          "hp": 352
+        },
+        {
+          "level": 6,
+          "hp": 406
+        },
+        {
+          "level": 7,
+          "hp": 463
+        },
+        {
+          "level": 8,
+          "hp": 523
+        },
+        {
+          "level": 9,
+          "hp": 585
+        },
+        {
+          "level": 10,
+          "hp": 648
+        },
+        {
+          "level": 11,
+          "hp": 710
+        }
+      ]
+    },
+    {
+      "id": "hb_knight",
+      "name": "Stables",
+      "nameKey": "H_B_KNIGHT",
+      "cardType": "melee",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 6,
+      "category": 4,
+      "sourceFile": "cards/human/buildings/hb_knight.json",
+      "unit": "hu_knight",
+      "bullet": "",
+      "buildPrice": 270,
+      "destroyPrice": -135,
+      "timeToBuild": 6000,
+      "timeToRespawn": [
+        8000,
+        11000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "hbKnight",
+      "icon": "icon_hb_knight.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 360
+        },
+        {
+          "level": 2,
+          "hp": 457
+        },
+        {
+          "level": 3,
+          "hp": 575
+        },
+        {
+          "level": 4,
+          "hp": 716
+        },
+        {
+          "level": 5,
+          "hp": 882
+        }
+      ]
+    },
+    {
+      "id": "hb_peasant",
+      "name": "Militia Hut",
+      "nameKey": "H_B_PEASANT",
+      "cardType": "melee",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 1,
+      "category": 1,
+      "sourceFile": "cards/human/buildings/hb_peasant.json",
+      "unit": "hu_peasant",
+      "bullet": "",
+      "buildPrice": 200,
+      "destroyPrice": -100,
+      "timeToBuild": 5000,
+      "timeToRespawn": [
+        5000,
+        7000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "hbPeasant",
+      "icon": "icon_hb_peasant.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 130
+        },
+        {
+          "level": 2,
+          "hp": 156
+        },
+        {
+          "level": 3,
+          "hp": 185
+        },
+        {
+          "level": 4,
+          "hp": 216
+        },
+        {
+          "level": 5,
+          "hp": 248
+        },
+        {
+          "level": 6,
+          "hp": 281
+        },
+        {
+          "level": 7,
+          "hp": 314
+        },
+        {
+          "level": 8,
+          "hp": 346
+        },
+        {
+          "level": 9,
+          "hp": 376
+        },
+        {
+          "level": 10,
+          "hp": 403
+        },
+        {
+          "level": 11,
+          "hp": 426
+        },
+        {
+          "level": 12,
+          "hp": 444
+        },
+        {
+          "level": 13,
+          "hp": 456
+        }
+      ]
+    },
+    {
+      "id": "ob_goblinWarrior",
+      "name": "Wigwam of Spear",
+      "nameKey": "O_B_GOBLIN_WARRIOR",
+      "cardType": "melee",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 2,
+      "category": 1,
+      "sourceFile": "cards/orc/buildings/ob_goblinWarrior.json",
+      "unit": "ou_goblinWarrior",
+      "bullet": "",
+      "buildPrice": 200,
+      "destroyPrice": -100,
+      "timeToBuild": 4000,
+      "timeToRespawn": [
+        4000,
+        5000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "obGoblinWarrior",
+      "icon": "icon_ob_goblinWarrior.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 180
+        },
+        {
+          "level": 2,
+          "hp": 216
+        },
+        {
+          "level": 3,
+          "hp": 259
+        },
+        {
+          "level": 4,
+          "hp": 306
+        },
+        {
+          "level": 5,
+          "hp": 357
+        },
+        {
+          "level": 6,
+          "hp": 411
+        },
+        {
+          "level": 7,
+          "hp": 466
+        },
+        {
+          "level": 8,
+          "hp": 521
+        },
+        {
+          "level": 9,
+          "hp": 574
+        },
+        {
+          "level": 10,
+          "hp": 624
+        },
+        {
+          "level": 11,
+          "hp": 669
+        },
+        {
+          "level": 12,
+          "hp": 707
+        },
+        {
+          "level": 13,
+          "hp": 737
+        }
+      ]
+    },
+    {
+      "id": "ob_marauder",
+      "name": "Boar Farm",
+      "nameKey": "O_B_MARAUDER",
+      "cardType": "melee",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 4,
+      "category": 4,
+      "sourceFile": "cards/orc/buildings/ob_marauder.json",
+      "unit": "ou_marauder",
+      "bullet": "",
+      "buildPrice": 270,
+      "destroyPrice": -135,
+      "timeToBuild": 6000,
+      "timeToRespawn": [
+        6000,
+        11000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "obMarauder",
+      "icon": "icon_ob_marauder.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 160
+        },
+        {
+          "level": 2,
+          "hp": 203
+        },
+        {
+          "level": 3,
+          "hp": 255
+        },
+        {
+          "level": 4,
+          "hp": 317
+        },
+        {
+          "level": 5,
+          "hp": 391
+        }
+      ]
+    },
+    {
+      "id": "hb_archer",
+      "name": "Archer Yard",
+      "nameKey": "H_B_ARCHER",
+      "cardType": "range",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 1,
+      "category": 1,
+      "sourceFile": "cards/human/buildings/hb_archer.json",
+      "unit": "hu_archer",
+      "bullet": "",
+      "buildPrice": 210,
+      "destroyPrice": -105,
+      "timeToBuild": 5500,
+      "timeToRespawn": [
+        6000,
+        8000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "hbArcher",
+      "icon": "icon_hb_archer.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 160
+        },
+        {
+          "level": 2,
+          "hp": 192
+        },
+        {
+          "level": 3,
+          "hp": 227
+        },
+        {
+          "level": 4,
+          "hp": 265
+        },
+        {
+          "level": 5,
+          "hp": 305
+        },
+        {
+          "level": 6,
+          "hp": 346
+        },
+        {
+          "level": 7,
+          "hp": 387
+        },
+        {
+          "level": 8,
+          "hp": 427
+        },
+        {
+          "level": 9,
+          "hp": 464
+        },
+        {
+          "level": 10,
+          "hp": 497
+        },
+        {
+          "level": 11,
+          "hp": 525
+        },
+        {
+          "level": 12,
+          "hp": 547
+        },
+        {
+          "level": 13,
+          "hp": 562
+        }
+      ]
+    },
+    {
+      "id": "hb_mage",
+      "name": "Academy",
+      "nameKey": "H_B_MAGE",
+      "cardType": "range",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 5,
+      "category": 3,
+      "sourceFile": "cards/human/buildings/hb_mage.json",
+      "unit": "hu_mage",
+      "bullet": "",
+      "buildPrice": 250,
+      "destroyPrice": -125,
+      "timeToBuild": 5000,
+      "timeToRespawn": [
+        7000,
+        11000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "hbMage",
+      "icon": "icon_hb_mage.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 300
+        },
+        {
+          "level": 2,
+          "hp": 369
+        },
+        {
+          "level": 3,
+          "hp": 452
+        },
+        {
+          "level": 4,
+          "hp": 548
+        },
+        {
+          "level": 5,
+          "hp": 657
+        },
+        {
+          "level": 6,
+          "hp": 780
+        },
+        {
+          "level": 7,
+          "hp": 917
+        },
+        {
+          "level": 8,
+          "hp": 1067
+        }
+      ]
+    },
+    {
+      "id": "hb_rifleman",
+      "name": "Tavern",
+      "nameKey": "H_B_RIFLEMAN",
+      "cardType": "range",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 3,
+      "category": 2,
+      "sourceFile": "cards/human/buildings/hb_rifleman.json",
+      "unit": "hu_rifleman",
+      "bullet": "",
+      "buildPrice": 230,
+      "destroyPrice": -115,
+      "timeToBuild": 5000,
+      "timeToRespawn": [
+        7000,
+        9000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "hbRifleman",
+      "icon": "icon_hb_rifleman.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 220
+        },
+        {
+          "level": 2,
+          "hp": 264
+        },
+        {
+          "level": 3,
+          "hp": 314
+        },
+        {
+          "level": 4,
+          "hp": 369
+        },
+        {
+          "level": 5,
+          "hp": 430
+        },
+        {
+          "level": 6,
+          "hp": 496
+        },
+        {
+          "level": 7,
+          "hp": 566
+        },
+        {
+          "level": 8,
+          "hp": 639
+        },
+        {
+          "level": 9,
+          "hp": 715
+        },
+        {
+          "level": 10,
+          "hp": 792
+        },
+        {
+          "level": 11,
+          "hp": 868
+        }
+      ]
+    },
+    {
+      "id": "ob_hunter",
+      "name": "Huntress Hall",
+      "nameKey": "O_B_HUNTER",
+      "cardType": "range",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 2,
+      "category": 1,
+      "sourceFile": "cards/orc/buildings/ob_hunter.json",
+      "unit": "ou_hunter",
+      "bullet": "",
+      "buildPrice": 210,
+      "destroyPrice": -105,
+      "timeToBuild": 6500,
+      "timeToRespawn": [
+        6000,
+        9000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "obHunter",
+      "icon": "icon_ob_hunter.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 180
+        },
+        {
+          "level": 2,
+          "hp": 216
+        },
+        {
+          "level": 3,
+          "hp": 256
+        },
+        {
+          "level": 4,
+          "hp": 299
+        },
+        {
+          "level": 5,
+          "hp": 344
+        },
+        {
+          "level": 6,
+          "hp": 390
+        },
+        {
+          "level": 7,
+          "hp": 436
+        },
+        {
+          "level": 8,
+          "hp": 481
+        },
+        {
+          "level": 9,
+          "hp": 523
+        },
+        {
+          "level": 10,
+          "hp": 561
+        },
+        {
+          "level": 11,
+          "hp": 593
+        },
+        {
+          "level": 12,
+          "hp": 618
+        },
+        {
+          "level": 13,
+          "hp": 635
+        }
+      ]
+    },
+    {
+      "id": "ob_sapper",
+      "name": "Laboratory",
+      "nameKey": "O_B_SAPPER",
+      "cardType": "range",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 5,
+      "category": 2,
+      "sourceFile": "cards/orc/buildings/ob_sapper.json",
+      "unit": "ou_sapper",
+      "bullet": "",
+      "buildPrice": 230,
+      "destroyPrice": -115,
+      "timeToBuild": 6000,
+      "timeToRespawn": [
+        7000,
+        10000
+      ],
+      "mineTime": "",
+      "radius": 50,
+      "height": 30,
+      "skin": "obSapper",
+      "icon": "icon_ob_sapper.png",
+      "base": {},
+      "actions": [
+        "build",
+        "destroy",
+        "remove_way"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 300
+        },
+        {
+          "level": 2,
+          "hp": 360
+        },
+        {
+          "level": 3,
+          "hp": 428
+        },
+        {
+          "level": 4,
+          "hp": 503
+        },
+        {
+          "level": 5,
+          "hp": 586
+        },
+        {
+          "level": 6,
+          "hp": 675
+        },
+        {
+          "level": 7,
+          "hp": 770
+        },
+        {
+          "level": 8,
+          "hp": 870
+        },
+        {
+          "level": 9,
+          "hp": 973
+        },
+        {
+          "level": 10,
+          "hp": 1077
+        },
+        {
+          "level": 11,
+          "hp": 1181
+        }
+      ]
+    },
+    {
+      "id": "ht_archer",
+      "name": "Crossbow Tower",
+      "nameKey": "H_T_HEAVYARCHER",
+      "cardType": "tower",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 1,
+      "category": 1,
+      "sourceFile": "cards/human/buildings/ht_archer.json",
+      "unit": "",
+      "bullet": "bul_bolt",
+      "buildPrice": 150,
+      "destroyPrice": -75,
+      "timeToBuild": 5000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 50,
+      "height": 50,
+      "skin": "htMarksman",
+      "icon": "icon_ht_heavyarcher.png",
+      "base": {
+        "attackSpeed": 100,
+        "reloadAttackSpeed": 1700,
+        "attackType": "range"
+      },
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 170,
+          "attackRange": 170,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            24,
+            45
+          ],
+          "damageToBuildings": [
+            6,
+            16
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 204,
+          "attackRange": 173,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            29,
+            54
+          ],
+          "damageToBuildings": [
+            7,
+            19
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 241,
+          "attackRange": 176,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            34,
+            64
+          ],
+          "damageToBuildings": [
+            8,
+            22
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 281,
+          "attackRange": 180,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            40,
+            75
+          ],
+          "damageToBuildings": [
+            9,
+            26
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 323,
+          "attackRange": 184,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            46,
+            86
+          ],
+          "damageToBuildings": [
+            10,
+            30
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 366,
+          "attackRange": 187,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            52,
+            98
+          ],
+          "damageToBuildings": [
+            11,
+            34
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 409,
+          "attackRange": 190,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            58,
+            110
+          ],
+          "damageToBuildings": [
+            12,
+            38
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 451,
+          "attackRange": 193,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            64,
+            121
+          ],
+          "damageToBuildings": [
+            13,
+            42
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 490,
+          "attackRange": 196,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            70,
+            132
+          ],
+          "damageToBuildings": [
+            14,
+            46
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 525,
+          "attackRange": 198,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            75,
+            142
+          ],
+          "damageToBuildings": [
+            15,
+            49
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 555,
+          "attackRange": 200,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            79,
+            150
+          ],
+          "damageToBuildings": [
+            16,
+            52
+          ]
+        },
+        {
+          "level": 12,
+          "hp": 578,
+          "attackRange": 202,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            82,
+            156
+          ],
+          "damageToBuildings": [
+            17,
+            54
+          ]
+        },
+        {
+          "level": 13,
+          "hp": 594,
+          "attackRange": 204,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            84,
+            160
+          ],
+          "damageToBuildings": [
+            17,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ht_mage",
+      "name": "Mage Tower",
+      "nameKey": "H_T_MAGE",
+      "cardType": "tower",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 5,
+      "category": 3,
+      "sourceFile": "cards/human/buildings/ht_mage.json",
+      "unit": "",
+      "bullet": "bul_fireball",
+      "buildPrice": 220,
+      "destroyPrice": -110,
+      "timeToBuild": 5000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 50,
+      "height": 50,
+      "skin": "htMage",
+      "icon": "icon_ht_mage.png",
+      "base": {
+        "attackSpeed": 500,
+        "reloadAttackSpeed": 1500,
+        "attackType": "range"
+      },
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 250,
+          "attackRange": 190,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            46,
+            110
+          ],
+          "damageToBuildings": [
+            32,
+            46
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 40
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 308,
+          "attackRange": 194,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            57,
+            135
+          ],
+          "damageToBuildings": [
+            39,
+            57
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 45
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 377,
+          "attackRange": 198,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            70,
+            165
+          ],
+          "damageToBuildings": [
+            48,
+            70
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 50
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 457,
+          "attackRange": 202,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            85,
+            200
+          ],
+          "damageToBuildings": [
+            58,
+            85
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 55
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 548,
+          "attackRange": 205,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            102,
+            240
+          ],
+          "damageToBuildings": [
+            70,
+            102
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 60
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 651,
+          "attackRange": 208,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            121,
+            285
+          ],
+          "damageToBuildings": [
+            83,
+            121
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 65
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 765,
+          "attackRange": 211,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            142,
+            335
+          ],
+          "damageToBuildings": [
+            98,
+            142
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 70
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 890,
+          "attackRange": 214,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1500,
+          "damageToUnits": [
+            165,
+            390
+          ],
+          "damageToBuildings": [
+            114,
+            165
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ht_mortar",
+      "name": "Mortar",
+      "nameKey": "H_T_MORTAR",
+      "cardType": "tower",
+      "race": "human",
+      "deck": true,
+      "unlockLevel": 6,
+      "category": 4,
+      "sourceFile": "cards/human/buildings/ht_mortar.json",
+      "unit": "",
+      "bullet": "bul_mortarShell",
+      "buildPrice": 280,
+      "destroyPrice": -140,
+      "timeToBuild": 6000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 50,
+      "height": 50,
+      "skin": "htMortar",
+      "icon": "icon_ht_mortar.png",
+      "base": {
+        "attackSpeed": 200,
+        "reloadAttackSpeed": 1800,
+        "attackType": "range"
+      },
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 300,
+          "attackRange": 214,
+          "attackSpeed": 200,
+          "reloadAttackSpeed": 1800,
+          "damageToUnits": [
+            100,
+            200
+          ],
+          "damageToBuildings": [
+            90,
+            120
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 50
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 381,
+          "attackRange": 218,
+          "attackSpeed": 200,
+          "reloadAttackSpeed": 1800,
+          "damageToUnits": [
+            127,
+            254
+          ],
+          "damageToBuildings": [
+            114,
+            152
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 60
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 479,
+          "attackRange": 222,
+          "attackSpeed": 200,
+          "reloadAttackSpeed": 1800,
+          "damageToUnits": [
+            160,
+            319
+          ],
+          "damageToBuildings": [
+            143,
+            191
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 70
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 596,
+          "attackRange": 226,
+          "attackSpeed": 200,
+          "reloadAttackSpeed": 1800,
+          "damageToUnits": [
+            199,
+            397
+          ],
+          "damageToBuildings": [
+            178,
+            238
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 80
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 734,
+          "attackRange": 231,
+          "attackSpeed": 200,
+          "reloadAttackSpeed": 1800,
+          "damageToUnits": [
+            245,
+            489
+          ],
+          "damageToBuildings": [
+            219,
+            293
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ot_archer",
+      "name": "Shoota Tower",
+      "nameKey": "O_T_ARCHER",
+      "cardType": "tower",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 2,
+      "category": 1,
+      "sourceFile": "cards/orc/buildings/ot_archer.json",
+      "unit": "",
+      "bullet": "bul_arrow",
+      "buildPrice": 170,
+      "destroyPrice": -85,
+      "timeToBuild": 4500,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 50,
+      "height": 50,
+      "skin": "otArcher",
+      "icon": "icon_ot_archer.png",
+      "base": {
+        "attackSpeed": 100,
+        "reloadAttackSpeed": 1600,
+        "attackType": "range"
+      },
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 190,
+          "attackRange": 180,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            26,
+            58
+          ],
+          "damageToBuildings": [
+            14,
+            22
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 228,
+          "attackRange": 184,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            31,
+            70
+          ],
+          "damageToBuildings": [
+            17,
+            26
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 270,
+          "attackRange": 188,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            37,
+            83
+          ],
+          "damageToBuildings": [
+            20,
+            31
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 315,
+          "attackRange": 192,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            43,
+            97
+          ],
+          "damageToBuildings": [
+            23,
+            36
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 362,
+          "attackRange": 196,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            49,
+            112
+          ],
+          "damageToBuildings": [
+            36,
+            41
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 411,
+          "attackRange": 199,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            56,
+            127
+          ],
+          "damageToBuildings": [
+            29,
+            47
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 460,
+          "attackRange": 202,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            63,
+            142
+          ],
+          "damageToBuildings": [
+            32,
+            53
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 507,
+          "attackRange": 205,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            69,
+            157
+          ],
+          "damageToBuildings": [
+            35,
+            58
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 551,
+          "attackRange": 208,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            75,
+            171
+          ],
+          "damageToBuildings": [
+            38,
+            63
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 591,
+          "attackRange": 210,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            80,
+            183
+          ],
+          "damageToBuildings": [
+            41,
+            68
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 625,
+          "attackRange": 212,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            85,
+            193
+          ],
+          "damageToBuildings": [
+            43,
+            72
+          ]
+        },
+        {
+          "level": 12,
+          "hp": 651,
+          "attackRange": 214,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            89,
+            201
+          ],
+          "damageToBuildings": [
+            45,
+            75
+          ]
+        },
+        {
+          "level": 13,
+          "hp": 669,
+          "attackRange": 216,
+          "attackSpeed": 100,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            91,
+            207
+          ],
+          "damageToBuildings": [
+            46,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ot_trap",
+      "name": "Idol of Revenge",
+      "nameKey": "O_T_TRAP",
+      "cardType": "tower",
+      "race": "orc",
+      "deck": true,
+      "unlockLevel": 4,
+      "category": 2,
+      "sourceFile": "cards/orc/buildings/ot_trap.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": 90,
+      "destroyPrice": -40,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 50,
+      "height": 50,
+      "skin": "otTrap",
+      "icon": "icon_ot_trap.png",
+      "base": {
+        "attackRange": 0,
+        "attackSpeed": 0,
+        "reloadAttackSpeed": 0,
+        "attackType": "melee",
+        "damageToUnits": [
+          0,
+          0
+        ],
+        "damageToBuildings": [
+          0,
+          0
+        ]
+      },
+      "actions": [
+        "build",
+        "destroy"
+      ],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 170,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.25
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 204,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.3
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 242,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.35
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 285,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.4
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 332,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.45
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 383,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.5
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 437,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.55
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 494,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.6
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 553,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.65
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 612,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.7
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 671,
+          "damageToUnits": [
+            0,
+            0
+          ],
+          "damageToBuildings": [
+            0,
+            0
+          ],
+          "special": [
+            {
+              "t": "return",
+              "val": 0.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu_archer",
+      "name": "Archer",
+      "nameKey": "H_U_ARCHER",
+      "cardType": "unit",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/human/units/hu_archer.json",
+      "unit": "",
+      "bullet": "bul_arrow",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 35,
+      "height": 30,
+      "skin": "humanArcher",
+      "icon": "humanArcher",
+      "base": {
+        "moveSpeed": 1.7,
+        "attackRange": 140,
+        "attackSpeed": 400,
+        "reloadAttackSpeed": 1000,
+        "attackType": "range"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 50,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            20,
+            32
+          ],
+          "damageToBuildings": [
+            4,
+            10
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 60,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            24,
+            38
+          ],
+          "damageToBuildings": [
+            5,
+            12
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 71,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            28,
+            45
+          ],
+          "damageToBuildings": [
+            6,
+            14
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 83,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            33,
+            52
+          ],
+          "damageToBuildings": [
+            7,
+            16
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 95,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            38,
+            60
+          ],
+          "damageToBuildings": [
+            8,
+            18
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 108,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            43,
+            68
+          ],
+          "damageToBuildings": [
+            9,
+            20
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 121,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            48,
+            76
+          ],
+          "damageToBuildings": [
+            10,
+            22
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 133,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            53,
+            84
+          ],
+          "damageToBuildings": [
+            11,
+            24
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 145,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            58,
+            91
+          ],
+          "damageToBuildings": [
+            12,
+            26
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 155,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            62,
+            98
+          ],
+          "damageToBuildings": [
+            13,
+            28
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 164,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            66,
+            104
+          ],
+          "damageToBuildings": [
+            14,
+            30
+          ]
+        },
+        {
+          "level": 12,
+          "hp": 171,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            69,
+            108
+          ],
+          "damageToBuildings": [
+            15,
+            31
+          ]
+        },
+        {
+          "level": 13,
+          "hp": 176,
+          "moveSpeed": 1.7,
+          "attackRange": 140,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            71,
+            111
+          ],
+          "damageToBuildings": [
+            15,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu_assassin",
+      "name": "Assasin",
+      "nameKey": "H_U_ASSASSIN",
+      "cardType": "unit",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/human/units/hu_assassin.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "humanAssassin",
+      "icon": "humanAssassin",
+      "base": {
+        "moveSpeed": 1.75,
+        "attackRange": 10,
+        "attackSpeed": 400,
+        "reloadAttackSpeed": 1000,
+        "attackType": "melee"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 140,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            14,
+            40
+          ],
+          "damageToBuildings": [
+            16,
+            28
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.1
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 168,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            17,
+            48
+          ],
+          "damageToBuildings": [
+            19,
+            34
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.12
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 200,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            20,
+            57
+          ],
+          "damageToBuildings": [
+            23,
+            40
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.14
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 235,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            24,
+            67
+          ],
+          "damageToBuildings": [
+            27,
+            47
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.16
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 274,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            28,
+            78
+          ],
+          "damageToBuildings": [
+            31,
+            55
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.18
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 316,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            32,
+            90
+          ],
+          "damageToBuildings": [
+            36,
+            63
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.2
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 361,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            37,
+            103
+          ],
+          "damageToBuildings": [
+            41,
+            72
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.23
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 408,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            42,
+            116
+          ],
+          "damageToBuildings": [
+            46,
+            81
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.25
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 456,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            47,
+            130
+          ],
+          "damageToBuildings": [
+            51,
+            91
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.27
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 505,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            52,
+            144
+          ],
+          "damageToBuildings": [
+            56,
+            101
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.29
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 554,
+          "moveSpeed": 1.75,
+          "attackRange": 10,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            57,
+            158
+          ],
+          "damageToBuildings": [
+            61,
+            111
+          ],
+          "special": [
+            {
+              "t": "miss",
+              "ch": 0.32
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu_knight",
+      "name": "Knight",
+      "nameKey": "H_U_KNIGHT",
+      "cardType": "unit",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/human/units/hu_knight.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 50,
+      "height": 50,
+      "skin": "humanKnight",
+      "icon": "humanKnight",
+      "base": {
+        "moveSpeed": 2.1,
+        "attackRange": 30,
+        "attackSpeed": 500,
+        "reloadAttackSpeed": 1600,
+        "attackType": "melee"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 200,
+          "moveSpeed": 2.1,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            70,
+            110
+          ],
+          "damageToBuildings": [
+            70,
+            110
+          ],
+          "special": [
+            {
+              "t": "enemydef",
+              "val": 0.3
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 254,
+          "moveSpeed": 2.1,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            89,
+            140
+          ],
+          "damageToBuildings": [
+            89,
+            140
+          ],
+          "special": [
+            {
+              "t": "enemydef",
+              "val": 0.34
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 319,
+          "moveSpeed": 2.1,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            112,
+            176
+          ],
+          "damageToBuildings": [
+            112,
+            176
+          ],
+          "special": [
+            {
+              "t": "enemydef",
+              "val": 0.39
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 397,
+          "moveSpeed": 2.1,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            139,
+            219
+          ],
+          "damageToBuildings": [
+            139,
+            219
+          ],
+          "special": [
+            {
+              "t": "enemydef",
+              "val": 0.44
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 489,
+          "moveSpeed": 2.1,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            171,
+            270
+          ],
+          "damageToBuildings": [
+            171,
+            270
+          ],
+          "special": [
+            {
+              "t": "enemydef",
+              "val": 0.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu_mage",
+      "name": "Mage",
+      "nameKey": "H_U_MAGE",
+      "cardType": "unit",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/human/units/hu_mage.json",
+      "unit": "",
+      "bullet": "bul_fireball",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 35,
+      "height": 35,
+      "skin": "humanMage",
+      "icon": "humanMage",
+      "base": {
+        "moveSpeed": 1.2,
+        "attackRange": 150,
+        "attackSpeed": 300,
+        "reloadAttackSpeed": 1400,
+        "attackType": "range"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 120,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            38,
+            100
+          ],
+          "damageToBuildings": [
+            18,
+            42
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 35
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 148,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            47,
+            123
+          ],
+          "damageToBuildings": [
+            22,
+            52
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 40
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 181,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            58,
+            151
+          ],
+          "damageToBuildings": [
+            27,
+            64
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 45
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 219,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            70,
+            183
+          ],
+          "damageToBuildings": [
+            33,
+            78
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 50
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 263,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            84,
+            220
+          ],
+          "damageToBuildings": [
+            40,
+            94
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 55
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 312,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            100,
+            261
+          ],
+          "damageToBuildings": [
+            48,
+            112
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 60
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 367,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            118,
+            307
+          ],
+          "damageToBuildings": [
+            56,
+            132
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 65
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 427,
+          "moveSpeed": 1.2,
+          "attackRange": 150,
+          "attackSpeed": 300,
+          "reloadAttackSpeed": 1400,
+          "damageToUnits": [
+            137,
+            357
+          ],
+          "damageToBuildings": [
+            65,
+            154
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 70
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu_peasant",
+      "name": "Militiaman",
+      "nameKey": "H_U_PEASANT",
+      "cardType": "unit",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/human/units/hu_peasant.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 40,
+      "height": 30,
+      "skin": "humanPeasant",
+      "icon": "humanPeasant",
+      "base": {
+        "moveSpeed": 1.6,
+        "attackRange": 10,
+        "attackSpeed": 500,
+        "reloadAttackSpeed": 1000,
+        "attackType": "melee"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 80,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            12,
+            20
+          ],
+          "damageToBuildings": [
+            12,
+            18
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 96,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            14,
+            24
+          ],
+          "damageToBuildings": [
+            14,
+            22
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 114,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            17,
+            28
+          ],
+          "damageToBuildings": [
+            17,
+            26
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 133,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            20,
+            33
+          ],
+          "damageToBuildings": [
+            20,
+            30
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 153,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            23,
+            38
+          ],
+          "damageToBuildings": [
+            23,
+            35
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 174,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            26,
+            43
+          ],
+          "damageToBuildings": [
+            26,
+            40
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 195,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            29,
+            48
+          ],
+          "damageToBuildings": [
+            29,
+            45
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 215,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            32,
+            53
+          ],
+          "damageToBuildings": [
+            32,
+            50
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 234,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            35,
+            58
+          ],
+          "damageToBuildings": [
+            35,
+            54
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 251,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            38,
+            62
+          ],
+          "damageToBuildings": [
+            38,
+            58
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 265,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            40,
+            66
+          ],
+          "damageToBuildings": [
+            40,
+            61
+          ]
+        },
+        {
+          "level": 12,
+          "hp": 276,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            42,
+            69
+          ],
+          "damageToBuildings": [
+            42,
+            64
+          ]
+        },
+        {
+          "level": 13,
+          "hp": 284,
+          "moveSpeed": 1.6,
+          "attackRange": 10,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            43,
+            71
+          ],
+          "damageToBuildings": [
+            43,
+            66
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hu_rifleman",
+      "name": "Rifleman",
+      "nameKey": "H_U_RIFLEMAN",
+      "cardType": "unit",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/human/units/hu_rifleman.json",
+      "unit": "",
+      "bullet": "bul_shellMusket",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 35,
+      "height": 30,
+      "skin": "humanRifleman",
+      "icon": "humanRifleman",
+      "base": {
+        "moveSpeed": 1.65,
+        "attackRange": 160,
+        "attackSpeed": 400,
+        "reloadAttackSpeed": 1700,
+        "attackType": "range"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 80,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            46,
+            70
+          ],
+          "damageToBuildings": [
+            10,
+            20
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.15,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 96,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            55,
+            84
+          ],
+          "damageToBuildings": [
+            12,
+            24
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.18,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 114,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            65,
+            100
+          ],
+          "damageToBuildings": [
+            14,
+            29
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.21,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 134,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            76,
+            118
+          ],
+          "damageToBuildings": [
+            16,
+            34
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.24,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 156,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            88,
+            137
+          ],
+          "damageToBuildings": [
+            19,
+            40
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.27,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 180,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            101,
+            158
+          ],
+          "damageToBuildings": [
+            22,
+            46
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.31,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 205,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            115,
+            180
+          ],
+          "damageToBuildings": [
+            25,
+            52
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.35,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 232,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            130,
+            203
+          ],
+          "damageToBuildings": [
+            28,
+            59
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.38,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 259,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            145,
+            227
+          ],
+          "damageToBuildings": [
+            31,
+            66
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.41,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 287,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            161,
+            251
+          ],
+          "damageToBuildings": [
+            34,
+            73
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.45,
+              "val": 1.5
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 315,
+          "moveSpeed": 1.65,
+          "attackRange": 160,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1700,
+          "damageToUnits": [
+            176,
+            275
+          ],
+          "damageToBuildings": [
+            37,
+            80
+          ],
+          "special": [
+            {
+              "t": "critical",
+              "ch": 0.49,
+              "val": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ou_goblinWarrior",
+      "name": "Pikeman",
+      "nameKey": "O_U_GOBLIN_WARRIOR",
+      "cardType": "unit",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/orc/units/ou_goblinWarrior.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 35,
+      "height": 30,
+      "skin": "orcGoblinWarrior",
+      "icon": "orcGoblinWarrior",
+      "base": {
+        "moveSpeed": 2,
+        "attackRange": 20,
+        "attackSpeed": 400,
+        "reloadAttackSpeed": 1000,
+        "attackType": "melee"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 65,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            12,
+            30
+          ],
+          "damageToBuildings": [
+            14,
+            18
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 78,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            14,
+            36
+          ],
+          "damageToBuildings": [
+            17,
+            22
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 94,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            17,
+            43
+          ],
+          "damageToBuildings": [
+            20,
+            26
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 111,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            20,
+            51
+          ],
+          "damageToBuildings": [
+            24,
+            31
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 129,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            23,
+            59
+          ],
+          "damageToBuildings": [
+            28,
+            36
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 148,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            26,
+            68
+          ],
+          "damageToBuildings": [
+            32,
+            41
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 168,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            29,
+            77
+          ],
+          "damageToBuildings": [
+            36,
+            47
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 188,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            32,
+            86
+          ],
+          "damageToBuildings": [
+            40,
+            53
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 207,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            35,
+            95
+          ],
+          "damageToBuildings": [
+            44,
+            58
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 225,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            38,
+            103
+          ],
+          "damageToBuildings": [
+            48,
+            63
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 241,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            41,
+            110
+          ],
+          "damageToBuildings": [
+            51,
+            68
+          ]
+        },
+        {
+          "level": 12,
+          "hp": 255,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            43,
+            116
+          ],
+          "damageToBuildings": [
+            54,
+            72
+          ]
+        },
+        {
+          "level": 13,
+          "hp": 266,
+          "moveSpeed": 2,
+          "attackRange": 20,
+          "attackSpeed": 400,
+          "reloadAttackSpeed": 1000,
+          "damageToUnits": [
+            45,
+            121
+          ],
+          "damageToBuildings": [
+            56,
+            75
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ou_hunter",
+      "name": "Huntress",
+      "nameKey": "O_U_HUNTER",
+      "cardType": "unit",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/orc/units/ou_hunter.json",
+      "unit": "",
+      "bullet": "bul_huntSpear",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 40,
+      "height": 40,
+      "skin": "orcHunter",
+      "icon": "orcHunter",
+      "base": {
+        "moveSpeed": 1.7,
+        "attackRange": 130,
+        "attackSpeed": 500,
+        "reloadAttackSpeed": 1300,
+        "attackType": "range"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 70,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            28,
+            45
+          ],
+          "damageToBuildings": [
+            10,
+            16
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 84,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            34,
+            54
+          ],
+          "damageToBuildings": [
+            12,
+            19
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 99,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            40,
+            64
+          ],
+          "damageToBuildings": [
+            14,
+            22
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 115,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            47,
+            75
+          ],
+          "damageToBuildings": [
+            16,
+            26
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 132,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            54,
+            86
+          ],
+          "damageToBuildings": [
+            18,
+            30
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 150,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            61,
+            98
+          ],
+          "damageToBuildings": [
+            20,
+            34
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 168,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            68,
+            110
+          ],
+          "damageToBuildings": [
+            22,
+            38
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 185,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            75,
+            121
+          ],
+          "damageToBuildings": [
+            24,
+            42
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 201,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            82,
+            132
+          ],
+          "damageToBuildings": [
+            26,
+            46
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 215,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            88,
+            142
+          ],
+          "damageToBuildings": [
+            28,
+            49
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 227,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            93,
+            150
+          ],
+          "damageToBuildings": [
+            30,
+            52
+          ]
+        },
+        {
+          "level": 12,
+          "hp": 237,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            97,
+            156
+          ],
+          "damageToBuildings": [
+            31,
+            54
+          ]
+        },
+        {
+          "level": 13,
+          "hp": 244,
+          "moveSpeed": 1.7,
+          "attackRange": 130,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1300,
+          "damageToUnits": [
+            100,
+            160
+          ],
+          "damageToBuildings": [
+            32,
+            55
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ou_marauder",
+      "name": "Marauder",
+      "nameKey": "O_U_MARAUDER",
+      "cardType": "unit",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/orc/units/ou_marauder.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 60,
+      "height": 50,
+      "skin": "orcMarauder",
+      "icon": "orcMarauder",
+      "base": {
+        "moveSpeed": 1.8,
+        "attackRange": 30,
+        "attackSpeed": 500,
+        "reloadAttackSpeed": 1600,
+        "attackType": "melee"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 180,
+          "moveSpeed": 1.8,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            50,
+            70
+          ],
+          "damageToBuildings": [
+            40,
+            50
+          ],
+          "special": [
+            {
+              "t": "marauder",
+              "val": 3
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 229,
+          "moveSpeed": 1.8,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            64,
+            89
+          ],
+          "damageToBuildings": [
+            51,
+            64
+          ],
+          "special": [
+            {
+              "t": "marauder",
+              "val": 4
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 288,
+          "moveSpeed": 1.8,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            80,
+            112
+          ],
+          "damageToBuildings": [
+            64,
+            80
+          ],
+          "special": [
+            {
+              "t": "marauder",
+              "val": 5
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 358,
+          "moveSpeed": 1.8,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            100,
+            139
+          ],
+          "damageToBuildings": [
+            80,
+            100
+          ],
+          "special": [
+            {
+              "t": "marauder",
+              "val": 6
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 441,
+          "moveSpeed": 1.8,
+          "attackRange": 30,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 1600,
+          "damageToUnits": [
+            123,
+            171
+          ],
+          "damageToBuildings": [
+            99,
+            123
+          ],
+          "special": [
+            {
+              "t": "marauder",
+              "val": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ou_sapper",
+      "name": "Boom-Crew",
+      "nameKey": "O_U_SAPPER",
+      "cardType": "unit",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/orc/units/ou_sapper.json",
+      "unit": "",
+      "bullet": "bul_bomb",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 45,
+      "height": 35,
+      "skin": "orcSapper",
+      "icon": "orcSapper",
+      "base": {
+        "moveSpeed": 1.3,
+        "attackRange": 140,
+        "attackSpeed": 500,
+        "reloadAttackSpeed": 600,
+        "attackType": "range"
+      },
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "hp": 120,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            40,
+            70
+          ],
+          "damageToBuildings": [
+            25,
+            55
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 35
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "hp": 144,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            48,
+            84
+          ],
+          "damageToBuildings": [
+            30,
+            66
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 37
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "hp": 171,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            57,
+            100
+          ],
+          "damageToBuildings": [
+            36,
+            78
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 40
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "hp": 201,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            67,
+            118
+          ],
+          "damageToBuildings": [
+            62,
+            92
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 44
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "hp": 234,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            78,
+            137
+          ],
+          "damageToBuildings": [
+            49,
+            107
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 47
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "hp": 270,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            90,
+            158
+          ],
+          "damageToBuildings": [
+            56,
+            123
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 52
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "hp": 308,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            103,
+            180
+          ],
+          "damageToBuildings": [
+            64,
+            140
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 55
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "hp": 348,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            116,
+            203
+          ],
+          "damageToBuildings": [
+            72,
+            158
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 60
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "hp": 389,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            130,
+            227
+          ],
+          "damageToBuildings": [
+            81,
+            177
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 65
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "hp": 431,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            144,
+            251
+          ],
+          "damageToBuildings": [
+            90,
+            196
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 70
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "hp": 472,
+          "moveSpeed": 1.3,
+          "attackRange": 140,
+          "attackSpeed": 500,
+          "reloadAttackSpeed": 600,
+          "damageToUnits": [
+            158,
+            275
+          ],
+          "damageToBuildings": [
+            99,
+            215
+          ],
+          "special": [
+            {
+              "t": "splash",
+              "dist": 75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bul_arrow",
+      "name": "Axe",
+      "nameKey": "BUL_ARROW",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/arrow.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_arrow",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 10,
+          "mass": 10
+        }
+      ]
+    },
+    {
+      "id": "bul_bolt",
+      "name": "Bolt",
+      "nameKey": "BUL_BOLT",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/bolt.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_bolt",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 14,
+          "mass": 18
+        }
+      ]
+    },
+    {
+      "id": "bul_bomb",
+      "name": "Bomb",
+      "nameKey": "BUL_BOMB",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/bomb.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_bomb",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 6,
+          "mass": 25
+        }
+      ]
+    },
+    {
+      "id": "bul_fireball",
+      "name": "Arrow",
+      "nameKey": "BUL_FIREBALL",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/fireball.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_fireball",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 6,
+          "mass": 25
+        }
+      ]
+    },
+    {
+      "id": "bul_huntSpear",
+      "name": "Spear",
+      "nameKey": "BUL_SPEARS",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/huntSpear.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_huntSpear",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 10,
+          "mass": 10
+        }
+      ]
+    },
+    {
+      "id": "bul_mortarShell",
+      "name": "Fireball",
+      "nameKey": "BUL_MORTAR_SHELL",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/mortarShell.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_mortarShell",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 6,
+          "mass": 35
+        }
+      ]
+    },
+    {
+      "id": "bul_shellMusket",
+      "name": "Bullet",
+      "nameKey": "BUL_SHELL_MUSKET",
+      "cardType": "bullet",
+      "race": "",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/bullets/shellMusket.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 0,
+      "height": "",
+      "skin": "bul_shellMusket",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1,
+          "moveSpeed": 14,
+          "mass": 12
+        }
+      ]
+    },
+    {
+      "id": "hn_stone1",
+      "name": "hn_stone1",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_stone1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockHumans1",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_stone2",
+      "name": "hn_stone2",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_stone2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockHumans2",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_stoneDesert1",
+      "name": "hn_stoneDesert1",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_stoneDesert1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockHumans3",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_stoneDesert2",
+      "name": "hn_stoneDesert2",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_stoneDesert2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockHumans4",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeDesert1",
+      "name": "hn_treeDesert1",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeDesert1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeDesert2",
+      "name": "hn_treeDesert2",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeDesert2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeGrass1",
+      "name": "hn_treeGrass1",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeGrass1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeGrass2",
+      "name": "hn_treeGrass2",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeGrass2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeSwamp1",
+      "name": "hn_treeSwamp1",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeSwamp1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeSwamp2",
+      "name": "hn_treeSwamp2",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeSwamp2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeWinter1",
+      "name": "hn_treeWinter1",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeWinter1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "hn_treeWinter2",
+      "name": "hn_treeWinter2",
+      "cardType": "decor",
+      "race": "human",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/hn_treeWinter2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_stone1",
+      "name": "n_stone1",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_stone1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "Rock1",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_stone2",
+      "name": "n_stone2",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_stone2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "Rock2",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_stoneDesert1",
+      "name": "n_stoneDesert1",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_stoneDesert1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "Rock3",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_stoneDesert2",
+      "name": "n_stoneDesert2",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_stoneDesert2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "Rock4",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeDesert1",
+      "name": "n_treeDesert1",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeDesert1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeBarrens01",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeDesert2",
+      "name": "n_treeDesert2",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeDesert2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeBarrens02",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeGrass1",
+      "name": "n_treeGrass1",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeGrass1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeGrass01",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeGrass2",
+      "name": "n_treeGrass2",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeGrass2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeGrass02",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeSwamp1",
+      "name": "n_treeSwamp1",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeSwamp1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeSwamp01",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeSwamp2",
+      "name": "n_treeSwamp2",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeSwamp2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeSwamp02",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeWinter1",
+      "name": "n_treeWinter1",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeWinter1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeWinter01",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "n_treeWinter2",
+      "name": "n_treeWinter2",
+      "cardType": "decor",
+      "race": "neutral",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/n_treeWinter2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": "",
+      "timeToBuild": "",
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeWinter02",
+      "icon": "",
+      "base": {},
+      "actions": [],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_stone1",
+      "name": "on_stone1",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_stone1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockOrcs1",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_stone2",
+      "name": "on_stone2",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_stone2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockOrcs2",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_stoneDesert1",
+      "name": "on_stoneDesert1",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_stoneDesert1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockOrcs3",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_stoneDesert2",
+      "name": "on_stoneDesert2",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_stoneDesert2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "RockOrcs4",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_stone"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeDesert1",
+      "name": "on_treeDesert1",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeDesert1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeDesert2",
+      "name": "on_treeDesert2",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeDesert2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeGrass1",
+      "name": "on_treeGrass1",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeGrass1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeGrass2",
+      "name": "on_treeGrass2",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeGrass2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeSwamp1",
+      "name": "on_treeSwamp1",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeSwamp1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeSwamp2",
+      "name": "on_treeSwamp2",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeSwamp2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeWinter1",
+      "name": "on_treeWinter1",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeWinter1.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans01",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    },
+    {
+      "id": "on_treeWinter2",
+      "name": "on_treeWinter2",
+      "cardType": "decor",
+      "race": "orc",
+      "deck": false,
+      "unlockLevel": "",
+      "category": "",
+      "sourceFile": "cards/decor/on_treeWinter2.json",
+      "unit": "",
+      "bullet": "",
+      "buildPrice": "",
+      "destroyPrice": 100,
+      "timeToBuild": 2000,
+      "timeToRespawn": "",
+      "mineTime": "",
+      "radius": 30,
+      "height": 30,
+      "skin": "TreeHumans02",
+      "icon": "",
+      "base": {},
+      "actions": [
+        "destroy_tree"
+      ],
+      "levels": [
+        {
+          "level": 1
+        }
+      ]
+    }
+  ]
+}
