@@ -1,0 +1,146 @@
+
+orcBerserk.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+oBR_11_
+  rotate: true
+  xy: 492, 89
+  size: 19, 17
+  orig: 19, 17
+  offset: 0, 0
+  index: -1
+oBR_12_
+  rotate: false
+  xy: 492, 110
+  size: 18, 16
+  orig: 18, 16
+  offset: 0, 0
+  index: -1
+oBRblade1_
+  rotate: true
+  xy: 116, 78
+  size: 48, 85
+  orig: 48, 85
+  offset: 0, 0
+  index: -1
+oBRblade1_R
+  rotate: true
+  xy: 2, 12
+  size: 48, 85
+  orig: 48, 85
+  offset: 0, 0
+  index: -1
+oBRbody1_
+  rotate: true
+  xy: 273, 64
+  size: 62, 68
+  orig: 62, 68
+  offset: 0, 0
+  index: -1
+oBRbody1_R
+  rotate: true
+  xy: 203, 64
+  size: 62, 68
+  orig: 62, 68
+  offset: 0, 0
+  index: -1
+oBRhair1Part1_
+  rotate: true
+  xy: 89, 27
+  size: 33, 23
+  orig: 33, 23
+  offset: 0, 0
+  index: -1
+oBRhair1Part1_R
+  rotate: false
+  xy: 89, 2
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+oBRhair1Part2_
+  rotate: true
+  xy: 451, 50
+  size: 27, 47
+  orig: 27, 47
+  offset: 0, 0
+  index: -1
+oBRhair1Part2_R
+  rotate: true
+  xy: 402, 50
+  size: 27, 47
+  orig: 27, 47
+  offset: 0, 0
+  index: -1
+oBRhandBack1_
+  rotate: false
+  xy: 250, 28
+  size: 45, 34
+  orig: 45, 34
+  offset: 0, 0
+  index: -1
+oBRhandBack1_R
+  rotate: false
+  xy: 203, 29
+  size: 45, 33
+  orig: 45, 33
+  offset: 0, 0
+  index: -1
+oBRhandFront1_
+  rotate: false
+  xy: 447, 79
+  size: 43, 47
+  orig: 43, 47
+  offset: 0, 0
+  index: -1
+oBRhandFront1_R
+  rotate: false
+  xy: 402, 79
+  size: 43, 47
+  orig: 43, 47
+  offset: 0, 0
+  index: -1
+oBRheadHeadTop1_
+  rotate: false
+  xy: 2, 62
+  size: 112, 64
+  orig: 112, 64
+  offset: 0, 0
+  index: -1
+oBRheadJaw1_
+  rotate: false
+  xy: 343, 65
+  size: 57, 61
+  orig: 57, 61
+  offset: 0, 0
+  index: -1
+oBRheadMouth1_
+  rotate: false
+  xy: 297, 24
+  size: 40, 38
+  orig: 40, 38
+  offset: 0, 0
+  index: -1
+oBRshoulderBack1_
+  rotate: true
+  xy: 161, 21
+  size: 33, 34
+  orig: 33, 34
+  offset: 0, 0
+  index: -1
+oBRshoulderFront1_
+  rotate: false
+  xy: 123, 22
+  size: 36, 32
+  orig: 36, 32
+  offset: 0, 0
+  index: -1
+oGshadow
+  rotate: false
+  xy: 116, 56
+  size: 85, 20
+  orig: 85, 20
+  offset: 0, 0
+  index: -1

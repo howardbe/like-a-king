@@ -1,0 +1,83 @@
+
+hbCastle.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flagStartFlag
+  rotate: true
+  xy: 154, 145
+  size: 109, 176
+  orig: 109, 176
+  offset: 0, 0
+  index: -1
+flagStartStick
+  rotate: true
+  xy: 2, 75
+  size: 23, 226
+  orig: 23, 226
+  offset: 0, 0
+  index: -1
+flagStartStick2
+  rotate: true
+  xy: 944, 135
+  size: 119, 17
+  orig: 119, 17
+  offset: 0, 0
+  index: -1
+flagSurrenderFlag
+  rotate: false
+  xy: 2, 100
+  size: 150, 154
+  orig: 150, 154
+  offset: 0, 0
+  index: -1
+hbCastle
+  rotate: true
+  xy: 332, 129
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+hbCastleLight1
+  rotate: false
+  xy: 59, 48
+  size: 24, 25
+  orig: 24, 25
+  offset: 0, 0
+  index: -1
+hbCastleLight2
+  rotate: false
+  xy: 154, 110
+  size: 42, 33
+  orig: 42, 33
+  offset: 0, 0
+  index: -1
+hbCastleLight3
+  rotate: true
+  xy: 2, 2
+  size: 71, 55
+  orig: 71, 55
+  offset: 0, 0
+  index: -1
+hbCastleR
+  rotate: true
+  xy: 485, 129
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+hbCastleV
+  rotate: true
+  xy: 638, 129
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1
+hbCastleY
+  rotate: true
+  xy: 791, 129
+  size: 125, 151
+  orig: 125, 151
+  offset: 0, 0
+  index: -1

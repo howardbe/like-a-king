@@ -1,0 +1,104 @@
+
+shopItem.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shopItemsAssets/coin01
+  rotate: true
+  xy: 693, 628
+  size: 161, 137
+  orig: 161, 137
+  offset: 0, 0
+  index: -1
+shopItemsAssets/coin02
+  rotate: true
+  xy: 498, 603
+  size: 186, 193
+  orig: 186, 193
+  offset: 0, 0
+  index: -1
+shopItemsAssets/coin03
+  rotate: false
+  xy: 719, 795
+  size: 192, 225
+  orig: 192, 225
+  offset: 0, 0
+  index: -1
+shopItemsAssets/coin04
+  rotate: false
+  xy: 2, 237
+  size: 226, 227
+  orig: 226, 227
+  offset: 0, 0
+  index: -1
+shopItemsAssets/coin05
+  rotate: false
+  xy: 2, 2
+  size: 198, 233
+  orig: 198, 233
+  offset: 0, 0
+  index: -1
+shopItemsAssets/coin06
+  rotate: false
+  xy: 2, 741
+  size: 275, 279
+  orig: 275, 279
+  offset: 0, 0
+  index: -1
+shopItemsAssets/gem01
+  rotate: true
+  xy: 913, 847
+  size: 173, 87
+  orig: 173, 87
+  offset: 0, 0
+  index: -1
+shopItemsAssets/gem02
+  rotate: false
+  xy: 202, 39
+  size: 187, 194
+  orig: 187, 194
+  offset: 0, 0
+  index: -1
+shopItemsAssets/gem03
+  rotate: false
+  xy: 230, 235
+  size: 185, 229
+  orig: 185, 229
+  offset: 0, 0
+  index: -1
+shopItemsAssets/gem04
+  rotate: false
+  xy: 498, 791
+  size: 219, 229
+  orig: 219, 229
+  offset: 0, 0
+  index: -1
+shopItemsAssets/gem05
+  rotate: false
+  xy: 279, 757
+  size: 217, 263
+  orig: 217, 263
+  offset: 0, 0
+  index: -1
+shopItemsAssets/gem06
+  rotate: false
+  xy: 2, 466
+  size: 273, 273
+  orig: 273, 273
+  offset: 0, 0
+  index: -1
+shopItemsAssets/shopItemsEffects_06
+  rotate: true
+  xy: 202, 8
+  size: 29, 41
+  orig: 29, 41
+  offset: 0, 0
+  index: -1
+shopItemsAssets/shopItemsEffects_07
+  rotate: true
+  xy: 391, 41
+  size: 192, 44
+  orig: 192, 44
+  offset: 0, 0
+  index: -1

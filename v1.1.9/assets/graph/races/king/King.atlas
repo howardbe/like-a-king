@@ -1,0 +1,293 @@
+
+King.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+KingAssets/Custom/armors/armor03
+  rotate: false
+  xy: 205, 98
+  size: 192, 156
+  orig: 192, 156
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FL
+  rotate: false
+  xy: 887, 83
+  size: 57, 74
+  orig: 57, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FLbg
+  rotate: false
+  xy: 473, 5
+  size: 66, 62
+  orig: 66, 62
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FR
+  rotate: false
+  xy: 957, 180
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03FRbg
+  rotate: true
+  xy: 346, 9
+  size: 62, 42
+  orig: 62, 42
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03KL
+  rotate: true
+  xy: 161, 2
+  size: 86, 68
+  orig: 86, 68
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03KR
+  rotate: false
+  xy: 390, 16
+  size: 81, 51
+  orig: 81, 51
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03L
+  rotate: false
+  xy: 548, 102
+  size: 101, 45
+  orig: 101, 45
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor03R
+  rotate: false
+  xy: 684, 106
+  size: 100, 51
+  orig: 100, 51
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor04
+  rotate: false
+  xy: 2, 90
+  size: 201, 164
+  orig: 201, 164
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor04FL
+  rotate: false
+  xy: 541, 27
+  size: 57, 73
+  orig: 57, 73
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor04FR
+  rotate: false
+  xy: 946, 92
+  size: 63, 74
+  orig: 63, 74
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor04L
+  rotate: false
+  xy: 812, 159
+  size: 105, 53
+  orig: 105, 53
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/armors/armor04R
+  rotate: false
+  xy: 786, 107
+  size: 99, 50
+  orig: 99, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/common/brow
+  rotate: false
+  xy: 830, 55
+  size: 52, 50
+  orig: 52, 50
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/common/crownShadow
+  rotate: false
+  xy: 399, 69
+  size: 95, 33
+  orig: 95, 33
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/hats/hat02
+  rotate: false
+  xy: 684, 159
+  size: 126, 95
+  orig: 126, 95
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/HumanEyelid
+  rotate: false
+  xy: 496, 81
+  size: 43, 21
+  orig: 43, 21
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanEye
+  rotate: true
+  xy: 919, 168
+  size: 44, 36
+  orig: 44, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanEyeBall
+  rotate: true
+  xy: 390, 87
+  size: 9, 7
+  orig: 9, 7
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanEyeBg
+  rotate: false
+  xy: 717, 12
+  size: 36, 36
+  orig: 36, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanFistL2
+  rotate: false
+  xy: 657, 48
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanFistR2
+  rotate: false
+  xy: 714, 50
+  size: 57, 54
+  orig: 57, 54
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHairs/humanHairs01
+  rotate: true
+  xy: 884, 42
+  size: 39, 40
+  orig: 39, 40
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHairs/humanHairs01B2
+  rotate: false
+  xy: 2, 3
+  size: 157, 85
+  orig: 157, 85
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHairs/humanHairs01M
+  rotate: false
+  xy: 812, 214
+  size: 143, 40
+  orig: 143, 40
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanHead2
+  rotate: false
+  xy: 548, 149
+  size: 134, 105
+  orig: 134, 105
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanMouth2
+  rotate: false
+  xy: 231, 9
+  size: 29, 5
+  orig: 29, 5
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/human/humanNose2
+  rotate: false
+  xy: 651, 127
+  size: 21, 20
+  orig: 21, 20
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcEye
+  rotate: true
+  xy: 657, 2
+  size: 44, 36
+  orig: 44, 36
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcEyelid
+  rotate: true
+  xy: 695, 3
+  size: 43, 20
+  orig: 43, 20
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcFistL2
+  rotate: false
+  xy: 773, 48
+  size: 55, 56
+  orig: 55, 56
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcFistR2
+  rotate: true
+  xy: 600, 42
+  size: 58, 55
+  orig: 58, 55
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcHairs/orcHairs012
+  rotate: true
+  xy: 600, 3
+  size: 37, 39
+  orig: 37, 39
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcHairs/orcHairs01B2
+  rotate: false
+  xy: 231, 16
+  size: 113, 55
+  orig: 113, 55
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcHead2
+  rotate: false
+  xy: 399, 137
+  size: 147, 117
+  orig: 147, 117
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcMouth2
+  rotate: false
+  xy: 399, 104
+  size: 131, 31
+  orig: 131, 31
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/orc/orcNose2
+  rotate: true
+  xy: 926, 59
+  size: 22, 15
+  orig: 22, 15
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/scars/scar01
+  rotate: true
+  xy: 946, 58
+  size: 32, 67
+  orig: 32, 67
+  offset: 0, 0
+  index: -1
+KingAssets/Custom/scars/scar02
+  rotate: true
+  xy: 541, 5
+  size: 20, 57
+  orig: 20, 57
+  offset: 0, 0
+  index: -1
+KingAssets/kvShadow1
+  rotate: false
+  xy: 231, 73
+  size: 157, 23
+  orig: 157, 23
+  offset: 0, 0
+  index: -1

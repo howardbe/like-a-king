@@ -1,0 +1,83 @@
+
+obCastle.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+flagStartFlag
+  rotate: true
+  xy: 806, 112
+  size: 109, 176
+  orig: 109, 176
+  offset: 0, 0
+  index: -1
+flagStartStick
+  rotate: true
+  xy: 154, 63
+  size: 23, 226
+  orig: 23, 226
+  offset: 0, 0
+  index: -1
+flagStartStick2
+  rotate: false
+  xy: 806, 93
+  size: 119, 17
+  orig: 119, 17
+  offset: 0, 0
+  index: -1
+flagSurrenderFlag
+  rotate: false
+  xy: 2, 67
+  size: 150, 154
+  orig: 150, 154
+  offset: 0, 0
+  index: -1
+obCastle
+  rotate: true
+  xy: 154, 88
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+obCastleLight1
+  rotate: false
+  xy: 2, 2
+  size: 63, 63
+  orig: 63, 63
+  offset: 0, 0
+  index: -1
+obCastleLight2
+  rotate: false
+  xy: 984, 202
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+obCastleLight3
+  rotate: false
+  xy: 382, 67
+  size: 26, 19
+  orig: 26, 19
+  offset: 0, 0
+  index: -1
+obCastleR
+  rotate: true
+  xy: 643, 88
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+obCastleV
+  rotate: true
+  xy: 317, 88
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1
+obCastleY
+  rotate: true
+  xy: 480, 88
+  size: 133, 161
+  orig: 133, 161
+  offset: 0, 0
+  index: -1

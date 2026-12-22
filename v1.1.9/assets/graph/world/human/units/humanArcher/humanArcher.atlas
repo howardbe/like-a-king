@@ -1,0 +1,132 @@
+
+humanArcher.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hAarrow1
+  rotate: true
+  xy: 209, 88
+  size: 17, 83
+  orig: 17, 83
+  offset: 0, 0
+  index: -1
+hAarrow1R
+  rotate: true
+  xy: 209, 107
+  size: 18, 83
+  orig: 18, 83
+  offset: 0, 0
+  index: -1
+hAbody1
+  rotate: false
+  xy: 2, 2
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+hAbody1R
+  rotate: false
+  xy: 152, 77
+  size: 55, 48
+  orig: 55, 48
+  offset: 0, 0
+  index: -1
+hAbow1
+  rotate: true
+  xy: 294, 94
+  size: 31, 67
+  orig: 31, 67
+  offset: 0, 0
+  index: -1
+hAhandBack1
+  rotate: false
+  xy: 470, 101
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+hAhandFront1
+  rotate: false
+  xy: 436, 102
+  size: 32, 23
+  orig: 32, 23
+  offset: 0, 0
+  index: -1
+hAhead1
+  rotate: true
+  xy: 76, 54
+  size: 71, 74
+  orig: 71, 74
+  offset: 0, 0
+  index: -1
+hAhead1R
+  rotate: false
+  xy: 2, 52
+  size: 72, 73
+  orig: 72, 73
+  offset: 0, 0
+  index: -1
+hAlegBack1
+  rotate: false
+  xy: 133, 34
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+hAlegBack1R
+  rotate: false
+  xy: 176, 28
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+hAlegFront1
+  rotate: false
+  xy: 113, 30
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+hAlegFront1R
+  rotate: true
+  xy: 152, 28
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+hAquiver1
+  rotate: true
+  xy: 152, 48
+  size: 27, 44
+  orig: 27, 44
+  offset: 0, 0
+  index: -1
+hAshadow
+  rotate: false
+  xy: 363, 104
+  size: 71, 21
+  orig: 71, 21
+  offset: 0, 0
+  index: -1
+hAshoulderBack1
+  rotate: true
+  xy: 59, 3
+  size: 19, 24
+  orig: 19, 24
+  offset: 0, 0
+  index: -1
+hAshoulderFront1
+  rotate: false
+  xy: 59, 24
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1
+hAshoulderFront1R
+  rotate: false
+  xy: 86, 26
+  size: 25, 26
+  orig: 25, 26
+  offset: 0, 0
+  index: -1

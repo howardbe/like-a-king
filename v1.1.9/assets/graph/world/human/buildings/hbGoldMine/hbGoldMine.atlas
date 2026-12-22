@@ -1,0 +1,76 @@
+
+hbGoldMine.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gold
+  rotate: false
+  xy: 530, 166
+  size: 65, 63
+  orig: 65, 63
+  offset: 0, 0
+  index: -1
+hbGoldmine
+  rotate: false
+  xy: 2, 95
+  size: 130, 134
+  orig: 130, 134
+  offset: 0, 0
+  index: -1
+hbGoldmineLight1
+  rotate: false
+  xy: 597, 210
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+hbGoldmineLight2
+  rotate: false
+  xy: 2, 2
+  size: 35, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+hbGoldmineLight3
+  rotate: false
+  xy: 530, 142
+  size: 18, 22
+  orig: 18, 22
+  offset: 0, 0
+  index: -1
+hbGoldmineLight4
+  rotate: false
+  xy: 78, 67
+  size: 32, 26
+  orig: 32, 26
+  offset: 0, 0
+  index: -1
+hbGoldmineLight5
+  rotate: false
+  xy: 2, 29
+  size: 74, 64
+  orig: 74, 64
+  offset: 0, 0
+  index: -1
+hbGoldmineR
+  rotate: false
+  xy: 134, 95
+  size: 130, 134
+  orig: 130, 134
+  offset: 0, 0
+  index: -1
+hbGoldmineV
+  rotate: false
+  xy: 266, 95
+  size: 130, 134
+  orig: 130, 134
+  offset: 0, 0
+  index: -1
+hbGoldmineY
+  rotate: false
+  xy: 398, 95
+  size: 130, 134
+  orig: 130, 134
+  offset: 0, 0
+  index: -1

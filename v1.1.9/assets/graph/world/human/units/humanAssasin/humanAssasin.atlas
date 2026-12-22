@@ -1,0 +1,125 @@
+
+humanAssasin.png
+size: 256,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hASblade1
+  rotate: true
+  xy: 118, 32
+  size: 25, 57
+  orig: 25, 57
+  offset: 0, 0
+  index: -1
+hASbody1
+  rotate: false
+  xy: 2, 15
+  size: 53, 42
+  orig: 53, 42
+  offset: 0, 0
+  index: -1
+hASfootBack1
+  rotate: false
+  xy: 80, 6
+  size: 14, 16
+  orig: 14, 16
+  offset: 0, 0
+  index: -1
+hASfootBack1R
+  rotate: false
+  xy: 96, 6
+  size: 14, 16
+  orig: 14, 16
+  offset: 0, 0
+  index: -1
+hASfootFront1
+  rotate: false
+  xy: 239, 73
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+hASfootFront1R
+  rotate: false
+  xy: 239, 53
+  size: 15, 18
+  orig: 15, 18
+  offset: 0, 0
+  index: -1
+hAShandBack1
+  rotate: false
+  xy: 204, 45
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+hAShandBack1R
+  rotate: false
+  xy: 118, 5
+  size: 31, 25
+  orig: 31, 25
+  offset: 0, 0
+  index: -1
+hAShandFront1
+  rotate: false
+  xy: 177, 37
+  size: 25, 33
+  orig: 25, 33
+  offset: 0, 0
+  index: -1
+hAShandFront1R
+  rotate: false
+  xy: 230, 93
+  size: 24, 33
+  orig: 24, 33
+  offset: 0, 0
+  index: -1
+hAShead1
+  rotate: false
+  xy: 86, 59
+  size: 81, 67
+  orig: 81, 67
+  offset: 0, 0
+  index: -1
+hAShead1R
+  rotate: false
+  xy: 2, 59
+  size: 82, 67
+  orig: 82, 67
+  offset: 0, 0
+  index: -1
+hASscarf1
+  rotate: false
+  xy: 169, 93
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+hASscarf1R
+  rotate: false
+  xy: 57, 24
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+hASshadow1
+  rotate: false
+  xy: 169, 72
+  size: 68, 19
+  orig: 68, 19
+  offset: 0, 0
+  index: -1
+hASshoulderBack1
+  rotate: false
+  xy: 151, 9
+  size: 21, 21
+  orig: 21, 21
+  offset: 0, 0
+  index: -1
+hASshoulderFront1
+  rotate: true
+  xy: 57, 2
+  size: 20, 21
+  orig: 20, 21
+  offset: 0, 0
+  index: -1

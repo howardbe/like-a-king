@@ -1,0 +1,181 @@
+
+battleEnd.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BattleEndAssets/expCenter
+  rotate: false
+  xy: 1576, 1688
+  size: 358, 358
+  orig: 358, 358
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expGlow
+  rotate: false
+  xy: 2, 1232
+  size: 795, 814
+  orig: 795, 814
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart1
+  rotate: false
+  xy: 682, 648
+  size: 35, 57
+  orig: 35, 57
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart2
+  rotate: true
+  xy: 1481, 1909
+  size: 137, 88
+  orig: 137, 88
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart3
+  rotate: false
+  xy: 682, 707
+  size: 97, 105
+  orig: 97, 105
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart4
+  rotate: false
+  xy: 113, 2
+  size: 20, 20
+  orig: 20, 20
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart5
+  rotate: false
+  xy: 647, 562
+  size: 29, 29
+  orig: 29, 29
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart6
+  rotate: false
+  xy: 878, 914
+  size: 112, 87
+  orig: 112, 87
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart7
+  rotate: false
+  xy: 2, 2
+  size: 109, 120
+  orig: 109, 120
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart8
+  rotate: true
+  xy: 135, 2
+  size: 20, 19
+  orig: 20, 19
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expPart9
+  rotate: false
+  xy: 1936, 1772
+  size: 55, 55
+  orig: 55, 55
+  offset: 0, 0
+  index: -1
+BattleEndAssets/expWave
+  rotate: false
+  xy: 799, 1487
+  size: 405, 404
+  orig: 405, 404
+  offset: 0, 0
+  index: -1
+BattleEndAssets/explosion
+  rotate: true
+  xy: 2, 358
+  size: 872, 506
+  orig: 872, 506
+  offset: 0, 0
+  index: -1
+BattleEndAssets/footman
+  rotate: true
+  xy: 1091, 1018
+  size: 235, 209
+  orig: 235, 209
+  offset: 0, 0
+  index: -1
+BattleEndAssets/footmanHand
+  rotate: false
+  xy: 1936, 1829
+  size: 78, 217
+  orig: 78, 217
+  offset: 0, 0
+  index: -1
+BattleEndAssets/grunt
+  rotate: false
+  xy: 878, 1003
+  size: 211, 250
+  orig: 211, 250
+  offset: 0, 0
+  index: -1
+BattleEndAssets/gruntAxe
+  rotate: false
+  xy: 510, 387
+  size: 135, 204
+  orig: 135, 204
+  offset: 0, 0
+  index: -1
+BattleEndAssets/gruntHand
+  rotate: false
+  xy: 113, 24
+  size: 98, 98
+  orig: 98, 98
+  offset: 0, 0
+  index: -1
+BattleEndAssets/ribbon
+  rotate: false
+  xy: 799, 1893
+  size: 680, 153
+  orig: 680, 153
+  offset: 0, 0
+  index: -1
+BattleEndAssets/shield
+  rotate: true
+  xy: 1206, 1512
+  size: 379, 368
+  orig: 379, 368
+  offset: 0, 0
+  index: -1
+BattleEndAssets/sword
+  rotate: false
+  xy: 510, 593
+  size: 170, 637
+  orig: 170, 637
+  offset: 0, 0
+  index: -1
+BattleEndAssets/trumpetBlue
+  rotate: false
+  xy: 799, 1255
+  size: 481, 230
+  orig: 481, 230
+  offset: 0, 0
+  index: -1
+BattleEndAssets/trumpetBlue2
+  rotate: false
+  xy: 1576, 1490
+  size: 416, 196
+  orig: 416, 196
+  offset: 0, 0
+  index: -1
+BattleEndAssets/trumpetRed
+  rotate: false
+  xy: 2, 124
+  size: 482, 232
+  orig: 482, 232
+  offset: 0, 0
+  index: -1
+BattleEndAssets/trumpetRed2
+  rotate: true
+  xy: 682, 814
+  size: 416, 194
+  orig: 416, 194
+  offset: 0, 0
+  index: -1

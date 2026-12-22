@@ -1,0 +1,139 @@
+
+ChestOnePiece.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ChestOnePiece01
+  rotate: false
+  xy: 787, 270
+  size: 200, 212
+  orig: 200, 212
+  offset: 0, 0
+  index: -1
+ChestOnePiece02
+  rotate: false
+  xy: 650, 484
+  size: 234, 236
+  orig: 234, 236
+  offset: 0, 0
+  index: -1
+ChestOnePiece03
+  rotate: false
+  xy: 562, 184
+  size: 223, 262
+  orig: 223, 262
+  offset: 0, 0
+  index: -1
+ChestOnePiece04
+  rotate: false
+  xy: 678, 765
+  size: 295, 257
+  orig: 295, 257
+  offset: 0, 0
+  index: -1
+ChestOnePiece05
+  rotate: false
+  xy: 2, 641
+  size: 372, 381
+  orig: 372, 381
+  offset: 0, 0
+  index: -1
+ChestShadow
+  rotate: false
+  xy: 678, 730
+  size: 266, 33
+  orig: 266, 33
+  offset: 0, 0
+  index: -1
+GlowCircle
+  rotate: false
+  xy: 2, 326
+  size: 300, 313
+  orig: 300, 313
+  offset: 0, 0
+  index: -1
+GlowLine
+  rotate: false
+  xy: 975, 788
+  size: 29, 234
+  orig: 29, 234
+  offset: 0, 0
+  index: -1
+blink
+  rotate: false
+  xy: 304, 542
+  size: 60, 97
+  orig: 60, 97
+  offset: 0, 0
+  index: -1
+chestExplosionParts_01
+  rotate: false
+  xy: 304, 190
+  size: 256, 256
+  orig: 256, 256
+  offset: 0, 0
+  index: -1
+chestExplosionParts_02
+  rotate: false
+  xy: 376, 722
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+chestExplosionParts_03
+  rotate: false
+  xy: 2, 24
+  size: 300, 300
+  orig: 300, 300
+  offset: 0, 0
+  index: -1
+chestExplosionParts_04
+  rotate: true
+  xy: 304, 88
+  size: 100, 201
+  orig: 100, 201
+  offset: 0, 0
+  index: -1
+chestExplosionParts_06
+  rotate: false
+  xy: 376, 448
+  size: 272, 272
+  orig: 272, 272
+  offset: 0, 0
+  index: -1
+confetti_01
+  rotate: false
+  xy: 787, 163
+  size: 119, 105
+  orig: 119, 105
+  offset: 0, 0
+  index: -1
+confetti_02
+  rotate: false
+  xy: 886, 538
+  size: 88, 88
+  orig: 88, 88
+  offset: 0, 0
+  index: -1
+confetti_03
+  rotate: false
+  xy: 886, 628
+  size: 98, 100
+  orig: 98, 100
+  offset: 0, 0
+  index: -1
+confetti_04
+  rotate: true
+  xy: 304, 2
+  size: 84, 119
+  orig: 84, 119
+  offset: 0, 0
+  index: -1
+confetti_05
+  rotate: false
+  xy: 908, 152
+  size: 89, 116
+  orig: 89, 116
+  offset: 0, 0
+  index: -1

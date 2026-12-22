@@ -1,0 +1,29 @@
+export class ConnectCodes {
+  static CODE_30 = 3030;
+  static CODE_31 = 3031;
+  static CODE_32 = 3032;
+  static CODE_33 = 3033;
+  static CODE_34 = 3034;
+  static CODE_35 = 3035;
+  static CODE_36 = 3036;
+  static CODE_37 = 3037;
+  static CODE_38 = 3038;
+  static CODE_39 = 3039;
+  static CODE_40 = 3040;
+  static CODE_41 = 3041;
+  static CODE_42 = 3042;
+  static CODE_43 = 3043;
+  static CODE_44 = 3044;
+  static CODE_45 = 3045;
+  static CODE_46 = 3046;
+  static CODE_100 = 3100;
+  static MANUAL = 3101;
+  static CODE_200 = 3200;
+  static SYSTEM_1000 = 1000;
+  static SYSTEM_1001 = 1001;
+  static SYSTEM_1006 = 1006;
+  static SYSTEM_1013 = 1013;
+  static CODE_KILLING = 3333;
+  static CODE_KILLING_GS = 3334;
+  static CODE_OLD_CONFIG = 3335;
+}

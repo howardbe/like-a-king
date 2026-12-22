@@ -1,0 +1,228 @@
+{"frames": {
+
+"activeCardBack.png":
+{
+	"frame": {"x":768,"y":305,"w":209,"h":311},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":209,"h":311},
+	"sourceSize": {"w":209,"h":311}
+},
+"cardShirtUnknown.png":
+{
+	"frame": {"x":1007,"y":1,"w":218,"h":288},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":5,"w":218,"h":288},
+	"sourceSize": {"w":230,"h":293}
+},
+"cupMenu_topHeader.png":
+{
+	"frame": {"x":619,"y":1024,"w":1303,"h":400},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":1303,"h":400},
+	"sourceSize": {"w":1303,"h":400}
+},
+"game_info_crown_0.png":
+{
+	"frame": {"x":506,"y":305,"w":260,"h":307},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":4,"w":260,"h":307},
+	"sourceSize": {"w":270,"h":315}
+},
+"game_info_crown_1.png":
+{
+	"frame": {"x":244,"y":305,"w":260,"h":307},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":4,"w":260,"h":307},
+	"sourceSize": {"w":270,"h":315}
+},
+"game_info_crownEmpty.png":
+{
+	"frame": {"x":979,"y":305,"w":270,"h":312},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":3,"w":270,"h":312},
+	"sourceSize": {"w":270,"h":315}
+},
+"gameOver_blueBack.png":
+{
+	"frame": {"x":568,"y":1426,"w":565,"h":425},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":565,"h":425},
+	"sourceSize": {"w":565,"h":425}
+},
+"gameOver_loseCrown.png":
+{
+	"frame": {"x":1,"y":305,"w":241,"h":302},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":241,"h":302},
+	"sourceSize": {"w":241,"h":302}
+},
+"gameOver_loseCrownBack.png":
+{
+	"frame": {"x":716,"y":647,"w":438,"h":370},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":3,"w":438,"h":370},
+	"sourceSize": {"w":460,"h":460}
+},
+"gameOver_redBack.png":
+{
+	"frame": {"x":1,"y":1426,"w":565,"h":425},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":565,"h":425},
+	"sourceSize": {"w":565,"h":425}
+},
+"gameOver_winCrown.png":
+{
+	"frame": {"x":1227,"y":1,"w":820,"h":302},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":820,"h":302},
+	"sourceSize": {"w":820,"h":302}
+},
+"gameOver_winRay.png":
+{
+	"frame": {"x":619,"y":647,"w":95,"h":356},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":23,"w":95,"h":356},
+	"sourceSize": {"w":100,"h":380}
+},
+"hCardFront.png":
+{
+	"frame": {"x":655,"y":1,"w":216,"h":283},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":216,"h":283},
+	"sourceSize": {"w":222,"h":293}
+},
+"hCardFront_barracks.png":
+{
+	"frame": {"x":437,"y":1,"w":216,"h":283},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":216,"h":283},
+	"sourceSize": {"w":222,"h":293}
+},
+"hCardFront_general.png":
+{
+	"frame": {"x":1,"y":1,"w":216,"h":283},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":216,"h":283},
+	"sourceSize": {"w":222,"h":293}
+},
+"leaguesMenu_titleBack.png":
+{
+	"frame": {"x":873,"y":1,"w":132,"h":285},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":132,"h":285},
+	"sourceSize": {"w":132,"h":285}
+},
+"oCardFront.png":
+{
+	"frame": {"x":219,"y":1,"w":216,"h":283},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":216,"h":283},
+	"sourceSize": {"w":222,"h":293}
+},
+"offerPopup_back.png":
+{
+	"frame": {"x":1135,"y":1426,"w":283,"h":430},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":283,"h":430},
+	"sourceSize": {"w":283,"h":430}
+},
+"raceIcon_main_elf.png":
+{
+	"frame": {"x":1,"y":647,"w":307,"h":340},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":340},
+	"sourceSize": {"w":307,"h":340}
+},
+"raceIcon_main_human.png":
+{
+	"frame": {"x":310,"y":647,"w":307,"h":340},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":340},
+	"sourceSize": {"w":307,"h":340}
+},
+"raceIcon_main_orc.png":
+{
+	"frame": {"x":1251,"y":305,"w":307,"h":340},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":340},
+	"sourceSize": {"w":307,"h":340}
+},
+"raceIcon_main_undead.png":
+{
+	"frame": {"x":1560,"y":305,"w":307,"h":340},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":340},
+	"sourceSize": {"w":307,"h":340}
+},
+"racesMenu_itemBack_elves.png":
+{
+	"frame": {"x":1,"y":1024,"w":307,"h":375},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":375},
+	"sourceSize": {"w":307,"h":375}
+},
+"racesMenu_itemBack_human.png":
+{
+	"frame": {"x":1156,"y":647,"w":307,"h":371},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":371},
+	"sourceSize": {"w":307,"h":375}
+},
+"racesMenu_itemBack_ork.png":
+{
+	"frame": {"x":1465,"y":647,"w":307,"h":375},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":375},
+	"sourceSize": {"w":307,"h":375}
+},
+"racesMenu_itemBack_undead.png":
+{
+	"frame": {"x":310,"y":1024,"w":307,"h":375},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":307,"h":375},
+	"sourceSize": {"w":307,"h":375}
+},
+"shopMenu_itemBack2.png":
+{
+	"frame": {"x":1420,"y":1426,"w":386,"h":541},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":122,"w":386,"h":541},
+	"sourceSize": {"w":386,"h":663}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "main-3.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":1968},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:ea0e919db26d9af730d29b9628cf5e5e:1113f99e5942abdb8288fda930934a70:2b493279902f3abde50849a41b9dff16$"
+}
+}

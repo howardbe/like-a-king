@@ -1,0 +1,202 @@
+
+obShamanTower.png
+size: 1024,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts03
+  rotate: false
+  xy: 2, 293
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+oSHbody1
+  rotate: false
+  xy: 374, 323
+  size: 106, 77
+  orig: 106, 77
+  offset: 0, 0
+  index: -1
+oSHeffectBall
+  rotate: false
+  xy: 212, 352
+  size: 160, 149
+  orig: 160, 149
+  offset: 0, 0
+  index: -1
+oSHeffectBallTail
+  rotate: true
+  xy: 563, 393
+  size: 108, 160
+  orig: 108, 160
+  offset: 0, 0
+  index: -1
+oSHeffectGatherBolt
+  rotate: false
+  xy: 374, 402
+  size: 187, 99
+  orig: 187, 99
+  offset: 0, 0
+  index: -1
+oSHeffectGlow
+  rotate: false
+  xy: 2, 2
+  size: 147, 150
+  orig: 147, 150
+  offset: 0, 0
+  index: -1
+oSHeffectSplash
+  rotate: false
+  xy: 2, 154
+  size: 182, 137
+  orig: 182, 137
+  offset: 0, 0
+  index: -1
+oSHfootBack1
+  rotate: true
+  xy: 186, 263
+  size: 28, 24
+  orig: 28, 24
+  offset: 0, 0
+  index: -1
+oSHfootFront1
+  rotate: false
+  xy: 328, 246
+  size: 27, 24
+  orig: 27, 24
+  offset: 0, 0
+  index: -1
+oSHfurLeft1
+  rotate: false
+  xy: 625, 343
+  size: 63, 48
+  orig: 63, 48
+  offset: 0, 0
+  index: -1
+oSHfurRight1
+  rotate: false
+  xy: 556, 342
+  size: 67, 49
+  orig: 67, 49
+  offset: 0, 0
+  index: -1
+oSHhandBack1
+  rotate: true
+  xy: 482, 297
+  size: 50, 53
+  orig: 50, 53
+  offset: 0, 0
+  index: -1
+oSHhandFront1
+  rotate: false
+  xy: 183, 30
+  size: 56, 57
+  orig: 56, 57
+  offset: 0, 0
+  index: -1
+oSHhead1
+  rotate: true
+  xy: 957, 430
+  size: 71, 59
+  orig: 71, 59
+  offset: 0, 0
+  index: -1
+oSHjaw1
+  rotate: false
+  xy: 482, 349
+  size: 72, 51
+  orig: 72, 51
+  offset: 0, 0
+  index: -1
+oSHjawTooth1
+  rotate: false
+  xy: 690, 373
+  size: 18, 18
+  orig: 18, 18
+  offset: 0, 0
+  index: -1
+oSHkilt1
+  rotate: true
+  xy: 328, 272
+  size: 78, 30
+  orig: 78, 30
+  offset: 0, 0
+  index: -1
+oSHkilt1R
+  rotate: true
+  xy: 151, 16
+  size: 78, 30
+  orig: 78, 30
+  offset: 0, 0
+  index: -1
+oSHkilt1V
+  rotate: false
+  xy: 360, 292
+  size: 78, 29
+  orig: 78, 29
+  offset: 0, 0
+  index: -1
+oSHkilt1Y
+  rotate: false
+  xy: 186, 89
+  size: 78, 29
+  orig: 78, 29
+  offset: 0, 0
+  index: -1
+oSHmouth1
+  rotate: true
+  xy: 151, 96
+  size: 56, 33
+  orig: 56, 33
+  offset: 0, 0
+  index: -1
+oSHshadow
+  rotate: true
+  xy: 302, 142
+  size: 92, 13
+  orig: 92, 13
+  offset: 0, 0
+  index: -1
+oSHshoulderBack1
+  rotate: false
+  xy: 537, 292
+  size: 52, 48
+  orig: 52, 48
+  offset: 0, 0
+  index: -1
+oSHshoulderFront1
+  rotate: false
+  xy: 957, 377
+  size: 57, 51
+  orig: 57, 51
+  offset: 0, 0
+  index: -1
+obShamanTowerL
+  rotate: false
+  xy: 725, 387
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+obShamanTowerLR
+  rotate: false
+  xy: 841, 387
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+obShamanTowerLV
+  rotate: false
+  xy: 186, 120
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1
+obShamanTowerLY
+  rotate: false
+  xy: 212, 236
+  size: 114, 114
+  orig: 114, 114
+  offset: 0, 0
+  index: -1

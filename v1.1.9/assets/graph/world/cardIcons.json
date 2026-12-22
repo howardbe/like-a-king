@@ -1,0 +1,276 @@
+{"frames": {
+
+"icon_h_castle.png":
+{
+	"frame": {"x":608,"y":156,"w":125,"h":151},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":151},
+	"sourceSize": {"w":125,"h":151}
+},
+"icon_h_mine.png":
+{
+	"frame": {"x":735,"y":156,"w":142,"h":146},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":142,"h":146},
+	"sourceSize": {"w":142,"h":146}
+},
+"icon_h_mine2.png":
+{
+	"frame": {"x":1283,"y":1,"w":137,"h":119},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":119},
+	"sourceSize": {"w":137,"h":119}
+},
+"icon_hb_archer.png":
+{
+	"frame": {"x":508,"y":324,"w":137,"h":152},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":152},
+	"sourceSize": {"w":137,"h":152}
+},
+"icon_hb_assasin.png":
+{
+	"frame": {"x":1025,"y":1,"w":132,"h":141},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":132,"h":141},
+	"sourceSize": {"w":132,"h":141}
+},
+"icon_hb_bomber.png":
+{
+	"frame": {"x":1159,"y":1,"w":122,"h":136},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":122,"h":136},
+	"sourceSize": {"w":122,"h":136}
+},
+"icon_hb_footman.png":
+{
+	"frame": {"x":1,"y":212,"w":135,"h":194},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":135,"h":194},
+	"sourceSize": {"w":135,"h":194}
+},
+"icon_hb_knight.png":
+{
+	"frame": {"x":747,"y":1,"w":152,"h":145},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":152,"h":145},
+	"sourceSize": {"w":152,"h":145}
+},
+"icon_hb_mage.png":
+{
+	"frame": {"x":225,"y":1,"w":110,"h":177},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":110,"h":177},
+	"sourceSize": {"w":110,"h":177}
+},
+"icon_hb_peasant.png":
+{
+	"frame": {"x":1322,"y":367,"w":115,"h":132},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":115,"h":132},
+	"sourceSize": {"w":115,"h":132}
+},
+"icon_hb_rifleman.png":
+{
+	"frame": {"x":1072,"y":291,"w":127,"h":140},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":127,"h":140},
+	"sourceSize": {"w":127,"h":140}
+},
+"icon_hb_warrior.png":
+{
+	"frame": {"x":901,"y":1,"w":122,"h":144},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":122,"h":144},
+	"sourceSize": {"w":122,"h":144}
+},
+"icon_ht_archer.png":
+{
+	"frame": {"x":262,"y":180,"w":103,"h":172},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":103,"h":172},
+	"sourceSize": {"w":103,"h":172}
+},
+"icon_ht_heavyarcher.png":
+{
+	"frame": {"x":112,"y":1,"w":111,"h":180},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":111,"h":180},
+	"sourceSize": {"w":111,"h":180}
+},
+"icon_ht_mage.png":
+{
+	"frame": {"x":138,"y":183,"w":122,"h":177},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":122,"h":177},
+	"sourceSize": {"w":122,"h":177}
+},
+"icon_ht_mortar.png":
+{
+	"frame": {"x":1201,"y":367,"w":119,"h":132},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":119,"h":132},
+	"sourceSize": {"w":119,"h":132}
+},
+"icon_ht_wall.png":
+{
+	"frame": {"x":1261,"y":249,"w":120,"h":116},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":120,"h":116},
+	"sourceSize": {"w":120,"h":116}
+},
+"icon_o_castle.png":
+{
+	"frame": {"x":471,"y":1,"w":133,"h":161},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":133,"h":161},
+	"sourceSize": {"w":133,"h":161}
+},
+"icon_o_mine.png":
+{
+	"frame": {"x":1135,"y":144,"w":124,"h":136},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":124,"h":136},
+	"sourceSize": {"w":124,"h":136}
+},
+"icon_o_mine2.png":
+{
+	"frame": {"x":1283,"y":122,"w":136,"h":125},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":136,"h":125},
+	"sourceSize": {"w":136,"h":125}
+},
+"icon_ob_axe.png":
+{
+	"frame": {"x":606,"y":1,"w":139,"h":153},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":139,"h":153},
+	"sourceSize": {"w":139,"h":153}
+},
+"icon_ob_berserk.png":
+{
+	"frame": {"x":138,"y":362,"w":122,"h":147},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":122,"h":147},
+	"sourceSize": {"w":122,"h":147}
+},
+"icon_ob_catcher.png":
+{
+	"frame": {"x":647,"y":309,"w":140,"h":149},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":140,"h":149},
+	"sourceSize": {"w":140,"h":149}
+},
+"icon_ob_grunt.png":
+{
+	"frame": {"x":337,"y":1,"w":132,"h":162},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":132,"h":162},
+	"sourceSize": {"w":132,"h":162}
+},
+"icon_ob_hunter.png":
+{
+	"frame": {"x":789,"y":304,"w":142,"h":144},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":142,"h":144},
+	"sourceSize": {"w":142,"h":144}
+},
+"icon_ob_marauder.png":
+{
+	"frame": {"x":1006,"y":147,"w":127,"h":142},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":127,"h":142},
+	"sourceSize": {"w":127,"h":142}
+},
+"icon_ob_minotaur.png":
+{
+	"frame": {"x":367,"y":165,"w":120,"h":162},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":120,"h":162},
+	"sourceSize": {"w":120,"h":162}
+},
+"icon_ob_warlord.png":
+{
+	"frame": {"x":933,"y":294,"w":137,"h":142},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":142},
+	"sourceSize": {"w":137,"h":142}
+},
+"icon_ob_wolfrider.png":
+{
+	"frame": {"x":879,"y":148,"w":125,"h":144},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":125,"h":144},
+	"sourceSize": {"w":125,"h":144}
+},
+"icon_ot_archer.png":
+{
+	"frame": {"x":489,"y":164,"w":117,"h":158},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":117,"h":158},
+	"sourceSize": {"w":117,"h":158}
+},
+"icon_ot_axe.png":
+{
+	"frame": {"x":262,"y":354,"w":105,"h":156},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":105,"h":156},
+	"sourceSize": {"w":105,"h":156}
+},
+"icon_ot_shaman.png":
+{
+	"frame": {"x":1,"y":1,"w":109,"h":209},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":109,"h":209},
+	"sourceSize": {"w":109,"h":209}
+},
+"icon_ot_trap.png":
+{
+	"frame": {"x":369,"y":329,"w":137,"h":159},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":137,"h":159},
+	"sourceSize": {"w":137,"h":159}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "cardIcons.png",
+	"format": "RGBA8888",
+	"size": {"w":1438,"h":511},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:a7ed3ba7de3bb45f5bcae7e6dddc2cf9:77685d981a919ba3b13278a07063f82c:8202975b94908c6d6452ae6dcd7ebecc$"
+}
+}

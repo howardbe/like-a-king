@@ -1,0 +1,124 @@
+{"frames": {
+
+"wayManager_1.png":
+{
+	"frame": {"x":1,"y":33,"w":130,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":130,"h":30},
+	"sourceSize": {"w":130,"h":30}
+},
+"wayManager_2.png":
+{
+	"frame": {"x":133,"y":1,"w":50,"h":50},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":50,"h":50},
+	"sourceSize": {"w":50,"h":50}
+},
+"wayManagerInactive_1.png":
+{
+	"frame": {"x":1,"y":1,"w":130,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":130,"h":30},
+	"sourceSize": {"w":130,"h":30}
+},
+"wayManagerInactive_2.png":
+{
+	"frame": {"x":185,"y":1,"w":46,"h":46},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":2,"w":46,"h":46},
+	"sourceSize": {"w":50,"h":50}
+},
+"wayPlayer_0_1.png":
+{
+	"frame": {"x":227,"y":49,"w":90,"h":8},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":90,"h":8},
+	"sourceSize": {"w":90,"h":8}
+},
+"wayPlayer_0_2.png":
+{
+	"frame": {"x":233,"y":1,"w":30,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":30,"h":30},
+	"sourceSize": {"w":30,"h":30}
+},
+"wayPlayer_1_1.png":
+{
+	"frame": {"x":233,"y":35,"w":90,"h":8},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":90,"h":8},
+	"sourceSize": {"w":90,"h":8}
+},
+"wayPlayer_1_2.png":
+{
+	"frame": {"x":265,"y":1,"w":30,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":30,"h":30},
+	"sourceSize": {"w":30,"h":30}
+},
+"wayPlayer_2_1.png":
+{
+	"frame": {"x":133,"y":53,"w":92,"h":10},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":45,"w":92,"h":10},
+	"sourceSize": {"w":100,"h":100}
+},
+"wayPlayer_2_2.png":
+{
+	"frame": {"x":319,"y":1,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":34,"y":34,"w":32,"h":32},
+	"sourceSize": {"w":100,"h":100}
+},
+"wayPlayer_3_1.png":
+{
+	"frame": {"x":319,"y":45,"w":90,"h":8},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":90,"h":8},
+	"sourceSize": {"w":90,"h":8}
+},
+"wayPlayer_3_2.png":
+{
+	"frame": {"x":353,"y":1,"w":30,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":30,"h":30},
+	"sourceSize": {"w":30,"h":30}
+},
+"wayPlayer_4_1.png":
+{
+	"frame": {"x":325,"y":35,"w":90,"h":8},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":90,"h":8},
+	"sourceSize": {"w":90,"h":8}
+},
+"wayPlayer_4_2.png":
+{
+	"frame": {"x":385,"y":1,"w":30,"h":30},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":30,"h":30},
+	"sourceSize": {"w":30,"h":30}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "ways.png",
+	"format": "RGBA8888",
+	"size": {"w":416,"h":64},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:1f9883b835f09b8093abf024f4721e45:0ac06a75ce0e86f1a2d174a1ab4ad23b:922f5ce5aaf5c213d687b8caa98c7c89$"
+}
+}

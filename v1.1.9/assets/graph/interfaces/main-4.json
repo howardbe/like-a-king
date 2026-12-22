@@ -1,0 +1,60 @@
+{"frames": {
+
+"events_menu_scrollBack.png":
+{
+	"frame": {"x":1,"y":1,"w":16,"h":560},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":16,"h":560},
+	"sourceSize": {"w":16,"h":560}
+},
+"shopMenu_itemBack1.png":
+{
+	"frame": {"x":19,"y":1,"w":386,"h":541},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":122,"w":386,"h":541},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_itemBack3.png":
+{
+	"frame": {"x":407,"y":1,"w":386,"h":663},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":386,"h":663},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_itemBack_special.png":
+{
+	"frame": {"x":795,"y":1,"w":226,"h":663},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":226,"h":663},
+	"sourceSize": {"w":226,"h":663}
+},
+"shopMenu_loyaltyItem.png":
+{
+	"frame": {"x":1023,"y":1,"w":384,"h":663},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":384,"h":663},
+	"sourceSize": {"w":386,"h":663}
+},
+"shopMenu_salesInfoItem.png":
+{
+	"frame": {"x":1409,"y":1,"w":386,"h":663},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":386,"h":663},
+	"sourceSize": {"w":386,"h":663}
+}},
+"meta": {
+	"app": "http://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "main-4.png",
+	"format": "RGBA8888",
+	"size": {"w":1796,"h":665},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:ea0e919db26d9af730d29b9628cf5e5e:1113f99e5942abdb8288fda930934a70:2b493279902f3abde50849a41b9dff16$"
+}
+}

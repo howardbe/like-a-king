@@ -1,0 +1,188 @@
+
+orcMarauder.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+effectSmoke
+  rotate: false
+  xy: 409, 38
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+oMRHbelly1
+  rotate: false
+  xy: 820, 14
+  size: 68, 47
+  orig: 68, 47
+  offset: 0, 0
+  index: -1
+oMRHbody1
+  rotate: false
+  xy: 511, 46
+  size: 98, 80
+  orig: 98, 80
+  offset: 0, 0
+  index: -1
+oMRHfootA1
+  rotate: false
+  xy: 456, 2
+  size: 22, 34
+  orig: 22, 34
+  offset: 0, 0
+  index: -1
+oMRHfootB1
+  rotate: false
+  xy: 321, 2
+  size: 23, 27
+  orig: 23, 27
+  offset: 0, 0
+  index: -1
+oMRHfootC1
+  rotate: false
+  xy: 291, 2
+  size: 28, 27
+  orig: 28, 27
+  offset: 0, 0
+  index: -1
+oMRHfootD1
+  rotate: false
+  xy: 557, 21
+  size: 18, 23
+  orig: 18, 23
+  offset: 0, 0
+  index: -1
+oMRHhead1
+  rotate: false
+  xy: 291, 31
+  size: 116, 95
+  orig: 116, 95
+  offset: 0, 0
+  index: -1
+oMRHhead1R
+  rotate: false
+  xy: 173, 30
+  size: 116, 96
+  orig: 116, 96
+  offset: 0, 0
+  index: -1
+oMRHhip1
+  rotate: false
+  xy: 771, 2
+  size: 47, 59
+  orig: 47, 59
+  offset: 0, 0
+  index: -1
+oMRHtail1
+  rotate: false
+  xy: 211, 8
+  size: 46, 20
+  orig: 46, 20
+  offset: 0, 0
+  index: -1
+oMRbody1
+  rotate: false
+  xy: 895, 71
+  size: 64, 55
+  orig: 64, 55
+  offset: 0, 0
+  index: -1
+oMRcutlas1
+  rotate: true
+  xy: 2, 23
+  size: 50, 169
+  orig: 50, 169
+  offset: 0, 0
+  index: -1
+oMRcutlas1R
+  rotate: true
+  xy: 2, 75
+  size: 51, 169
+  orig: 51, 169
+  offset: 0, 0
+  index: -1
+oMRfootBack1
+  rotate: true
+  xy: 2, 2
+  size: 19, 21
+  orig: 19, 21
+  offset: 0, 0
+  index: -1
+oMRfootFront1
+  rotate: true
+  xy: 25, 2
+  size: 19, 20
+  orig: 19, 20
+  offset: 0, 0
+  index: -1
+oMRhandBack1
+  rotate: false
+  xy: 961, 82
+  size: 50, 44
+  orig: 50, 44
+  offset: 0, 0
+  index: -1
+oMRhandFront1
+  rotate: false
+  xy: 409, 2
+  size: 45, 34
+  orig: 45, 34
+  offset: 0, 0
+  index: -1
+oMRhead1
+  rotate: false
+  xy: 611, 45
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+oMRhead1R
+  rotate: false
+  xy: 691, 45
+  size: 78, 58
+  orig: 78, 58
+  offset: 0, 0
+  index: -1
+oMRshield1
+  rotate: false
+  xy: 771, 63
+  size: 60, 63
+  orig: 60, 63
+  offset: 0, 0
+  index: -1
+oMRshield1R
+  rotate: false
+  xy: 833, 63
+  size: 60, 63
+  orig: 60, 63
+  offset: 0, 0
+  index: -1
+oMRshoulderBack1
+  rotate: true
+  xy: 173, 2
+  size: 26, 36
+  orig: 26, 36
+  offset: 0, 0
+  index: -1
+oMRshoulderFront1
+  rotate: false
+  xy: 480, 3
+  size: 30, 33
+  orig: 30, 33
+  offset: 0, 0
+  index: -1
+oMRshoulderpad1
+  rotate: false
+  xy: 512, 4
+  size: 43, 40
+  orig: 43, 40
+  offset: 0, 0
+  index: -1
+oWshadow
+  rotate: false
+  xy: 611, 105
+  size: 143, 21
+  orig: 143, 21
+  offset: 0, 0
+  index: -1

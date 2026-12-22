@@ -1,0 +1,62 @@
+
+volcanoBall.png
+size: 1024,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ExplosionParts01
+  rotate: false
+  xy: 725, 154
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ExplosionParts03
+  rotate: false
+  xy: 2, 46
+  size: 208, 208
+  orig: 208, 208
+  offset: 0, 0
+  index: -1
+ExplosionParts04
+  rotate: true
+  xy: 2, 5
+  size: 39, 80
+  orig: 39, 80
+  offset: 0, 0
+  index: -1
+ExplosionParts09
+  rotate: false
+  xy: 212, 54
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+ExplosionParts11
+  rotate: false
+  xy: 613, 148
+  size: 110, 106
+  orig: 110, 106
+  offset: 0, 0
+  index: -1
+effectSmoke
+  rotate: false
+  xy: 827, 166
+  size: 100, 88
+  orig: 100, 88
+  offset: 0, 0
+  index: -1
+lightningEffect01
+  rotate: false
+  xy: 414, 87
+  size: 197, 167
+  orig: 197, 167
+  offset: 0, 0
+  index: -1
+obFAfireball
+  rotate: false
+  xy: 212, 2
+  size: 53, 50
+  orig: 53, 50
+  offset: 0, 0
+  index: -1

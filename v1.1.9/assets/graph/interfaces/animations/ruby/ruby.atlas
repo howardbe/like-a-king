@@ -1,0 +1,118 @@
+
+ruby.png
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+rubyAssets/rubyBlink
+  rotate: false
+  xy: 95, 2
+  size: 26, 40
+  orig: 26, 40
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyFringe01
+  rotate: true
+  xy: 178, 34
+  size: 17, 51
+  orig: 17, 51
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyFringe02
+  rotate: false
+  xy: 123, 4
+  size: 35, 38
+  orig: 35, 38
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyFringe03
+  rotate: true
+  xy: 328, 69
+  size: 33, 39
+  orig: 33, 39
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyFringe04
+  rotate: false
+  xy: 392, 101
+  size: 50, 25
+  orig: 50, 25
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyFringe05
+  rotate: false
+  xy: 444, 96
+  size: 46, 30
+  orig: 46, 30
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyFringe06
+  rotate: false
+  xy: 95, 44
+  size: 81, 82
+  orig: 81, 82
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine01
+  rotate: false
+  xy: 2, 2
+  size: 7, 4
+  orig: 7, 4
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine02
+  rotate: true
+  xy: 160, 7
+  size: 35, 15
+  orig: 35, 15
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine03
+  rotate: false
+  xy: 178, 53
+  size: 64, 20
+  orig: 64, 20
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine04
+  rotate: false
+  xy: 178, 75
+  size: 76, 24
+  orig: 76, 24
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine05
+  rotate: false
+  xy: 2, 8
+  size: 77, 26
+  orig: 77, 26
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine06
+  rotate: false
+  xy: 178, 101
+  size: 77, 25
+  orig: 77, 25
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine08
+  rotate: false
+  xy: 257, 102
+  size: 69, 24
+  orig: 69, 24
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyLine09
+  rotate: false
+  xy: 328, 104
+  size: 62, 22
+  orig: 62, 22
+  offset: 0, 0
+  index: -1
+rubyAssets/rubyMain
+  rotate: false
+  xy: 2, 36
+  size: 91, 90
+  orig: 91, 90
+  offset: 0, 0
+  index: -1

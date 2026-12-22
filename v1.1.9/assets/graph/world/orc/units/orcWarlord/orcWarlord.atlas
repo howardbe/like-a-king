@@ -1,0 +1,125 @@
+
+orcWarlord.png
+size: 1024,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+oGshadow
+  rotate: false
+  xy: 2, 12
+  size: 85, 20
+  orig: 85, 20
+  offset: 0, 0
+  index: -1
+oGshoulderBack1
+  rotate: true
+  xy: 785, 90
+  size: 36, 48
+  orig: 36, 48
+  offset: 0, 0
+  index: -1
+oWRbody1
+  rotate: false
+  xy: 2, 34
+  size: 106, 92
+  orig: 106, 92
+  offset: 0, 0
+  index: -1
+oWRfootBack1
+  rotate: false
+  xy: 587, 57
+  size: 24, 20
+  orig: 24, 20
+  offset: 0, 0
+  index: -1
+oWRfootFront1
+  rotate: false
+  xy: 552, 31
+  size: 24, 21
+  orig: 24, 21
+  offset: 0, 0
+  index: -1
+oWRhandBack1
+  rotate: false
+  xy: 654, 80
+  size: 65, 46
+  orig: 65, 46
+  offset: 0, 0
+  index: -1
+oWRhandFront1
+  rotate: false
+  xy: 587, 79
+  size: 65, 47
+  orig: 65, 47
+  offset: 0, 0
+  index: -1
+oWRhead1
+  rotate: true
+  xy: 110, 29
+  size: 97, 99
+  orig: 97, 99
+  offset: 0, 0
+  index: -1
+oWRhead1R
+  rotate: true
+  xy: 211, 29
+  size: 97, 99
+  orig: 97, 99
+  offset: 0, 0
+  index: -1
+oWRmaceChain1
+  rotate: false
+  xy: 89, 12
+  size: 9, 20
+  orig: 9, 20
+  offset: 0, 0
+  index: -1
+oWRmaceChain2
+  rotate: false
+  xy: 879, 105
+  size: 17, 21
+  orig: 17, 21
+  offset: 0, 0
+  index: -1
+oWRmaceChainHand1
+  rotate: true
+  xy: 721, 92
+  size: 34, 62
+  orig: 34, 62
+  offset: 0, 0
+  index: -1
+oWRmaceHead1
+  rotate: false
+  xy: 502, 54
+  size: 83, 72
+  orig: 83, 72
+  offset: 0, 0
+  index: -1
+oWRshield1
+  rotate: false
+  xy: 407, 33
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1
+oWRshield1R
+  rotate: false
+  xy: 312, 33
+  size: 93, 93
+  orig: 93, 93
+  offset: 0, 0
+  index: -1
+oWRshoulderFront1
+  rotate: true
+  xy: 835, 89
+  size: 37, 42
+  orig: 37, 42
+  offset: 0, 0
+  index: -1
+oWRshoulderpad1
+  rotate: false
+  xy: 502, 2
+  size: 48, 50
+  orig: 48, 50
+  offset: 0, 0
+  index: -1
