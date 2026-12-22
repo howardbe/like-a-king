@@ -1,0 +1,22 @@
+export class SceneConfig {
+  static CELL_SIZE = 100;
+  static UNITS_SHIFT = 30;
+  static PLACE_FULL_LAYER = 1;
+  static PLACE_CASTLE_LAYER = 2;
+  static RANGES_LAYER = 2;
+  static WAYS_LAYER = 3;
+  static MANAGE_WAY_INACTIVE = 4;
+  static MANAGE_WAY_LAYER = 5;
+  static SCENE_ITEMS_LAYER = 6;
+  static EXPLOSION_LAYER = 6;
+  static BULLETS_LAYER = 7;
+  static FIELD_FULL_BACK_X = 2300;
+  static FIELD_FULL_BACK_Y = 1300;
+  static FIELD_GAME_BACK_X = 1600;
+  static FIELD_GAME_BACK_Y = 1000;
+  static TIME_TO_SHOW_START = 1;
+  static TIME_TO_SHOW_OVER = 1;
+  static Z_SCALE = 0.002;
+  static DECOR_SEGMENT_WIDTH = 5;
+  static DECOR_SEGMENT_HEIGHT = 3;
+}

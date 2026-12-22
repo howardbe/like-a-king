@@ -1,0 +1,32 @@
+import { TutorialStep } from "../TutorialStep.js";
+import { TutorialCursor } from "../../assets/TutorialCursor.js";
+import { UIComEvent } from "../../../com/valsap/ui/UIComEvent.js";
+import { TutorialManager } from "../../TutorialManager.js";
+import { TutorialConf } from "../../TutorialConf.js";
+const Point = PIXI.Point;
+export class TutorialStep6_5 extends TutorialStep {
+  constructor(data) {
+    super(data);
+    this.makeShelter();
+    this.cursor = new TutorialCursor(this.container);
+    this.button = this.data.btn;
+  }
+  async show() {
+    await super.show();
+    await this.selectObject(this.button.view);
+    this.button.addListener(UIComEvent.TAP, this.hide, this);
+    this.cursor.showClickBottom(new Point(this.button.view.x, this.button.view.y + 80));
+  }
+  async hide() {
+    await super.hide();
+    this.cursor.hide();
+    this.button.removeListener(UIComEvent.TAP, this.hide, this);
+  }
+  async hideComplete() {
+    if (!this.isGloballyHided) {
+      await TutorialManager.trigger(TutorialConf.TUTORIAL_6, TutorialConf.T6_6);
+    }
+    this.cursor.destroy();
+    return super.hideComplete();
+  }
+}
