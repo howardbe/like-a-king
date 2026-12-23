@@ -21,6 +21,7 @@ Decompiled code, config, art and sounds of the game Like A King.
 
 - Code and config: Yandex web build `scr=19`, `cnf=820`, online on 2026-12-22
 - Poki serves its own build of the same code, `scr=19`, `cnf=821`. Compared with the one here, matches after the tutorial last 300 or 500 seconds instead of 600, there is no wait between ads, sounds are `.mp3`, and nothing is saved outside the browser. Cards and combat are the same.
+- Troop size: Yandex draws troops at 0.8 scale, Poki at 0.6. `code/game/scene/items/UnitItem.js` uses the Poki value. It is the one number here that is not from the Yandex build. It only changes how troops look: ranges and hitboxes come from `config/`.
 - Art and sounds: Android APK 1.1.23, which has them at full size. The web builds only serve art at 0.7 scale.
 
 The server code is not included. The game's servers are offline and it was never shipped to players.
